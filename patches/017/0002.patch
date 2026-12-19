@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 17
+Sequence: 2
+Date: 2026-12-19T01:33:01Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as moderate
+Result: sha256:39b4e7e7be04ba194ff6fc60ce3748e57e7d7071044468560278088e1ec9d51c
+
+--- a/arguments/017.txt
++++ b/arguments/017.txt
+@@ -2,6 +2,7 @@
+ Title: The author used Italian sources that existed in no English translation
+ Category: Learning in the Works
+ Status: standing
++Strength: moderate
+ Related: 16, 19
+ Advanced-By: ogburn1984, anderson2005
+ 

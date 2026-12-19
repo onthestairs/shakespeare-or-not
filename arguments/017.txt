@@ -2,6 +2,7 @@ Argument: 17
 Title: The author used Italian sources that existed in no English translation
 Category: Learning in the Works
 Status: standing
+Strength: moderate
 Related: 16, 19
 Advanced-By: ogburn1984, anderson2005
 
