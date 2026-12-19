@@ -1,0 +1,30 @@
+Folio-Patch: 1
+Argument: 27
+Sequence: 6
+Date: 2026-12-19T08:40:08Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Report the hyphenation study: Shakespeare 18%, real surnames 1.4%, pseudonyms 59%, Breakspeare 30%
+Result: sha256:209a815542830d14c9f6414cee70f6ae615cfaafd29738f29f508d28913357e7
+
+--- a/arguments/027.txt
++++ b/arguments/027.txt
+@@ -11,6 +11,18 @@
+ 
+ == Refutation ==
+ 
+-Hyphenation is inconsistent across the editions. It is used on some title pages and not on others, sometimes for the same work. A hyphenated form also appears where it cannot be a meaningful pseudonym: the 1608 quarto of _King Lear_ reads "M. William Shak-speare", which removes the "spear-shaker" pun. Hyphens were common in printed compound words and names of the period. A typographical explanation has also been proposed, that compositors hyphenated to avoid setting italic "k" against a following long "s". It has not been established, since not every hyphenated title page uses the italic forms that would collide [mccrea2005].
++Hyphenation is inconsistent across the editions. It is used on some title pages and not on others, sometimes for the same work. A hyphenated form also appears where it cannot be a meaningful pseudonym: the 1608 quarto of _King Lear_ reads "M. William Shak-speare", which removes the "spear-shaker" pun. A typographical explanation has also been proposed, that compositors hyphenated to avoid setting italic "k" against a following long "s". It has not been established, since not every hyphenated title page uses the italic forms that would collide [mccrea2005].
+ 
++Our own pre-registered count shows what is right in the argument, and where it fails. We searched English books of 1588–1640 in EEBO-TCP Phase I.
++
++- "Shakespeare" was printed with a hyphen in 29 of 165 occurrences, 18%.
++- Invented descriptive names such as "Mar-prelate" and "Tell-troth" were hyphenated in 59%.
++- Seven real surnames of two words (Whitgift, Littleton, Wingfield, Fairfax, Turnbull, Lovelace and Wagstaffe) were hyphenated in fewer than 2%. Hyphenating a surname was therefore not common, and "Shakespeare" was hyphenated unusually often.
++
++But the one real surname built like "Shakespeare", a verb followed by "spear", was hyphenated more often still. "Breakspeare", the family name of Nicholas Breakspear, Pope Adrian IV, was printed "Breake-speare" or "Break-speare" in 9 of 30 occurrences (30%). The method and every decision are given with the study.
++
++chart: hyphenation
++
++The hyphen follows the shape of the name: a surname that reads as an action and a weapon invited it, whether the bearer was real or invented. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. Applied consistently, the argument would make a twelfth-century pope a pseudonym.
++
+ Contemporaries who played on the name treated it as belonging to a real man called Will. Thomas Heywood wrote "Mellifluous _Shake-speare_, whose inchanting Quill / Commanded Mirth or Passion, was but _Will_" [heywood1635]. The poet himself puns on "Will" in Sonnets 135 and 136 ("my name is Will") (#35).
