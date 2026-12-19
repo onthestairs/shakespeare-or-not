@@ -95,7 +95,7 @@
   (def m (length names))
   (def d (seq [i :range [0 m]] (array ;(dist i))))
   (def size (array/new-filled m 1))
-  (def label (array ;names))
+  (def labels (array ;names))
   (def active (array/new-filled m true))
   (def merges @[])
   (for step 1 m
@@ -106,7 +106,7 @@
           (when (and (active j) (< ((d i) j) bd))
             (set bi i) (set bj j) (set bd ((d i) j))))))
     (def merged (string/format "N%03d" step))
-    (array/push merges [step (label bi) (label bj) merged bd])
+    (array/push merges [step (labels bi) (labels bj) merged bd])
     (def ni (size bi))
     (def nj (size bj))
     (for k 0 m
@@ -117,7 +117,7 @@
         (put (d bi) k new)
         (put (d k) bi new)))
     (put size bi (+ ni nj))
-    (put label bi merged)
+    (put labels bi merged)
     (put active bj false))
   merges)
 
