@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 32
+Sequence: 3
+Date: 2026-12-19T01:34:39Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:12d37ba23adf385b97d3170fc36cb52661e30d0300a8f064f6c7e1b548b36950
+
+--- a/arguments/032.txt
++++ b/arguments/032.txt
+@@ -3,6 +3,7 @@
+ Category: The Poems and Sonnets
+ Status: standing
+ Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 25, 33
+ Advanced-By: ogburn1984, anderson2005
+ 

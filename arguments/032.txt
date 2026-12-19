@@ -3,6 +3,7 @@ Title: Venus and Adonis, "the first heire of my invention", appeared fully forme
 Category: The Poems and Sonnets
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 25, 33
 Advanced-By: ogburn1984, anderson2005
 
