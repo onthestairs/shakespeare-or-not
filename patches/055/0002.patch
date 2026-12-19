@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 55
+Sequence: 2
+Date: 2026-12-19T01:44:42Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:676ccabc2c238db6abd9b68d3344b7c6be26395c6c02f638383b202f2b8c95cb
+
+--- a/arguments/055.txt
++++ b/arguments/055.txt
+@@ -10,6 +10,6 @@
+ 
+ == Refutation ==
+ 
+-The coronation procession in _Henry VIII_ is taken closely from the account in Holinshed's _Chronicles_, the play's main source [bullough1957, vol. 4]. Any notes on the same ceremony drawn from chronicle or heraldic records would correspond to it, so the notebook shows only that two writers used similar sources. The attribution of the notebook to Neville has itself been questioned [shapiro2010].
++The coronation procession in _Henry VIII_ is taken closely from the account in Holinshed's _Chronicles_, the play's main source [bullough1957, vol. 4]. Any notes on the same ceremony drawn from chronicle or heraldic records would correspond to it, so the notebook, dated 1602 and generally accepted as Neville's, shows only that two writers used similar sources.
+ 
+ The "darkening" of the plays is a critical interpretation, not a fact that requires a biographical cause. No contemporary connects Neville with poetry or plays, and there is no evidence that he had any link with the Lord Chamberlain's Men.
