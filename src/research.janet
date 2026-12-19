@@ -3,7 +3,7 @@
 # and an optional research/<id>/chart.csv of "label,value" rows. Figures for
 # the study page are in research/<id>/figures/: <name>.svg, drawn by hand, or
 # <name>.<kind>.csv, drawn by figure-svg below, where kind is grid, strips,
-# histogram, tree or lines. STUDY.txt places each with a line "figure: <name> | <caption>".
+# histogram, tree, lines, dots or bars. STUDY.txt places each with a line "figure: <name> | <caption>".
 
 (import ./text)
 
@@ -22,7 +22,7 @@
       (array/push rows [(string/trim (string/slice line 0 j)) v])))
   rows)
 
-(def figure-kinds ["grid" "strips" "histogram" "tree" "lines"])
+(def figure-kinds ["grid" "strips" "histogram" "tree" "lines" "dots" "bars"])
 
 (defn- parse-table
   "Header and rows of a CSV file whose fields contain no commas or quotes."
@@ -210,6 +210,7 @@
   (def marks (seq [[x c l] :in rows :unless (empty? l)] [(scan-number x) l]))
   (def xs (sorted (map first bins)))
   (def bin-w (if (> (length xs) 1) (min ;(seq [i :range [1 (length xs)]] (- (xs i) (xs (- i 1))))) 1))
+  (def x-min (* 10 (math/floor (/ (min ;(map first bins) ;(map first marks)) 10))))
   (def x-max (* 10 (math/ceil (/ (max ;(map |(+ (first $) bin-w) bins) ;(map first marks)) 10))))
   (def c-max (max 1 ;(map last bins)))
   (def left 60)
@@ -218,7 +219,7 @@
   (def top 40)
   (def width (+ left plot-w 20))
   (def height (+ top plot-h 50))
-  (defn px [x] (+ left (* plot-w (/ x x-max))))
+  (defn px [x] (+ left (* plot-w (/ (- x x-min) (- x-max x-min)))))
   (defn py [c] (+ top (- plot-h (* plot-h (/ c c-max)))))
   (def out @"")
   (buffer/push out (svg-open width height))
@@ -228,7 +229,7 @@
   (buffer/push out
     (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" left (+ top plot-h) (+ left plot-w) (+ top plot-h))
     (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" left top left (+ top plot-h)))
-  (loop [t :range-to [0 x-max 10]]
+  (loop [t :range-to [x-min x-max 10]]
     (buffer/push out
       (string/format "<line x1=\"%g\" y1=\"%d\" x2=\"%g\" y2=\"%d\" stroke=\"#000\"/>\n" (px t) (+ top plot-h) (px t) (+ top plot-h 5))
       (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-size=\"12\">%d</text>\n" (px t) (+ top plot-h 18) t)))
@@ -357,6 +358,49 @@
   (buffer/push out "</svg>\n")
   (string out))
 
+(defn- svg-dots
+  "Rows label,x,kind: one row per label, in order of first appearance, with
+  a dot at each x. Kind is open (a grey ring), filled (a black dot) or median
+  (a vertical bar). The axis runs from 0 to the next ten above the largest x.
+  The header names the axis (its second field)."
+  [{:header header :rows rows}]
+  (def labels (distinct-in-order (map first rows)))
+  (def x-max (* 10 (math/ceil (/ (max ;(map |(scan-number ($ 1)) rows)) 10))))
+  (def row-h 18)
+  (def label-w 150)
+  (def plot-w 420)
+  (def top 10)
+  (def axis-y (+ top (* row-h (length labels)) 6))
+  (def width (+ label-w plot-w 20))
+  (def height (+ axis-y 50))
+  (defn px [x] (+ label-w (* plot-w (/ x x-max))))
+  (defn ry [l] (+ top (* row-h (index-of l labels)) (/ row-h 2)))
+  (def out @"")
+  (buffer/push out (svg-open width height))
+  (loop [t :range-to [0 x-max 10]]
+    (buffer/push out (string/format "<line x1=\"%g\" y1=\"%d\" x2=\"%g\" y2=\"%d\" stroke=\"#e4e4e4\"/>\n" (px t) top (px t) axis-y)))
+  (each l labels
+    (buffer/push out (string/format "<text x=\"%d\" y=\"%g\" text-anchor=\"end\" font-size=\"13\">%s</text>\n" (- label-w 8) (+ (ry l) 4) (esc l))))
+  (each kind ["open" "filled" "median"]
+    (each [l x k] rows
+      (when (= k kind)
+        (def cx (px (scan-number x)))
+        (def cy (ry l))
+        (buffer/push out
+          (case k
+            "median" (string/format "<line x1=\"%g\" y1=\"%g\" x2=\"%g\" y2=\"%g\" stroke=\"#000\" stroke-width=\"2.5\"/>\n" cx (- cy 7) cx (+ cy 7))
+            "filled" (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3.5\" fill=\"#000\" fill-opacity=\"0.75\"/>\n" cx cy)
+            (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3.5\" fill=\"none\" stroke=\"#777\" stroke-width=\"1.2\"/>\n" cx cy))))))
+  (buffer/push out (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" label-w axis-y (+ label-w plot-w) axis-y))
+  (loop [t :range-to [0 x-max 20]]
+    (buffer/push out
+      (string/format "<line x1=\"%g\" y1=\"%d\" x2=\"%g\" y2=\"%d\" stroke=\"#000\"/>\n" (px t) axis-y (px t) (+ axis-y 5))
+      (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-size=\"12\">%d</text>\n" (px t) (+ axis-y 18) t)))
+  (buffer/push out
+    (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-style=\"italic\">%s</text>\n" (+ label-w (/ plot-w 2)) (+ axis-y 40) (esc (header 1))))
+  (buffer/push out "</svg>\n")
+  (string out))
+
 (defn figure-svg
   "The SVG of a figure loaded by load-studies."
   [fig]
@@ -366,4 +410,6 @@
     "strips" (svg-strips fig)
     "histogram" (svg-histogram fig)
     "tree" (svg-tree fig)
-    "lines" (svg-lines fig)))
+    "lines" (svg-lines fig)
+    "dots" (svg-dots fig)
+    "bars" (svg (seq [[l v] :in (fig :rows)] [l (scan-number v)]))))
