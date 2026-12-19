@@ -1,0 +1,181 @@
+
+==== n = 100 most frequent words ====
+M1 nearest play by the same author: 156/203 = 76.8%
+M2 Shakespeare's plays nearest Shakespeare: 24/27 = 88.9%
+   by author: Brome 12/12, Carlell 3/3, Daniel 4/4, Davenant 6/6, Day 3/3, Glapthorne 5/5, Lyly 8/8, Massinger 12/12, Webster 3/3, Shirley 11/12, Shakespeare 24/27, Ford 6/7, Fletcher 4/5, May 4/5, Nabbes 4/5, Middleton 7/9, Greene 3/4, Cartwright 2/3, Marston 4/6, Chapman 7/11, Jonson 5/8, Marlowe 3/5, Peele 3/5, Heywood 7/12, Dekker 3/7, Davenport 1/3, Goffe 1/3, Randolph 1/4, W. Rowley 0/3, Wilson 0/3
+   plays nearest another author: 47
+M3 Marlowe-Shakespeare nearest neighbours: Henry V -> Tamburlaine the Great Who
+   Marlowe's plays nearest: Marlowe, Peele, Marlowe, Peele, Marlowe
+M5 Ward, 30 clusters: adjusted Rand index 0.474
+   smallest cluster with all 27 Shakespeare plays: 203 plays, 176 by others
+M4 shuffles (of 10000) equalling or beating M1: 0; M2: 0; M5: 0
+M6 sections nearest a section by the same author: 488/772 = 63.2%; Shakespeare's: 89/118 = 75.4%
+Good quartos nearest Shakespeare: 11/11; apocrypha nearest Shakespeare: 3/9
+Predictions: P1 fails, P2 fails, P3 fails, P4 holds, P5 holds, P6 holds, P7 fails, P8 holds, P9 fails, P10 fails
+
+==== n = 200 most frequent words ====
+M1 nearest play by the same author: 169/203 = 83.3%
+M2 Shakespeare's plays nearest Shakespeare: 26/27 = 96.3%
+   by author: Brome 12/12, Carlell 3/3, Daniel 4/4, Davenant 6/6, Ford 7/7, Glapthorne 5/5, Marston 6/6, Massinger 12/12, Middleton 9/9, Nabbes 5/5, Webster 3/3, Shakespeare 26/27, Shirley 11/12, Lyly 7/8, Fletcher 4/5, May 4/5, Greene 3/4, Jonson 6/8, Cartwright 2/3, Davenport 2/3, Day 2/3, Heywood 8/12, W. Rowley 2/3, Chapman 7/11, Marlowe 3/5, Dekker 4/7, Randolph 2/4, Peele 2/5, Goffe 1/3, Wilson 1/3
+   plays nearest another author: 34
+M3 Marlowe-Shakespeare nearest neighbours: none
+   Marlowe's plays nearest: Marlowe, Peele, Marlowe, Greene, Marlowe
+M5 Ward, 30 clusters: adjusted Rand index 0.516
+   smallest cluster with all 27 Shakespeare plays: 203 plays, 176 by others
+M4 shuffles (of 10000) equalling or beating M1: 0; M2: 0; M5: 0
+M6 sections nearest a section by the same author: 529/772 = 68.5%; Shakespeare's: 93/118 = 78.8%
+Good quartos nearest Shakespeare: 11/11; apocrypha nearest Shakespeare: 3/9
+Predictions: P1 holds, P2 holds, P3 holds, P4 holds, P5 holds, P6 holds, P7 fails, P8 holds, P9 fails, P10 fails
+
+==== n = 300 most frequent words ====
+M1 nearest play by the same author: 170/203 = 83.7%
+M2 Shakespeare's plays nearest Shakespeare: 26/27 = 96.3%
+   by author: Brome 12/12, Carlell 3/3, Daniel 4/4, Davenant 6/6, Day 3/3, Ford 7/7, Glapthorne 5/5, Marston 6/6, Massinger 12/12, Middleton 9/9, Nabbes 5/5, Webster 3/3, Shakespeare 26/27, Shirley 11/12, Lyly 7/8, Dekker 6/7, Fletcher 4/5, May 4/5, Jonson 6/8, Chapman 8/11, Cartwright 2/3, Goffe 2/3, Heywood 8/12, W. Rowley 2/3, Marlowe 3/5, Greene 2/4, Peele 2/5, Davenport 1/3, Wilson 1/3, Randolph 0/4
+   plays nearest another author: 33
+M3 Marlowe-Shakespeare nearest neighbours: none
+   Marlowe's plays nearest: Marlowe, Peele, Marlowe, Peele, Marlowe
+M5 Ward, 30 clusters: adjusted Rand index 0.455
+   smallest cluster with all 27 Shakespeare plays: 30 plays, 3 by others
+M4 shuffles (of 10000) equalling or beating M1: 0; M2: 0; M5: 0
+M6 sections nearest a section by the same author: 576/772 = 74.6%; Shakespeare's: 101/118 = 85.6%
+Good quartos nearest Shakespeare: 11/11; apocrypha nearest Shakespeare: 2/9
+Predictions: P1 holds, P2 holds, P3 holds, P4 holds, P5 holds, P6 holds, P7 fails, P8 holds, P9 fails, P10 fails
+
+==== n = 500 most frequent words (primary setting) ====
+M1 nearest play by the same author: 170/203 = 83.7%
+M2 Shakespeare's plays nearest Shakespeare: 26/27 = 96.3%
+   by author: Brome 12/12, Carlell 3/3, Cartwright 3/3, Daniel 4/4, Davenant 6/6, Day 3/3, Ford 7/7, Glapthorne 5/5, Goffe 3/3, Massinger 12/12, Middleton 9/9, Nabbes 5/5, Webster 3/3, Shakespeare 26/27, Shirley 11/12, Lyly 7/8, Dekker 6/7, Marston 5/6, Fletcher 4/5, May 4/5, Greene 3/4, Heywood 8/12, W. Rowley 2/3, Wilson 2/3, Chapman 7/11, Marlowe 3/5, Jonson 4/8, Peele 2/5, Davenport 1/3, Randolph 0/4
+   plays nearest another author: 33
+     Aristippus (Randolph) -> The nevv inne (Jonson)
+     A woman kilde with kindnesse (Heywood) -> The shomakers holiday (Dekker)
+     The battell of Alcazar fought in Barbarie (Peele) -> Tamburlaine the Great Who (Marlowe)
+     Monsieur D'Oliue A comedie (Chapman) -> The fountaine of selfe-loue (Jonson)
+     The second part of (Heywood) -> The second part of The honest whore with the humours of the  (Dekker)
+     Euery man in his humor (Jonson) -> A pleasant comedy entituled (Chapman)
+     A nevv vvonder (W. Rowley) -> Michaelmas terme (Middleton)
+     The old wiues tale A pleasant conceited comedie (Peele) -> Taming of the Shrew (Shakespeare)
+     The vvoman in the moone (Lyly) -> The troublesome raigne and lamentable death of Edward the se (Marlowe)
+     The schoole of complement· (Shirley) -> The sparagus garden a comedie (Brome)
+     Amyntas (Randolph) -> The old couple a comedy / by Thomas May (May)
+     A pleasant comedy (Jonson) -> A pleasant comedy entituled (Chapman)
+     The jealous lovers A comedie presented to their gracious Maj (Randolph) -> The Guardian (Massinger)
+     The shomakers holiday (Dekker) -> A woman kilde with kindnesse (Heywood)
+     The blinde begger of Alexandria most pleasantly discoursing  (Chapman) -> The famous chronicle of king Edward the first (Peele)
+     The vvonder of vvomen (Marston) -> The rape of Lucrece a true Roman tragedie (Heywood)
+     Taming of the Shrew (Shakespeare) -> A pleasant comedy entituled (Chapman)
+     The city-night-cap (Davenport) -> No wit (Middleton)
+     Tamburlaine the Great Who (Marlowe) -> The battell of Alcazar fought in Barbarie (Peele)
+     The Muses' Looking-Glass (Randolph) -> The lady-errant a tragi-comedy / written by Mr (Cartwright)
+     The nevv inne (Jonson) -> Aristippus (Randolph)
+     The coblers prophesie (Wilson) -> The historie of Orlando Furioso (Greene)
+     The famous tragedy of the rich Ievv of Malta (Marlowe) -> Taming of the Shrew (Shakespeare)
+     The faithfull shepheardesse (Fletcher) -> The vvoman in the moone (Lyly)
+     The comicall historie of Alphonsus (Greene) -> The troublesome raigne and lamentable death of Edward the se (Marlowe)
+     May-day A vvitty comedie (Chapman) -> Merry Wives of Windsor (Shakespeare)
+     A pleasant and vvitty comedy (Davenport) -> The fair maid of the vvest (Heywood)
+     A pleasant comedy entituled (Chapman) -> Euery man in his humor (Jonson)
+     The vvise-woman of Hogsdon A comedie (Heywood) -> Taming of the Shrew (Shakespeare)
+     The loue of King Dauid and fair Bethsabe (Peele) -> Tamburlaine the Great Who (Marlowe)
+     If you knovv not me (Heywood) -> The massacre at Paris with the death of the Duke of Guise (Marlowe)
+     Catiline his conspiracy· VVritten by Ben (Jonson) -> Philotas (Daniel)
+     The old couple a comedy / by Thomas May (May) -> The fool would be a favourit (Carlell)
+M3 Marlowe-Shakespeare nearest neighbours: The famous tragedy of the rich Ievv of Malta -> Taming of the Shrew
+   Marlowe's plays nearest: Marlowe, Peele, Shakespeare, Marlowe, Marlowe
+M5 Ward, 30 clusters: adjusted Rand index 0.455
+   smallest cluster with all 27 Shakespeare plays: 203 plays, 176 by others (Jonson, Jonson, Jonson, Jonson, Randolph, Jonson, Glapthorne, Glapthorne, Webster, Webster, Webster, Chapman, Chapman, Chapman, Chapman, Day, Day, Day, Heywood, W. Rowley, Middleton, Middleton, Middleton, Middleton, Middleton, Middleton, Heywood, Davenport, Heywood, Heywood, Ford, Ford, W. Rowley, W. Rowley, Shirley, Shirley, Shirley, Shirley, Shirley, Shirley, Shirley, Brome, Brome, Brome, Brome, Brome, Brome, Brome, Brome, Brome, Fletcher, Fletcher, Fletcher, Fletcher, Heywood, Dekker, Chapman, May, Heywood, Peele, Wilson, Marlowe, Wilson, Wilson, Jonson, Chapman, Jonson, Chapman, Heywood, Marston, Marston, Marston, Marston, Marston, Dekker, Dekker, Dekker, Dekker, Dekker, Dekker, Lyly, Fletcher, Heywood, Peele, Marlowe, Peele, Marlowe, Marlowe, Greene, Greene, Greene, Peele, Peele, Greene, Marlowe, Goffe, Goffe, Goffe, Jonson, Heywood, Heywood, Heywood, Marston, Heywood, Lyly, Lyly, Lyly, Lyly, Lyly, Lyly, Lyly, Daniel, Daniel, Daniel, Daniel, Chapman, Chapman, Chapman, Chapman, May, May, May, May, Davenport, Davenport, Middleton, Middleton, Middleton, Brome, Brome, Brome, Randolph, Randolph, Randolph, Cartwright, Cartwright, Cartwright, Shirley, Shirley, Shirley, Shirley, Shirley, Massinger, Massinger, Massinger, Carlell, Carlell, Carlell, Glapthorne, Glapthorne, Glapthorne, Nabbes, Nabbes, Nabbes, Nabbes, Nabbes, Ford, Ford, Ford, Ford, Ford, Davenant, Davenant, Davenant, Davenant, Davenant, Davenant, Massinger, Massinger, Massinger, Massinger, Massinger, Massinger, Massinger, Massinger, Massinger)
+M4 shuffles (of 10000) equalling or beating M1: 0; M2: 0; M5: 0
+M6 sections nearest a section by the same author: 568/772 = 73.6%; Shakespeare's: 96/118 = 81.4%
+
+Test plays: whole play nearest, then each section in order
+  A49479    Lusts dominion                           [Dekker and others (printed as Marlowe)] -> Goffe | Randolph, Heywood, Goffe, Davenport
+  A00969    Two Noble Kinsmen                        [Fletcher and Shakespeare] -> Fletcher | Shakespeare, Fletcher, Fletcher, Jonson, Daniel
+  A07495    The famelie of loue Acted by the childre [Lording Barry (catalogued as Middleton)] -> Middleton | Lyly, Marston, Chapman, Day
+  A07023    The tragedie of Dido Queene of Carthage  [Marlowe and Nashe] -> Lyly | Peele, Lyly, Lyly
+  A13843    The reuengers tragædie                  [Middleton (printed anonymously; once given to Tourneur)] -> Middleton | Day, Middleton, Middleton, Middleton
+  A50787    Any thing for a quiet life a comedy      [Middleton and Webster] -> Brome | Middleton, Brome, Brome, Brome
+  A10726    The true tragedie of Richard Duke of Yor [Shakespeare (bad or reported quarto)] -> Marlowe | Peele, Peele, Peele
+  A11959    The tragicall historie of Hamlet Prince  [Shakespeare (bad or reported quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare
+  A11975    The cronicle history of Henry the fift w [Shakespeare (bad or reported quarto)] -> Shakespeare | Shakespeare, Shakespeare
+  A11983    A most pleasaunt and excellent conceited [Shakespeare (bad or reported quarto)] -> Shakespeare | Shakespeare, Shakespeare
+  A12010    An excellent conceited tragedie of Romeo [Shakespeare (bad or reported quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare
+  A68931    The first part of the contention betwixt [Shakespeare (bad or reported quarto)] -> Marlowe | Marlowe, Shakespeare, Marlowe
+  A11966    The history of Henrie the Fourth vvith t [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11974    The second part of Henrie the fourth con [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11978    M                                        [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11989    A midsommer nights dreame                [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare
+  A11991    Much adoe about nothing                  [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11992    The tragœdy of Othello                  [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11994    The tragedie of King Richard the second  [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A12001    The tragedy of King Richard the third Co [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A12021    The historie of Troylus and Cresseida    [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A68726    A pleasant conceited comedie called      [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A68727    The most excellent historie of the merch [Shakespeare (good quarto)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11954#24 Henry VIII                               [Shakespeare and Fletcher] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Fletcher
+  A11954#29 Timon of Athens                          [Shakespeare and Middleton] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11954#27 Titus Andronicus                         [Shakespeare and Peele] -> Shakespeare | Marlowe, Shakespeare, Marlowe, Shakespeare
+  A12017    Titus Q1                                 [Shakespeare and Peele] -> Marlowe | Peele, Shakespeare, Marlowe, Shakespeare
+  A12024    Pericles                                 [Shakespeare and Wilkins] -> Shakespeare | Shakespeare, Heywood, Brome
+  A11954#20 1 Henry VI                               [Shakespeare with others (disputed)] -> Marlowe | Marlowe, Shakespeare, Marlowe, Peele
+  A11954#12 All's Well that Ends Well                [Shakespeare, adapted by Middleton?] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11954#4  Measure for Measure                      [Shakespeare, adapted by Middleton?] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Shakespeare
+  A11954#31 Macbeth                                  [Shakespeare, adapted by Middleton] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare
+  A11954#21 2 Henry VI                               [Shakespeare, perhaps with others (disputed)] -> Shakespeare | Shakespeare, Shakespeare, Shakespeare, Marlowe, Marlowe
+  A11954#22 3 Henry VI                               [Shakespeare, perhaps with others (disputed)] -> Marlowe | Marlowe, Shakespeare, Shakespeare, Marlowe, Shakespeare
+  A11264    The puritaine                            [apocrypha: Middleton] -> Middleton | Middleton, Middleton, Middleton, Middleton
+  A12030    A Yorkshire tragedy Not so new as lament [apocrypha: Middleton] -> Middleton | Middleton
+  A57763    The birth of Merlin                      [apocrypha: W. Rowley, perhaps with others] -> Brome | Carlell, Brome, Brome, Goffe
+  A20951    The lamentable and true tragedie of M    [apocrypha: disputed (Shakespeare in part?)] -> Marlowe | Marlowe, Wilson, Lyly, Marlowe
+  A68278    [The] troublesome raigne of Iohn King of [apocrypha: unknown (Peele?)] -> Peele | Shakespeare, Peele, Marlowe
+  A11262    The lamentable tragedie of Locrine       [apocrypha: unknown] -> Marlowe | Peele, Peele, Peele
+  A11265    The true chronicle historie of the whole [apocrypha: unknown] -> Peele | Heywood, Marlowe, Shakespeare
+  A12023    The London prodigall                     [apocrypha: unknown] -> Jonson | Jonson, Jonson, Jonson
+  A13358    A pleasant conceited historie            [apocrypha: unknown] -> Shakespeare | Shakespeare, Shakespeare
+  A21136    The merry deuill of Edmonton             [apocrypha: unknown] -> Lyly | Marlowe, Lyly
+  A21328    A pleasant commodie                      [apocrypha: unknown] -> Peele | Peele, Marlowe
+  A41993    A most pleasant comedy of Mucedorus the  [apocrypha: unknown] -> Shirley | Davenport, Brome
+  A01911    Sir Gyles Goosecappe Knight A comedie pr [disputed (attributed to Chapman)] -> Jonson | Chapman, Jonson, Chapman, Chapman
+  A02070    A pleasant conceyted comedie of George a [unknown (attributed to Greene)] -> Peele | Shakespeare, Peele
+  A69121    The historie of the tvvo valiant knights [unknown (attributed to Peele)] -> Greene | Greene, Greene, Greene, Greene, Greene
+Good quartos nearest Shakespeare: 11/11; apocrypha nearest Shakespeare: 1/9
+Predictions: P1 holds, P2 holds, P3 fails, P4 holds, P5 holds, P6 holds, P7 fails, P8 holds, P9 holds, P10 fails
+
+==== n = 1000 most frequent words ====
+M1 nearest play by the same author: 172/203 = 84.7%
+M2 Shakespeare's plays nearest Shakespeare: 27/27 = 100.0%
+   by author: Brome 12/12, Carlell 3/3, Cartwright 3/3, Daniel 4/4, Davenant 6/6, Day 3/3, Ford 7/7, Glapthorne 5/5, Massinger 12/12, May 5/5, Nabbes 5/5, Shakespeare 27/27, W. Rowley 3/3, Webster 3/3, Shirley 11/12, Jonson 7/8, Lyly 7/8, Dekker 6/7, Marston 5/6, Fletcher 4/5, Chapman 8/11, Goffe 2/3, Heywood 8/12, Middleton 6/9, Wilson 2/3, Peele 3/5, Greene 2/4, Davenport 1/3, Randolph 1/4, Marlowe 1/5
+   plays nearest another author: 31
+M3 Marlowe-Shakespeare nearest neighbours: The famous tragedy of the rich Ievv of Malta -> Taming of the Shrew
+   Marlowe's plays nearest: Peele, Peele, Shakespeare, Greene, Marlowe
+M5 Ward, 30 clusters: adjusted Rand index 0.411
+   smallest cluster with all 27 Shakespeare plays: 95 plays, 68 by others
+M4 shuffles (of 10000) equalling or beating M1: 0; M2: 0; M5: 0
+M6 sections nearest a section by the same author: 571/772 = 74.0%; Shakespeare's: 105/118 = 89.0%
+Good quartos nearest Shakespeare: 11/11; apocrypha nearest Shakespeare: 1/9
+Predictions: P1 holds, P2 holds, P3 fails, P4 holds, P5 holds, P6 holds, P7 fails, P8 fails, P9 holds, P10 fails
+
+==== n = 2000 most frequent words ====
+M1 nearest play by the same author: 171/203 = 84.2%
+M2 Shakespeare's plays nearest Shakespeare: 27/27 = 100.0%
+   by author: Carlell 3/3, Daniel 4/4, Davenant 6/6, Day 3/3, Ford 7/7, Glapthorne 5/5, Goffe 3/3, Greene 4/4, Massinger 12/12, Nabbes 5/5, Shakespeare 27/27, Webster 3/3, Brome 11/12, Shirley 11/12, Jonson 7/8, Lyly 7/8, Dekker 6/7, Marston 5/6, May 4/5, Chapman 8/11, Cartwright 2/3, Davenport 2/3, Middleton 6/9, W. Rowley 2/3, Wilson 2/3, Fletcher 3/5, Marlowe 3/5, Heywood 7/12, Randolph 2/4, Peele 1/5
+   plays nearest another author: 32
+M3 Marlowe-Shakespeare nearest neighbours: none
+   Marlowe's plays nearest: Marlowe, Peele, Marlowe, Peele, Marlowe
+M5 Ward, 30 clusters: adjusted Rand index 0.418
+   smallest cluster with all 27 Shakespeare plays: 93 plays, 66 by others
+M4 shuffles (of 10000) equalling or beating M1: 0; M2: 0; M5: 0
+M6 sections nearest a section by the same author: 582/772 = 75.4%; Shakespeare's: 103/118 = 87.3%
+Good quartos nearest Shakespeare: 11/11; apocrypha nearest Shakespeare: 2/9
+Predictions: P1 holds, P2 holds, P3 holds, P4 holds, P5 holds, P6 holds, P7 fails, P8 fails, P9 fails, P10 fails
+
+==== Predictions by setting ====
+         100   200   300   500  1000  2000
+P1     fails holds holds holds holds holds
+P2     fails holds holds holds holds holds
+P3     fails holds holds fails fails holds
+P4     holds holds holds holds holds holds
+P5     holds holds holds holds holds holds
+P6     holds holds holds holds holds holds
+P7     fails fails fails fails fails fails
+P8     holds holds holds holds fails fails
+P9     fails fails fails holds holds fails
+P10    fails fails fails fails fails fails
