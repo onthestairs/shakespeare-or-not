@@ -1,0 +1,9 @@
+203 plays by 30 dramatists; 1986 matches read, 1184 legal (59.6%).
+Consistency: the second reading agrees with the first on 99 of 100.
+U medians: Inns of Court group 2.18 (Marston 2.18, Ford 2.23, May 0.00); comparison group of 24, 2.04.
+Shakespeare: median U 2.00, rank 18 of 30; median W 5.98, rank 15.
+Above him on U, of Jonson, Middleton and Webster: Jonson, Middleton, Webster.
+Shuffles (10000, seed 1623): Inns group median at least as high as observed in 36.4%; Shakespeare's median in 45.2%.
+
+P1 holds. P2 holds. P3 holds.
+P1 holds, and Shakespeare ranks 11th or lower. #18 is lowered to negligible.
