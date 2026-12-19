@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 67
+Sequence: 1
+Date: 2026-12-19T10:55:31Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:5857ea436c2ab01c4a20101e14416b58126b8efa3c1f3ad449212667ffd7e704
+
+--- /dev/null
++++ b/arguments/067.txt
+@@ -0,0 +1,16 @@
++Argument: 67
++Title: Jonathan Hope's linguistic evidence shows the author was a decade older than Marlowe
++Category: The Case for Oxford
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 21, 53
++Advanced-By: nir2023a
++
++English grammar was changing in the late sixteenth century. The use of the auxiliary "do" was becoming regulated, as in modern "did you go?" in place of "went you?", and some forms of the relative pronoun and of "thou" and "you" were shifting. Jonathan Hope measured these changes in the plays of Shakespeare and his contemporaries [hope1994]. Phoebe Nir says that Hope "developed a method to assess the birth years of various writers based on the changing usages of English", and that "to his surprise" the method found that Shakespeare's plays "seemed to have been written by a man about a decade older than Marlowe", although Marlowe and the Stratford man were born in the same year. A writer born about 1554 is close in age to Oxford, born in 1550 [nir2023a].
++
++== Refutation ==
++
++We have not found this finding in Hope's book, and Nir does not cite a page. Hope's study uses these variables to separate the shares of collaborators in plays written by more than one author, such as Shakespeare's with Fletcher and Middleton, and he accepts Shakespeare of Stratford as the author [hope1994]. The book does not estimate a birth year for any writer.
++
++Variation of this kind depends on region, education, social class and genre as well as on age. Changes that began in London reached the provinces later, so a writer brought up in a Warwickshire market town would be expected to use older forms than a Londoner of the same age. Measures of this sort cannot fix a writer's birth within a decade. If Hope or another linguist is shown to have made the claim, this argument will be revised.
