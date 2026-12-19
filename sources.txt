@@ -449,3 +449,17 @@ Short: Williams 2006
 Author: Robin P. Williams
 Title: Sweet Swan of Avon: Did a Woman Write Shakespeare?
 Published: Berkeley: Wilton Circle Press, 2006
+
+Key: dnb1898
+Short: DNB 1898
+Author: Dictionary of National Biography
+Title: Southwell, Thomas (1592–1637)
+In: Dictionary of National Biography, vol. 53
+Published: London: Smith, Elder, 1898
+
+Key: vch1951
+Short: VCH Warwick 1951
+Author: L. F. Salzman, ed.
+Title: A History of the County of Warwick, vol. 6: Knightlow Hundred
+Published: Victoria County History. London, 1951
+Note: Bilton, pp. 30–35.

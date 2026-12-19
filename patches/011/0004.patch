@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 11
+Sequence: 4
+Date: 2026-12-19T01:44:25Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:c451870f39838024a29e4e0606a7ffd0a8a57441d3d779965fab3cdc3d611c6b
+
+--- a/arguments/011.txt
++++ b/arguments/011.txt
+@@ -13,4 +13,4 @@
+ 
+ Greene's notes are a working memorandum on the enclosure dispute and have no occasion to mention literature. Hall's casebook records cases he treated, and the surviving selection does not appear to include any from before 1617 [schoenbaum1977].
+ 
+-Stratford did record him as a writer once the occasion arose. The monument in Holy Trinity Church, in place by 1623, compares him to Virgil and refers to "all yt He hath writt" (#30). In the 1660s John Ward, vicar of Stratford, noted in his diary that Shakespeare "supplied ye stage with 2 plays every year" and that he died after a "merie meeting" with Drayton and Jonson [chambers1930, vol. 2].
++Stratford did record him as a writer once the occasion arose. The monument in Holy Trinity Church, in place by 1623, compares him to Virgil and refers to "all yt He hath writt" (#30). In the 1660s John Ward, vicar of Stratford, noted in his diary that Shakespeare "supplied ye stage with 2 plays every year" and that "Shakespeare, Drayton and Ben Jhonson had a merry meeting, and it seems drank too hard, for Shakespeare died of a feavour there contracted" [chambers1930, vol. 2].
