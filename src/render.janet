@@ -47,7 +47,9 @@
               (push out ")"))))
   (string out))
 
-(defn blocks [corpus bs]
+(defn blocks
+  "Render blocks to HTML; st is the study whose page they are on, if any."
+  [corpus bs &opt st]
   (def out @"")
   (each [kind x] bs
     (case kind
@@ -60,6 +62,13 @@
                  (push out "<figure class=\"chart\">\n" (research/svg (st :chart) (h :chart-title))
                        "<figcaption>Original research: " link ", registered " (esc (h :registered)) ".</figcaption>\n</figure>\n")
                  (push out "<p class=\"meta\">[Chart pending: " link " has not yet reported.]</p>\n")))
+      :figure (let [[name caption] x
+                    fig (get-in st [:figures name])]
+                (if fig
+                  (push out "<figure class=\"chart\">\n" (research/figure-svg fig)
+                        (if caption (string "<figcaption>" (inline corpus caption) "</figcaption>\n") "")
+                        "</figure>\n")
+                  (push out "<p class=\"meta\">[Missing figure: " (esc name) "]</p>\n")))
       :list (do (push out "<ul>\n")
                 (each i x (push out "<li>" (inline corpus i) "</li>\n"))
                 (push out "</ul>\n"))))
@@ -282,7 +291,7 @@
           "</td></tr>\n"))
   (push out "<tr><th>Files</th><td><code>research/" (esc (st :id)) "/</code></td></tr>\n</table>\n")
   (each [name bs] (st :sections)
-    (push out "<h2>" (esc name) "</h2>\n" (blocks corpus bs)))
+    (push out "<h2>" (esc name) "</h2>\n" (blocks corpus bs st)))
   (when (st :chart)
     (push out "<h2>Data</h2>\n<figure class=\"chart\">\n" (research/svg (st :chart) (h :chart-title)) "</figure>\n"))
   (page corpus state (or (h :title) (st :id)) (string out) dev))

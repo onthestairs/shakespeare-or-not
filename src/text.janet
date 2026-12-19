@@ -70,9 +70,15 @@
       (array/push out tok)))
   out)
 
+(def- figure-line
+  (peg/compile ~(* "figure:" (any " ") (<- (some (+ (range "az" "09") "-"))) (any " ")
+                   (+ (* "|" (any " ") (<- (some 1))) (constant nil)) -1)))
+
 (defn parse-blocks
   "Split a section into blocks: [:para text] [:quote text] [:list items]
-  [:chart study-id]. A chart block is a single line \"chart: <study-id>\"."
+  [:chart study-id] [:figure [name caption]]. A chart block is a single line
+  \"chart: <study-id>\"; a figure block, allowed only in a study, is a single
+  line \"figure: <name>\" or \"figure: <name> | <caption>\"."
   [text]
   (def blocks @[])
   (each chunk (string/split "\n\n" text)
@@ -81,6 +87,8 @@
       (cond
         (and (= 1 (length lines)) (peg/match ~(* "chart:" (any " ") (some (+ (range "az" "09") "-")) -1) (first lines)))
         (array/push blocks [:chart (string/trim (string/slice (first lines) 6))])
+        (and (= 1 (length lines)) (peg/match figure-line (first lines)))
+        (array/push blocks [:figure (peg/match figure-line (first lines))])
         (all |(string/has-prefix? ">" $) lines)
         (array/push blocks [:quote (string/join (map |(string/trim (string/slice $ 1)) lines) " ")])
         (string/has-prefix? "- " (first lines))

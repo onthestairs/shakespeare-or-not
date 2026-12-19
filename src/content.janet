@@ -89,6 +89,17 @@
     (put args n (parse-argument (or (get texts n) (slurp (arg-path n))) n)))
   (def problems @[])
   (def studies (research/load-studies))
+  (eachp [id st] studies
+    (def placed @{})
+    (each [_ bs] (st :sections)
+      (each [kind x] bs
+        (when (= kind :figure)
+          (put placed (x 0) true)
+          (unless (get-in st [:figures (x 0)])
+            (array/push problems (string/format "study %s: no figure %s in figures/" id (x 0)))))))
+    (each name (keys (st :figures))
+      (unless (placed name)
+        (array/push problems (string/format "study %s: figure %s is not placed in STUDY.txt" id name)))))
   (eachp [n a] args
     (each r (a :related)
       (unless (args r) (array/push problems (string/format "argument %d: Related: %d does not exist" n r))))
@@ -97,7 +108,9 @@
     (each [_ bs] (a :sections)
       (each [kind x] bs
         (when (and (= kind :chart) (not (studies x)))
-          (array/push problems (string/format "argument %d: chart of unknown study %s" n x)))))
+          (array/push problems (string/format "argument %d: chart of unknown study %s" n x)))
+        (when (= kind :figure)
+          (array/push problems (string/format "argument %d: figure %s outside a study" n (x 0))))))
     (unless (index-of (a :strength) strengths)
       (array/push problems (string/format "argument %d: Strength: must be one of %s" n (string/join strengths ", "))))
     (unless (find |(= "Refutation" (first $)) (a :sections))
