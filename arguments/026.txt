@@ -1,0 +1,14 @@
+Argument: 26
+Title: Plays not by Shakespeare were published under his name, showing it was a byline anyone could use
+Category: Contemporary Testimony
+Status: standing
+Related: 27
+Advanced-By: ogburn1984, price2001
+
+During Shakespeare's lifetime several plays now agreed not to be his were printed under his name or initials. _The London Prodigal_ (1605) was published "By William Shakespeare" and _A Yorkshire Tragedy_ (1608) as "Written by W. Shakspeare". _Locrine_ (1595), _Thomas Lord Cromwell_ (1602) and _The Puritan_ (1607) bore the initials "W. S." _The Passionate Pilgrim_ (1599), attributed to him on its title page, consists largely of poems by others. Anti-Stratfordians argue that the name functioned as a brand or pseudonym that printers felt free to attach to anything, not as the name of a real author who could object [ogburn1984; price2001].
+
+== Refutation ==
+
+Misattribution shows that the name sold books. Stationers exploited the reputation of a popular author, just as works were falsely attributed to other well-known writers. A brand is valuable precisely because it is associated with a real and recognised writer [shapiro2010].
+
+There is also direct evidence that the author objected. When the 1612 edition of _The Passionate Pilgrim_ added poems by Thomas Heywood under Shakespeare's name, Heywood complained in print that the author was "much offended with M. Jaggard (that altogether unknowne to him) presumed to make so bold with his name" [heywood1612]. The title page was then changed to remove Shakespeare's name. The compilers of the First Folio, his fellow actors, excluded all of these works [chambers1930, vol. 1].
