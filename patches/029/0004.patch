@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 29
+Sequence: 4
+Date: 2026-12-19T01:44:35Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:118f1b12d5c494c2af8064f15ff02521d71a4d3563bf0a0d875d015bece96bf4
+
+--- a/arguments/029.txt
++++ b/arguments/029.txt
+@@ -7,7 +7,7 @@
+ Related: 25, 30
+ Advanced-By: durninglawrence1910, ogburn1984
+ 
+-The engraved portrait by Martin Droeshout on the title page of the First Folio (1623) is one of only two images of Shakespeare with any claim to authenticity. Anti-Stratfordians note its oddities. A distinct line runs from the ear to the chin, as though the face were a mask. The head is too large for the body and looks detached from it. And the doublet appears, according to a 1911 analysis in the trade journal _The Tailor and Cutter_, to have two left fronts, so that the sitter's front is his back. Durning-Lawrence argued that the portrait was a deliberate signal that "Shakespeare" was a mask for another author [durninglawrence1910; ogburn1984].
++The engraved portrait by Martin Droeshout on the title page of the First Folio (1623) is one of only two images of Shakespeare with any claim to authenticity. Anti-Stratfordians note its oddities. A distinct line runs from the ear to the chin, as though the face were a mask. The head is too large for the body and looks detached from it. And the doublet appears, according to a professional tailor writing in 1911, to have two left fronts, so that the sitter's front is his back. Durning-Lawrence argued that the portrait was a deliberate signal that "Shakespeare" was a mask for another author [durninglawrence1910; ogburn1984].
+ 
+ == Refutation ==
+ 
