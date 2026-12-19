@@ -83,6 +83,8 @@ Measures on the test set: each test play, whole and in sections of 5,000 words, 
 
 Blinding. The scripts that count and measure use plays only by a random code, drawn with seed 1623. The key from code to play and author is written to a separate file, which is read only by the scoring script. The analyst will not read, plot or print distances, clusters or sections before the scores have been computed and committed. Since every setting is fixed in advance, the blinding guards chiefly against what the analyst might otherwise do: look at a result and choose. The analyst knows these plays and would recognise many passages; no passage will be shown to the analyst during the analysis.
 
+figure: blinding | How the blinding worked, and the order in which the files were committed. The analysing script saw only the codes; the key was read only by the scoring script, after the results were fixed. The times are those of the commits in the repository.
+
 The analysis is a language model's, Claude Opus 5.5. Everything it does is in the scripts and files listed below and can be checked and rerun. Phase I holds only part of what was printed. The plays used are the transcriptions of single printed copies, with their errors. The view of which plays are of sole authorship is the analyst's reading of the scholarship, recorded play by play in plays.tsv, and it can be disputed.
 
 == Result ==
@@ -98,6 +100,10 @@ Main set, at the primary setting of 500 words:
 - M5: Ward's clusters, cut into 30, agree with the authors with an adjusted Rand index of 0.455. At this setting there is no cluster smaller than the whole tree that holds all of Shakespeare's plays. At 300 words there is one of 30 plays, 3 of them by others; at 1,000 and 2,000, the smallest has over 90.
 - M6: 568 of 772 sections (73.6%) are nearest to a section of another play by the same author; for Shakespeare's, 96 of 118 (81.4%).
 
+figure: authors | M1 by author, at 500 words. Each row is a dramatist; each cell counts his plays whose nearest neighbour is by the dramatist of that column, shaded by its share of the row. Plays nearest their own author fall on the outlined diagonal. The dramatists are in the order of plays.tsv, roughly by date, so the misses among the earliest (Marlowe to Wilson) show as a block near the top left.
+
+figure: shuffles | M1 against M4's 10,000 shuffles of the author labels, at 500 words. With the labels shuffled, between 0% and 12.8% of plays are nearest a play by the same author; with the true labels, 83.7%.
+
 Test set, at the primary setting:
 
 - Every one of the 11 good quartos is nearest to Shakespeare. So are four of the six reported quartos (_Hamlet_ 1603, _Henry V_, _The Merry Wives of Windsor_ and _Romeo and Juliet_ 1597). The other two, _The First Part of the Contention_ and _The True Tragedy of Richard Duke of York_ (the early versions of _2_ and _3 Henry VI_), are nearest to Marlowe.
@@ -107,6 +113,8 @@ Test set, at the primary setting:
 - Of the nine apocryphal plays, only _The Taming of a Shrew_ is nearest to Shakespeare.
 - _Dido, Queen of Carthage_ is nearest to Lyly, with sections nearest to Peele, Lyly and Lyly. _Lust's Dominion_ is nearest to Goffe.
 - With no prediction: _1 Henry VI_ is nearest to Marlowe (sections Marlowe, Shakespeare, Marlowe, Peele); _2 Henry VI_ to Shakespeare (Shakespeare three times, then Marlowe twice); _3 Henry VI_ to Marlowe (Marlowe, Shakespeare, Shakespeare, Marlowe, Shakespeare); _Arden of Faversham_ to Marlowe.
+
+figure: sections | The nearest main-set author of every 5,000-word section of every test play, at 500 words, in order through the play. Sections nearest Shakespeare are black. The plays are in the order of plays.tsv.
 
 Predictions at the primary setting:
 
@@ -142,6 +150,7 @@ The collaborations give mixed results. Fletcher was found in _Henry VIII_ and _T
 - _Checks of the extracted texts._ After prepare.janet ran, the analyst looked at the number of words in the shortest and longest texts, by code, to check the extraction. No text or passage was read.
 - _The name rule._ As registered, it also left out "ile" and "i'le", the common spellings of "I'll", since they are always capitalised. They are not names. This was found after the results were committed, and nothing was changed.
 - _Chart._ chart.csv gives, for each dramatist, the share of his plays nearest to one of his own, at the primary setting. The chart's form was chosen after the result.
+- _Figures._ The four figures on this page were added after the result was reported, and their form was chosen after it. The blinding diagram is drawn by hand from the scripts and the repository's history. The other three are drawn from data written by figures.janet, which reads key.tsv and results/nn.tsv and repeats the shuffles of score.janet with the same seed; they show measures already reported above, and no new measure.
 
 == Data ==
 
@@ -156,3 +165,5 @@ chart.csv, written by score.janet, gives each dramatist's share of plays whose n
 - codes.tsv, key.tsv: the random code of every play, and the key to them.
 - results/: the word list (words.txt), the words left out as names (names.txt), every nearest neighbour (nn.tsv), every merge (merges.tsv) and the scores (score.txt).
 - chart.csv: each dramatist's share of plays nearest to his own, at 500 words.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (authors.grid.csv, shuffles.histogram.csv, sections.strips.csv) and the blinding diagram (blinding.svg).

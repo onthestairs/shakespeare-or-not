@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Times New Roman, Times, serif" font-size="14">
+<defs><marker id="blinding-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="300" y="22" width="450" height="112" fill="none" stroke="#000" stroke-dasharray="5 4"/>
+<text x="525" y="16" text-anchor="middle" font-style="italic">Blind: plays known only by a random code</text>
+<g text-anchor="middle">
+<rect x="10" y="50" width="120" height="64" fill="#fff" stroke="#000"/>
+<text x="70" y="72" font-weight="bold">plays.tsv</text>
+<text x="70" y="90" font-size="12">275 plays, with</text>
+<text x="70" y="104" font-size="12">author and title</text>
+<rect x="160" y="50" width="120" height="64" fill="#fff" stroke="#000"/>
+<text x="220" y="72" font-weight="bold">prepare.janet</text>
+<text x="220" y="90" font-size="12">gives each play</text>
+<text x="220" y="104" font-size="12">a code, P001–P252</text>
+<rect x="310" y="50" width="120" height="64" fill="#fff" stroke="#000"/>
+<text x="370" y="72" font-weight="bold">Coded texts</text>
+<text x="370" y="90" font-size="12">spoken words only;</text>
+<text x="370" y="104" font-size="12">codes.tsv</text>
+<rect x="460" y="50" width="120" height="64" fill="#fff" stroke="#000"/>
+<text x="520" y="72" font-weight="bold">analyse.janet</text>
+<text x="520" y="90" font-size="12">counts words, finds</text>
+<text x="520" y="104" font-size="12">neighbours, clusters</text>
+<rect x="610" y="50" width="130" height="64" fill="#fff" stroke="#000"/>
+<text x="675" y="72" font-weight="bold">Results by code</text>
+<text x="675" y="90" font-size="12">nn.tsv: P147 → P138</text>
+<text x="675" y="104" font-size="12">merges.tsv</text>
+<rect x="160" y="180" width="120" height="64" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="220" y="202" font-weight="bold">key.tsv</text>
+<text x="220" y="220" font-size="12">code → play,</text>
+<text x="220" y="234" font-size="12">author, title</text>
+<rect x="610" y="180" width="130" height="64" fill="#000" stroke="#000"/>
+<text x="675" y="202" font-weight="bold" fill="#fff">score.janet</text>
+<text x="675" y="220" font-size="12" fill="#fff">the only script that</text>
+<text x="675" y="234" font-size="12" fill="#fff">reads the key</text>
+<rect x="610" y="290" width="130" height="48" fill="#fff" stroke="#000"/>
+<text x="675" y="311" font-weight="bold">score.txt</text>
+<text x="675" y="327" font-size="12">M1–M6, P1–P10</text>
+</g>
+<g stroke="#000" stroke-width="1.5" fill="none" marker-end="url(#blinding-arrow)">
+<line x1="130" y1="82" x2="158" y2="82"/>
+<line x1="280" y1="82" x2="308" y2="82"/>
+<line x1="430" y1="82" x2="458" y2="82"/>
+<line x1="580" y1="82" x2="608" y2="82"/>
+<line x1="220" y1="114" x2="220" y2="178"/>
+<line x1="675" y1="114" x2="675" y2="178"/>
+<line x1="280" y1="212" x2="608" y2="212"/>
+<line x1="675" y1="244" x2="675" y2="288"/>
+</g>
+<text x="444" y="204" text-anchor="middle" font-size="12" font-style="italic">not read by analyse.janet</text>
+<text x="10" y="372" font-weight="bold">Order of commits, 19 December 2026</text>
+<line x1="60" y1="400" x2="700" y2="400" stroke="#000"/>
+<g text-anchor="middle" font-size="12">
+<circle cx="60" cy="400" r="5" fill="#000"/>
+<text x="60" y="420" font-weight="bold">13:48 b33903b</text>
+<text x="60" y="436">Question, predictions</text>
+<text x="60" y="450">and play list</text>
+<circle cx="220" cy="400" r="5" fill="#000"/>
+<text x="220" y="420" font-weight="bold">13:51 69875a9</text>
+<text x="220" y="436">Scripts, before</text>
+<text x="220" y="450">any word is counted</text>
+<circle cx="380" cy="400" r="5" fill="#000"/>
+<text x="380" y="420" font-weight="bold">13:52–13:53</text>
+<text x="380" y="436">Two fixes, both</text>
+<text x="380" y="450">before any result</text>
+<circle cx="540" cy="400" r="5" fill="#000"/>
+<text x="540" y="420" font-weight="bold">13:55 e5870b1</text>
+<text x="540" y="436">Codes, key and</text>
+<text x="540" y="450">results, unedited</text>
+<circle cx="700" cy="400" r="5" fill="#000"/>
+<text x="700" y="420" font-weight="bold">13:56 92fe184</text>
+<text x="700" y="436">Result reported</text>
+<text x="700" y="450">in STUDY.txt</text>
+</g>
+</svg>
