@@ -2,6 +2,7 @@ Argument: 7
 Title: Shakespeare alone among his contemporaries leaves no personal literary paper trail
 Category: The Documentary Record
 Status: standing
+Strength: moderate
 Related: 1, 5, 6, 8, 10
 Advanced-By: price2001
 
