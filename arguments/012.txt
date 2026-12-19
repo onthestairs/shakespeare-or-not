@@ -3,6 +3,7 @@ Title: There is no record that Shakespeare attended any school or university
 Category: Education and Family
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 9, 15, 16
 Advanced-By: twain1909, greenwood1908, sac2007
 

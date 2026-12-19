@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 12
+Sequence: 3
+Date: 2026-12-19T01:34:13Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:c35cfa83db78423edf1bca58c42397a2b6e2696a910c508c835615f35d91cf28
+
+--- a/arguments/012.txt
++++ b/arguments/012.txt
+@@ -3,6 +3,7 @@
+ Category: Education and Family
+ Status: standing
+ Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 9, 15, 16
+ Advanced-By: twain1909, greenwood1908, sac2007
+ 
