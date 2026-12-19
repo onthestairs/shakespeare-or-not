@@ -3,6 +3,7 @@ Title: Dugdale's 1656 engraving shows the Stratford monument holding a sack of g
 Category: Portraits and Monuments
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 10, 25, 29, 31
 Advanced-By: greenwood1908, price2001
 
