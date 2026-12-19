@@ -1,0 +1,16 @@
+Argument: 64
+Title: The First Folio was a project of Oxford's family
+Category: The Case for Oxford
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 25, 34, 56
+Advanced-By: nir2023b, anderson2005
+
+The First Folio (1623) is dedicated to "the most noble and incomparable paire of brethren", William Herbert, Earl of Pembroke, and Philip Herbert, Earl of Montgomery [folio1623]. Montgomery was married in 1604 to Susan de Vere, the Earl of Oxford's daughter, and Pembroke had been proposed in 1597 as a husband for her sister Bridget. Oxfordians argue that the Folio was published by Oxford's family and their allies. They point out that 1623 was the year of the crisis over Prince Charles's proposed Spanish marriage, which these Protestant noblemen opposed, and that Oxford's son Henry, the eighteenth Earl, was then in the Tower for speaking against it. The publication of the plays, on this view, was a political act by the author's family, under a name that protected them [nir2023b; anderson2005].
+
+== Refutation ==
+
+The Herbert brothers were the natural dedicatees whoever the author was. Pembroke was Lord Chamberlain from 1615 to 1626, the court officer responsible for the King's Men, and Montgomery succeeded him. The dedication says they had "prosequuted both them, and their Authour living, with so much favour", which describes patrons of the company and its playwright, not his family (#56). The book was a commercial venture by the stationers William Jaggard, Edward Blount and their partners, and its preparation was under way by 1622.
+
+Oxford's family is nowhere mentioned in the Folio, and the volume is not anti-Spanish in any visible way. Oxford's son Henry was released at the end of 1623, after the Spanish match had collapsed. The Folio instead names Shakespeare as a fellow of the actors Heminges and Condell, who signed its prefaces, and places its author at "Stratford" and the Avon (#25). A family publishing the works of its own head would have had every reason to say so once he was nineteen years dead.
