@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 3
+Sequence: 1
+Date: 2026-12-19T01:06:21Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:5aae407f8e4c6031b02b227efac22091e84fc973de4786680be133bd6dba2439
+
+--- /dev/null
++++ b/arguments/003.txt
+@@ -0,0 +1,16 @@
++Argument: 3
++Title: Shakespeare's will mentions no books, manuscripts or literary property
++Category: The Documentary Record
++Status: standing
++Related: 1, 4
++Advanced-By: twain1909, greenwood1908, price2001, sac2007
++
++Shakespeare's will, dated 25 March 1616 and running to three sheets, disposes in detail of houses and land, money, plate, a sword, clothing, a broad silver-gilt bowl and his beds. It makes no mention of books, play manuscripts, unpublished works such as the eighteen plays first printed in the First Folio of 1623, or shares in the Globe and Blackfriars playhouses [chambers1930, vol. 2].
++
++Anti-Stratfordians argue that a man of letters would surely have owned books (the plays draw on scores of them) and would have made some provision for his unpublished writings. Mark Twain's comment was that the will "names in minute detail" household goods but "not a book" [twain1909; price2001].
++
++== Refutation ==
++
++The will leaves "all the rest of my goodes Chattels, Leases, plate, Jewels & household stuffe" to John Hall and Susanna Hall, the residuary legatees. Books would have passed with the residue, and would have been listed only in the inventory of the estate, which does not survive [schoenbaum1977; chambers1930, vol. 2].
++
++The manuscripts of plays written for the King's Men belonged to the company, not to the author. That is why the unpublished plays could be printed in 1623 by his fellows Heminge and Condell, who are themselves remembered in the will (#25). No provision for them was needed or possible [schoenbaum1977]. His shares in the playhouses do not appear because he had apparently disposed of them before his death, as sharers commonly did on retirement [honan1998].
