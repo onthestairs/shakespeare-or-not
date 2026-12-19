@@ -1,0 +1,14 @@
+Argument: 7
+Title: Shakespeare alone among his contemporaries leaves no personal literary paper trail
+Category: The Documentary Record
+Status: standing
+Related: 1, 5, 6, 8, 10
+Advanced-By: price2001
+
+Diana Price compiled a chart of twenty-five writers of the period and searched for ten kinds of documentary evidence that was personal and literary and dated from the writer's lifetime: evidence of education, correspondence on literary matters, evidence of payment for writing, a direct relationship with a patron, original manuscripts, handwritten inscriptions, commendatory verses, books owned, notice at death, and records showing the person to have been a writer. She concludes that Shakespeare is the only writer for whom no such evidence exists in any category [price2001].
+
+== Refutation ==
+
+The result depends on how the categories are defined. Price excludes title pages, the Stationers' Register, and the many printed allusions that name Shakespeare as a writer. These are exactly the kinds of evidence by which the careers of most of her other writers are known [shapiro2010; edmondson2013].
+
+Records from Shakespeare's lifetime that name him as a writer include Francis Meres's _Palladis Tamia_ (1598), which lists twelve of his plays and mentions his "sugred Sonnets among his private friends". The Revels Accounts for 1604–05 record court performances of plays by "Shaxberd". Thomas Heywood's _Apology for Actors_ (1612) reports that the author of poems misattributed to him was "much offended" with the printer Jaggard [heywood1612]. Sir George Buc, Master of the Revels, annotated a copy of _George a Greene_ with information obtained from "W. Sh." about its authorship [chambers1930, vol. 2; edmondson2013].
