@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 27
+Sequence: 1
+Date: 2026-12-19T01:17:40Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:e563af596529a2ae8a54b1f0d0fb26df3ee8be9220d0aa4f88d8e5d4414700c8
+
+--- /dev/null
++++ b/arguments/027.txt
+@@ -0,0 +1,14 @@
++Argument: 27
++Title: The hyphenated form "Shake-speare" signals a pseudonym
++Category: The Name
++Status: standing
++Related: 26, 28
++Advanced-By: durninglawrence1910, ogburn1984
++
++On many title pages and in commendatory verses the name is printed with a hyphen, "Shake-speare". Examples are the 1609 _Shake-speares Sonnets_, the second and third quartos of _Richard II_ (1598) and the 1598 quarto of _Love's Labour's Lost_ [shakespeare1609; chambers1930, vol. 1]. Anti-Stratfordians argue that hyphenation marked invented, descriptive names such as "Martin Mar-prelate" or "Tom Tell-troth". They add that "Shake-speare", the spear-shaker, evokes Pallas Athena, the patron of the arts who is depicted brandishing a spear, and was therefore a pen name [durninglawrence1910; ogburn1984].
++
++== Refutation ==
++
++Hyphenation is inconsistent across the editions. It is used on some title pages and not on others, sometimes for the same work. A hyphenated form also appears where it cannot be a meaningful pseudonym: the 1608 quarto of _King Lear_ reads "M. William Shak-speare", which removes the "spear-shaker" pun. Compositors' practice in setting the name, including the difficulty of setting italic "k" against a following long "s", accounts for hyphens without any hidden meaning [mccrea2005].
++
++Contemporaries who played on the name treated it as belonging to a real man called Will. Thomas Heywood wrote "Mellifluous _Shake-speare_, whose inchanting Quill / Commanded Mirth or Passion, was but _Will_" [heywood1635]. The poet himself puns on "Will" in Sonnets 135 and 136 ("my name is Will") (#35).
