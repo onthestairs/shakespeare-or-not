@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 14
+Sequence: 2
+Date: 2026-12-19T01:33:09Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:1edf3450e6afcb501b60fe6e7c3921c3de5c4163aee6c9b817134b2f9d6499e4
+
+--- a/arguments/014.txt
++++ b/arguments/014.txt
+@@ -2,6 +2,7 @@
+ Title: Shakespeare's daughter Judith could not write her name
+ Category: Education and Family
+ Status: standing
++Strength: weak
+ Related: 13
+ Advanced-By: price2001, sac2007
+ 

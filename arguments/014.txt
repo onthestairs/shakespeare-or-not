@@ -2,6 +2,7 @@ Argument: 14
 Title: Shakespeare's daughter Judith could not write her name
 Category: Education and Family
 Status: standing
+Strength: weak
 Related: 13
 Advanced-By: price2001, sac2007
 
