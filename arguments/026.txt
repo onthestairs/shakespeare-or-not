@@ -3,6 +3,7 @@ Title: Plays not by Shakespeare were published under his name, showing it was a 
 Category: Contemporary Testimony
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 27
 Advanced-By: ogburn1984, price2001
 
