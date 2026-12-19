@@ -1,0 +1,63 @@
+Study: dedications
+Title: Did commoners profess love to the peers they dedicated books to?
+Status: registered
+Registered: 2026-12-19
+Arguments: 33
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Dedications to peers, 1585–1605, by writers who were not peers (%)
+
+This study was registered, and committed to the repository, before any dedication in the corpus was read for it. The analyst has checked only how dedications are marked up: in a slice of the corpus, sections are tagged with a TYPE attribute such as "dedication", "author's dedication" or "translator's dedication". The corpus has been searched before, for the earlier studies, and some dedications may have been seen in passing then. The analyst knows the published discussion: the two dedications to Southampton, the dedication of Nashe's _Unfortunate Traveller_ (1594) to the same earl, and the general view of literary historians that dedicatory language was effusive. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Shakespeare dedicated _Venus and Adonis_ (1593) and _Lucrece_ (1594) to the Earl of Southampton. The second says: "The loue I dedicate to your Lordship is without end ... What I haue done is yours, what I haue to doe is yours, being part in all I haue, deuoted yours." Oxfordians argue that a commoner could not have addressed an earl so (#33). We ask how often writers who were not peers, dedicating a book to a peer in the same years, professed love for the patron, or gave him themselves and all their work.
+
+== Prediction ==
+
+- P1. At least a quarter of the dedications profess love or total devotion, as defined below.
+- P2. Professions of love are at least as common as professions of total devotion.
+- P3. At least one dedication to Southampton by another writer, in 1585–1615, professes love or total devotion.
+
+P1 and P3, if borne out, support the refutation. They are included because we expect them to be true. If they fail, the argument gains.
+
+== Interpretation ==
+
+Write _I_ for the share of sampled dedications that profess love or total devotion, or both. The strength of §33 is then set by this table, which covers every result:
+
+- Fewer than 30 eligible dedications in the corpus: the study is inconclusive, and §33 stays at _weak_.
+- Otherwise, _I_ of 25% or more: such language was ordinary from a commoner to a peer. §33 is lowered to _negligible_.
+- Otherwise, _I_ from 5% up to, but not including, 25%: it was uncommon but not rare. §33 stays at _weak_.
+- Otherwise, _I_ below 5%: it was rare. §33 is raised to _moderate_.
+
+Whatever the outcome, §33 will be revised to report the result, with this study's chart.
+
+== Method ==
+
+Population:
+
+- Use the EEBO-TCP Phase I texts whose source date, the date of the printed book, falls from 1585 to 1605 inclusive.
+- Take every section whose TYPE attribute contains "dedicat", at any level of the text.
+- Keep a section if its first sixty words contain a title of the peerage, in any spelling: earl, countess, viscount, baron, baroness, duke, duchess, marquess or marchioness. These are the candidates.
+
+Sampling and eligibility:
+
+- Put the candidates in a random order, drawn with seed 1594. The analyst reads them in that order until 150 eligible dedications have been coded, or the candidates run out.
+- A candidate is eligible if it is addressed, wholly or in part, to a living peer or peeress, or to the holder of a courtesy title as heir to a peerage. It is not eligible if it is in a language other than English; if it is signed by, or evidently written by, a peer, a peeress or a sovereign; if it is by Shakespeare; or if it is a reprint of a dedication already coded, word for word. Ineligible candidates are recorded with the reason.
+
+Coding. The analyst reads each eligible dedication in full, including its subscription, and records two codes:
+
+- _Love_ (L): the writer, in his own person, professes love or affection for the patron. "The love I bear your Lordship", "my love", and a subscription such as "your Lordship's most loving" all count. Asking for the patron's love or favour does not count, nor does love of virtue, learning or God, nor love that the writer attributes to others.
+- _Total devotion_ (T): the writer gives the patron himself entire, all that he has, or all his present and future work. "Wholly yours", "devoted yours", "all that I have is yours" and "whatsoever I shall hereafter write" all count. Standard formulas of service alone do not: "at your Lordship's commandment", "in all duty", "your humble servant".
+- A dedication may be L, T, both, or neither. The analyst notes the words on which each code rests.
+
+Measures:
+
+- The primary measure is _I_, the share coded L or T or both, with a 95% Wilson interval. L and T are also reported separately.
+- Separately, all candidates in texts dated 1585–1615 whose first sixty words contain "Southampton", in any spelling, are read and coded the same way. They are reported, for P3, but not counted in _I_. Shakespeare's own dedications, if in the corpus, are coded and reported but not counted.
+
+The coding is done by a language model, Claude Opus 5.5. This is a limitation, and is the reason every dedication coded is published with its codes and the words they rest on. Phase I holds only part of what was printed. A dedication tagged without "dedicat" in its TYPE, or not tagged at all, is missed.
+
+== Result ==
+
+Not yet run.
