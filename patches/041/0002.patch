@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 41
+Sequence: 2
+Date: 2026-12-19T01:33:23Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:e0dd333e6f74cfa8266da7fa0fc42608c8e1153ee46e388b66bf884c9d8848f6
+
+--- a/arguments/041.txt
++++ b/arguments/041.txt
+@@ -2,6 +2,7 @@
+ Title: The plays express the philosophy of Francis Bacon and his circle
+ Category: The Case for Bacon
+ Status: standing
++Strength: weak
+ Related: 45
+ Advanced-By: bacon1857, twain1909
+ 

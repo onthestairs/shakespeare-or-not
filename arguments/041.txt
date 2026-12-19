@@ -2,6 +2,7 @@ Argument: 41
 Title: The plays express the philosophy of Francis Bacon and his circle
 Category: The Case for Bacon
 Status: standing
+Strength: weak
 Related: 45
 Advanced-By: bacon1857, twain1909
 
