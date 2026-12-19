@@ -1,0 +1,14 @@
+Argument: 40
+Title: The plays can all be dated before Oxford's death in 1604
+Category: The Case for Oxford
+Status: standing
+Related: 34
+Advanced-By: ogburn1984, anderson2005
+
+The Earl of Oxford died on 24 June 1604. Oxfordians argue that the conventional chronology, which places about a dozen plays after 1604, rests on assumptions and not on documents, since few plays can be dated precisely. On their view the plays usually dated later can be placed before 1604 [ogburn1984; anderson2005]. For example, _The Tempest_ is said to draw on earlier accounts of shipwreck and on Erasmus, not on reports of the wreck of the _Sea Venture_ in Bermuda in 1609. They add that the apparent continuation of new work after 1604 was managed by others who revised and released plays Oxford had left behind.
+
+== Refutation ==
+
+Several plays depend on sources or events after 1604. _The Tempest_ echoes in detail William Strachey's account of the 1609 Bermuda wreck, written in 1610 and circulated in manuscript before its printing in 1625. The Porter's jokes on "equivocation" in _Macbeth_ allude to the trial of the Jesuit Henry Garnet for the Gunpowder Plot in 1606. _Henry VIII_ was a new play when the Globe burned down during its performance in 1613 [wells1987; shapiro2010].
+
+Several late plays are collaborations with younger dramatists whose careers began after Oxford's death. These are _Pericles_ with George Wilkins (about 1607), _Timon of Athens_ with Thomas Middleton, and _Henry VIII_ and _The Two Noble Kinsmen_ with John Fletcher (1613–14) [vickers2002]. The development of the verse, including its rising proportion of feminine endings and run-on lines, continues steadily through this period [wells1987].
