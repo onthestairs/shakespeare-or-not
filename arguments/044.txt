@@ -1,0 +1,14 @@
+Argument: 44
+Title: The Northumberland Manuscript links Bacon's papers with Shakespeare's plays
+Category: The Case for Bacon
+Status: standing
+Related: 42, 43
+Advanced-By: durninglawrence1910
+
+The Northumberland Manuscript, found in 1867 at Northumberland House in London and now at Alnwick Castle, is a collection of copies of writings by Francis Bacon and others. Its outer cover sheet lists the contents, including Bacon's essays and speeches. Scribbled on it are the titles _Richard the second_ and _Richard the third_ (the plays are not in the surviving manuscript), the name "William Shakespeare" written several times, the word "honorificabilitudino", and the name "Mr. ffrauncis Bacon". Baconians argue that the sheet links Bacon's own manuscripts with Shakespeare's plays and suggests that the plays were among Bacon's papers [burgoyne1904; durninglawrence1910].
+
+== Refutation ==
+
+The cover sheet is a scrivener's wrapper, and its scribbles are pen trials by a copyist of the kind common on such sheets. The copyist wrote down names and phrases he had in mind, including the name of a popular author and the titles of two of his popular plays, which had been printed with Shakespeare's name in 1598 [burgoyne1904; schoenbaum1991].
+
+If anything the sheet is evidence that by the later 1590s the name "William Shakespeare" was associated with _Richard II_ and _Richard III_ by a London scribe working on unrelated papers. There is no evidence that the plays were ever copied into the manuscript, or that Bacon had anything to do with the scribbling.
