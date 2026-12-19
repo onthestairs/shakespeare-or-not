@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 43
+Sequence: 1
+Date: 2026-12-19T01:19:35Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:c58ae65780f02a5cd0a69027e0abc67e2b68b69f90300b017abe479a74e34404
+
+--- /dev/null
++++ b/arguments/043.txt
+@@ -0,0 +1,14 @@
++Argument: 43
++Title: "Honorificabilitudinitatibus" in Love's Labour's Lost is an anagram of a Latin claim of Bacon's authorship
++Category: The Case for Bacon
++Status: standing
++Related: 42, 44
++Advanced-By: durninglawrence1910
++
++In _Love's Labour's Lost_ (5.1) the clown Costard uses the word "honorificabilitudinitatibus". Sir Edwin Durning-Lawrence argued that it is an anagram of _Hi ludi F. Baconis nati tuiti orbi_, "These plays, the offspring of F. Bacon, are preserved for the world". He held that it was placed in the play as Bacon's signature. The same word appears among the scribbles on the Northumberland Manuscript (#44), which also contains Bacon's name [durninglawrence1910].
++
++== Refutation ==
++
++The word is not Shakespeare's invention. It is a long-standing scholastic Latin curiosity, cited as an example of an extremely long word by Dante in _De vulgari eloquentia_ (II.vii) in the form _honorificabilitudinitate_, and it was used by other writers of the period. Its appearance in a comic scene about pedantry is a joke about learned language [friedman1957].
++
++Anagrams of so long a string are almost unlimited in number. Alternative "solutions" naming other authors, or saying something else entirely, are easily constructed. An anagram with so many possible solutions carries no information [friedman1957; shapiro2010].
