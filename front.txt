@@ -1,0 +1,14 @@
+Title: The Shakespeare Authorship Question
+Subtitle: A numbered register of the arguments against William Shakespeare of Stratford-upon-Avon as the author of the works published under his name, each with its refutation
+
+This register collects the traditional arguments, advanced since the middle of the nineteenth century, that the man baptised at Stratford-upon-Avon on 26 April 1564 did not write the plays and poems attributed to "William Shakespeare". Each argument is stated as specifically as possible and in the strongest form its proponents have given it, with the works in which it was advanced. Each is followed by the refutation offered by mainstream scholarship, with sources.
+
+The arguments are grouped by subject and numbered. A number, once given, is permanent: it is never reused or reassigned, so that a citation such as §12 always names the same argument. Related arguments are linked from each page. Citations in parentheses are author and date, and point to the list of sources.
+
+== Editorial Policy ==
+
+Every argument may be revised, and contentious ones are expected to be. No revision is ever lost. Each recorded edit is kept as a patch in the project's repository, and the patches are chained together by SHA-256 hashes in a ledger, so the history of any argument can be read in full and cannot be silently rewritten. Every argument page links to its history.
+
+An argument is never deleted. If it is shown to rest on an error of fact (a misread document, say, or a misdated source), it is marked as retracted with the reason, and its text remains in place.
+
+The plain-text sources of this register can be built either as this website or as a printed book.

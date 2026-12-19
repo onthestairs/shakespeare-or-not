@@ -1,0 +1,323 @@
+# Bibliography. One record per source, separated by blank lines.
+# Key is what arguments cite, as [key] or [key, locator]: lower-case letters,
+# a four-digit year, and optionally a letter. Short is how citations display.
+# Optional fields: In (journal or collection), Published, Note, URL.
+
+Key: anderson2005
+Short: Anderson 2005
+Author: Mark Anderson
+Title: "Shakespeare" by Another Name: The Life of Edward de Vere, Earl of Oxford, the Man Who Was Shakespeare
+Published: New York: Gotham Books, 2005
+
+Key: aubrey1898
+Short: Aubrey 1898
+Author: John Aubrey
+Title: 'Brief Lives', Chiefly of Contemporaries, Set Down by John Aubrey, between the Years 1669 & 1696
+Published: Ed. Andrew Clark. 2 vols. Oxford: Clarendon Press, 1898
+
+Key: bacon1857
+Short: D. Bacon 1857
+Author: Delia Bacon
+Title: The Philosophy of the Plays of Shakspere Unfolded
+Published: London: Groombridge and Sons, 1857
+
+Key: baldwin1944
+Short: Baldwin 1944
+Author: T. W. Baldwin
+Title: William Shakspere's Small Latine & Lesse Greeke
+Published: 2 vols. Urbana: University of Illinois Press, 1944
+
+Key: bate1993
+Short: Bate 1993
+Author: Jonathan Bate
+Title: Shakespeare and Ovid
+Published: Oxford: Clarendon Press, 1993
+
+Key: bullough1957
+Short: Bullough 1957–75
+Author: Geoffrey Bullough, ed.
+Title: Narrative and Dramatic Sources of Shakespeare
+Published: 8 vols. London: Routledge and Kegan Paul, 1957–75
+
+Key: burgoyne1904
+Short: Burgoyne 1904
+Author: Frank J. Burgoyne, ed.
+Title: Collotype Facsimile & Type Transcript of an Elizabethan Manuscript Preserved at Alnwick Castle, Northumberland
+Published: London: Longmans, Green, 1904
+
+Key: campbell1859
+Short: Campbell 1859
+Author: John, Lord Campbell
+Title: Shakespeare's Legal Acquirements Considered
+Published: London: John Murray, 1859
+
+Key: chambers1923
+Short: Chambers 1923
+Author: E. K. Chambers
+Title: The Elizabethan Stage
+Published: 4 vols. Oxford: Clarendon Press, 1923
+
+Key: chambers1930
+Short: Chambers 1930
+Author: E. K. Chambers
+Title: William Shakespeare: A Study of Facts and Problems
+Published: 2 vols. Oxford: Clarendon Press, 1930
+
+Key: chettle1592
+Short: Chettle 1592
+Author: Henry Chettle
+Title: Kind-Harts Dreame
+Published: London, [1592]
+
+Key: craig2011
+Short: Craig 2011
+Author: Hugh Craig
+Title: Shakespeare's Vocabulary: Myth and Reality
+In: Shakespeare Quarterly
+Published: 62, no. 1 (2011): 53–74
+
+Key: cressy1980
+Short: Cressy 1980
+Author: David Cressy
+Title: Literacy and the Social Order: Reading and Writing in Tudor and Stuart England
+Published: Cambridge: Cambridge University Press, 1980
+
+Key: donnelly1888
+Short: Donnelly 1888
+Author: Ignatius Donnelly
+Title: The Great Cryptogram: Francis Bacon's Cipher in the So-Called Shakespeare Plays
+Published: Chicago: R. S. Peale, 1888
+
+Key: dugdale1656
+Short: Dugdale 1656
+Author: William Dugdale
+Title: The Antiquities of Warwickshire Illustrated
+Published: London, 1656
+
+Key: durninglawrence1910
+Short: Durning-Lawrence 1910
+Author: Sir Edwin Durning-Lawrence
+Title: Bacon Is Shake-speare
+Published: London: Gay and Hancock, 1910
+
+Key: edmondson2013
+Short: Edmondson and Wells 2013
+Author: Paul Edmondson and Stanley Wells, eds.
+Title: Shakespeare Beyond Doubt: Evidence, Argument, Controversy
+Published: Cambridge: Cambridge University Press, 2013
+
+Key: folio1623
+Short: First Folio 1623
+Author: William Shakespeare
+Title: Mr. William Shakespeares Comedies, Histories, & Tragedies
+Published: London: Isaac Jaggard and Edward Blount, 1623
+Note: Preliminary verses by Ben Jonson, Leonard Digges, Hugh Holland and "I. M."; address "To the great Variety of Readers" signed by John Heminge and Henry Condell.
+
+Key: foster1987
+Short: Foster 1987
+Author: Donald W. Foster
+Title: Master W. H., R.I.P.
+In: PMLA
+Published: 102, no. 1 (1987): 42–54
+
+Key: friedman1957
+Short: Friedman and Friedman 1957
+Author: William F. Friedman and Elizebeth S. Friedman
+Title: The Shakespearean Ciphers Examined
+Published: Cambridge: Cambridge University Press, 1957
+
+Key: greenblatt2004
+Short: Greenblatt 2004
+Author: Stephen Greenblatt
+Title: Will in the World: How Shakespeare Became Shakespeare
+Published: New York: W. W. Norton, 2004
+
+Key: greene1592
+Short: Greene 1592
+Author: Robert Greene [attrib.]
+Title: Greenes, Groats-worth of Witte, Bought with a Million of Repentance
+Published: London: [John Wolfe and John Danter] for William Wright, 1592
+
+Key: greenwood1908
+Short: Greenwood 1908
+Author: George Greenwood
+Title: The Shakespeare Problem Restated
+Published: London: John Lane, 1908
+
+Key: gurr1971
+Short: Gurr 1971
+Author: Andrew Gurr
+Title: Shakespeare's First Poem: Sonnet 145
+In: Essays in Criticism
+Published: 21, no. 3 (1971): 221–26
+
+Key: heywood1612
+Short: Heywood 1612
+Author: Thomas Heywood
+Title: An Apology for Actors
+Published: London: Nicholas Okes, 1612
+
+Key: heywood1635
+Short: Heywood 1635
+Author: Thomas Heywood
+Title: The Hierarchie of the Blessed Angells
+Published: London: Adam Islip, 1635
+
+Key: honan1998
+Short: Honan 1998
+Author: Park Honan
+Title: Shakespeare: A Life
+Published: Oxford: Oxford University Press, 1998
+
+Key: honigmann1985
+Short: Honigmann 1985
+Author: E. A. J. Honigmann
+Title: Shakespeare: The 'Lost Years'
+Published: Manchester: Manchester University Press, 1985
+
+Key: foakes2002
+Short: Foakes 2002
+Author: R. A. Foakes, ed.
+Title: Henslowe's Diary
+Published: 2nd ed. Cambridge: Cambridge University Press, 2002
+
+Key: jonson1616
+Short: Jonson 1616
+Author: Ben Jonson
+Title: The Workes of Benjamin Jonson
+Published: London: William Stansby, 1616
+Note: Includes the Epigrammes.
+
+Key: jonson1641
+Short: Jonson 1641
+Author: Ben Jonson
+Title: Timber: or, Discoveries Made upon Men and Matter
+Published: In The Workes of Benjamin Jonson, vol. 2. London, 1640 [1641]
+
+Key: looney1920
+Short: Looney 1920
+Author: J. Thomas Looney
+Title: "Shakespeare" Identified in Edward de Vere, the Seventeenth Earl of Oxford
+Published: London: Cecil Palmer, 1920
+
+Key: mccrea2005
+Short: McCrea 2005
+Author: Scott McCrea
+Title: The Case for Shakespeare: The End of the Authorship Question
+Published: Westport, CT: Praeger, 2005
+
+Key: nelson2003
+Short: Nelson 2003
+Author: Alan H. Nelson
+Title: Monstrous Adversary: The Life of Edward de Vere, 17th Earl of Oxford
+Published: Liverpool: Liverpool University Press, 2003
+
+Key: ogburn1984
+Short: Ogburn 1984
+Author: Charlton Ogburn
+Title: The Mysterious William Shakespeare: The Myth and the Reality
+Published: New York: Dodd, Mead, 1984
+
+Key: pollard1923
+Short: Pollard 1923
+Author: Alfred W. Pollard, ed.
+Title: Shakespeare's Hand in the Play of Sir Thomas More
+Published: Cambridge: Cambridge University Press, 1923
+Note: Essays by Pollard, W. W. Greg, E. Maunde Thompson, J. Dover Wilson and R. W. Chambers.
+
+Key: pott1883
+Short: Pott 1883
+Author: Mrs Henry Pott [Constance Pott], ed.
+Title: The Promus of Formularies and Elegancies (Being Private Notes, circ. 1594, Hitherto Unpublished) by Francis Bacon
+Published: London: Longmans, Green, 1883
+
+Key: price2001
+Short: Price 2001
+Author: Diana Price
+Title: Shakespeare's Unorthodox Biography: New Evidence of an Authorship Problem
+Published: Westport, CT: Greenwood Press, 2001
+
+Key: roe2011
+Short: Roe 2011
+Author: Richard Paul Roe
+Title: The Shakespeare Guide to Italy: Retracing the Bard's Unknown Travels
+Published: New York: Harper Perennial, 2011
+
+Key: rowe1709
+Short: Rowe 1709
+Author: Nicholas Rowe
+Title: Some Account of the Life, &c. of Mr. William Shakespear
+Published: In The Works of Mr. William Shakespear, vol. 1. London: Jacob Tonson, 1709
+
+Key: sac2007
+Short: Shakespeare Authorship Coalition 2007
+Author: Shakespeare Authorship Coalition
+Title: Declaration of Reasonable Doubt About the Identity of William Shakespeare
+Published: 2007
+URL: https://doubtaboutwill.org/declaration
+
+Key: schoenbaum1977
+Short: Schoenbaum 1977
+Author: S. Schoenbaum
+Title: William Shakespeare: A Compact Documentary Life
+Published: Oxford: Oxford University Press, 1977
+
+Key: schoenbaum1991
+Short: Schoenbaum 1991
+Author: S. Schoenbaum
+Title: Shakespeare's Lives
+Published: New ed. Oxford: Clarendon Press, 1991
+
+Key: shaheen1999
+Short: Shaheen 1999
+Author: Naseeb Shaheen
+Title: Biblical References in Shakespeare's Plays
+Published: Newark: University of Delaware Press, 1999
+
+Key: shakespeare1593
+Short: Venus and Adonis 1593
+Author: William Shakespeare
+Title: Venus and Adonis
+Published: London: Richard Field, 1593
+
+Key: shakespeare1594
+Short: Lucrece 1594
+Author: William Shakespeare
+Title: Lucrece
+Published: London: Richard Field for John Harrison, 1594
+
+Key: shakespeare1609
+Short: Sonnets 1609
+Author: William Shakespeare
+Title: Shake-speares Sonnets. Never before Imprinted
+Published: London: G. Eld for T[homas] T[horpe], 1609
+
+Key: shapiro2010
+Short: Shapiro 2010
+Author: James Shapiro
+Title: Contested Will: Who Wrote Shakespeare?
+Published: New York: Simon & Schuster, 2010
+
+Key: stritmatter2001
+Short: Stritmatter 2001
+Author: Roger A. Stritmatter
+Title: The Marginalia of Edward de Vere's Geneva Bible: Providential Discovery, Literary Reasoning, and Historical Consequence
+Published: PhD diss., University of Massachusetts Amherst, 2001
+
+Key: twain1909
+Short: Twain 1909
+Author: Mark Twain
+Title: Is Shakespeare Dead? From My Autobiography
+Published: New York: Harper & Brothers, 1909
+
+Key: vickers2002
+Short: Vickers 2002
+Author: Brian Vickers
+Title: Shakespeare, Co-Author: A Historical Study of Five Collaborative Plays
+Published: Oxford: Oxford University Press, 2002
+
+Key: wells1987
+Short: Wells and Taylor 1987
+Author: Stanley Wells and Gary Taylor, with John Jowett and William Montgomery
+Title: William Shakespeare: A Textual Companion
+Published: Oxford: Clarendon Press, 1987
