@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 42
+Sequence: 2
+Date: 2026-12-19T01:33:40Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:3987fec9e4104a996dbb8dbb2ee11c5275c3152b920e1f418be23f9d7d0a1aa2
+
+--- a/arguments/042.txt
++++ b/arguments/042.txt
+@@ -2,6 +2,7 @@
+ Title: Donnelly's cipher in the First Folio reveals Bacon as the author
+ Category: The Case for Bacon
+ Status: standing
++Strength: negligible
+ Related: 43, 44
+ Advanced-By: donnelly1888
+ 
