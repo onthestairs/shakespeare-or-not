@@ -21,6 +21,12 @@ Author: Delia Bacon
 Title: The Philosophy of the Plays of Shakspere Unfolded
 Published: London: Groombridge and Sons, 1857
 
+Key: bate2019
+Short: Bate 2019
+Author: Jonathan Bate
+Title: How the Classics Made Shakespeare
+Published: Princeton: Princeton University Press, 2019
+
 Key: baldwin1944
 Short: Baldwin 1944
 Author: T. W. Baldwin
@@ -44,6 +50,12 @@ Short: Burgoyne 1904
 Author: Frank J. Burgoyne, ed.
 Title: Collotype Facsimile & Type Transcript of an Elizabethan Manuscript Preserved at Alnwick Castle, Northumberland
 Published: London: Longmans, Green, 1904
+
+Key: burrow2013
+Short: Burrow 2013
+Author: Colin Burrow
+Title: Shakespeare and Classical Antiquity
+Published: Oxford: Oxford University Press, 2013
 
 Key: campbell1859
 Short: Campbell 1859
@@ -194,6 +206,12 @@ Author: Ben Jonson
 Title: Timber: or, Discoveries Made upon Men and Matter
 Published: In The Workes of Benjamin Jonson, vol. 2. London, 1640 [1641]
 
+Key: ingleby1874
+Short: Ingleby 1874
+Author: C. M. Ingleby
+Title: Shakespeare's Centurie of Prayse
+Published: London, 1874
+
 Key: looney1920
 Short: Looney 1920
 Author: J. Thomas Looney
@@ -205,6 +223,14 @@ Short: McCrea 2005
 Author: Scott McCrea
 Title: The Case for Shakespeare: The End of the Authorship Question
 Published: Westport, CT: Praeger, 2005
+
+Key: moran2022
+Short: Moran 2022
+Author: Tom Moran
+Title: Shakespeare's Latin and Greek
+In: Antigone
+Published: 26 May 2022
+URL: https://antigonejournal.com/2022/05/shakespeare-greek-latin/
 
 Key: nelson2003
 Short: Nelson 2003
