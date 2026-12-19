@@ -1,0 +1,14 @@
+Argument: 19
+Title: The Italian plays show first-hand knowledge of Italian places
+Category: Learning in the Works
+Status: standing
+Related: 17, 22
+Advanced-By: roe2011, anderson2005
+
+Richard Paul Roe spent many years identifying real locations behind settings in the ten plays set wholly or partly in Italy. He argues, for example, that the voyage by water from Verona to Milan in _The Two Gentlemen of Verona_ reflects the canals and rivers then navigable in northern Italy; that "Saint Gregory's well" outside Milan was a real place; that the sycamore grove "westward rooteth from this city side" in _Romeo and Juliet_ can be found outside Verona's walls; and that the topography of Padua and Venice in _The Taming of the Shrew_ and _The Merchant of Venice_ is exact. Roe and Oxfordian writers conclude that the author had travelled in Italy, as Oxford did in 1575–76, and the Stratford man is not known to have done [roe2011; anderson2005].
+
+== Refutation ==
+
+The plays also contain Italian errors and vaguenesses that a traveller would hardly make. In the Folio text of _The Two Gentlemen of Verona_, Speed welcomes Launce "to Padua" in a scene set in Milan. Prospero is put to sea from Milan, and the Verona of the plays has no distinctive geography. Many of Roe's identifications depend on interpreting ambiguous phrases generously [mccrea2005; edmondson2013].
+
+Detailed information about Italian cities was available in England through printed books, such as William Thomas's _Historie of Italie_ (1549) and Lewis Lewkenor's translation of Contarini's _The Commonwealth and Government of Venice_ (1599), as well as through Italian residents and returned travellers in London. Ben Jonson's _Volpone_ is dense with Venetian detail, but Jonson never went to Italy [shapiro2010].
