@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 15
+Sequence: 3
+Date: 2026-12-19T01:33:09Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:65fe22b835dfd6c3d7f2b86a324083870353b7147abf7ab083f9bc40ad56ed3d
+
+--- a/arguments/015.txt
++++ b/arguments/015.txt
+@@ -2,6 +2,7 @@
+ Title: Ben Jonson said Shakespeare had "small Latine, and lesse Greeke", yet the author was learned
+ Category: Education and Family
+ Status: standing
++Strength: weak
+ Related: 12, 16
+ Advanced-By: greenwood1908, ogburn1984
+ 

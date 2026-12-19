@@ -2,6 +2,7 @@ Argument: 15
 Title: Ben Jonson said Shakespeare had "small Latine, and lesse Greeke", yet the author was learned
 Category: Education and Family
 Status: standing
+Strength: weak
 Related: 12, 16
 Advanced-By: greenwood1908, ogburn1984
 
