@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 18
+Sequence: 6
+Date: 2026-12-19T22:19:00Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: quotations from the legal-vocabulary sample
+Result: sha256:99af54b48d191158aef0aa2f97dd7ed4d49267975962296f3fe2b0ae703bbdd3
+
+--- a/arguments/018.txt
++++ b/arguments/018.txt
+@@ -19,4 +19,4 @@
+ 
+ chart: legal-vocabulary
+ 
+-As a control, the study asked first whether the three dramatists known to have trained at the Inns of Court, Marston, Ford and May, use the terms more than the others. They do not, so the count cannot show legal training in anyone, and this argument's rating is unchanged. The reason is that most matches are ordinary words: only about a quarter of those sampled are used in their legal sense. On this measure, though, Shakespeare's plays come 25th of the 30, below Jonson, Middleton and Webster. Nothing in the count supports the premise that he used the vocabulary of the law more than his fellow dramatists. Whether he used it more correctly, the stronger form of the argument, a count cannot test. The full method and every decision are given with the study.
++As a control, the study asked first whether the three dramatists known to have trained at the Inns of Court, Marston, Ford and May, use the terms more than the others. They do not, so the count cannot show legal training in anyone, and this argument's rating is unchanged. The reason is that most matches are ordinary words: only about a quarter of those sampled are used in their legal sense. For every Mistress Page fearing that the devil has Falstaff "in fee-simple, with fine and recouery", there are three like Benedick's "I said thou hadst a fine wit". On this measure, though, Shakespeare's plays come 25th of the 30, below Jonson, Middleton and Webster. Nothing in the count supports the premise that he used the vocabulary of the law more than his fellow dramatists. Whether he used it more correctly, the stronger form of the argument, a count cannot test. The full method and every decision are given with the study.
