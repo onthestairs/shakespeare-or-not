@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 16
+Sequence: 2
+Date: 2026-12-19T01:33:10Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:a9ef6b249160042b47d87eef709f8ba96dde51b03672566fb70d9ba92623f415
+
+--- a/arguments/016.txt
++++ b/arguments/016.txt
+@@ -2,6 +2,7 @@
+ Title: The author read Latin sources that had not been translated into English
+ Category: Learning in the Works
+ Status: standing
++Strength: weak
+ Related: 12, 15, 17, 21
+ Advanced-By: greenwood1908, ogburn1984
+ 
