@@ -1,0 +1,16 @@
+Argument: 31
+Title: The doggerel epitaph on the grave is unworthy of the poet
+Category: Portraits and Monuments
+Status: standing
+Related: 30
+Advanced-By: twain1909, ogburn1984
+
+The stone over Shakespeare's grave in the chancel of Holy Trinity Church bears no name, only the verse:
+
+> Good frend for Iesus sake forbeare, To digg the dvst encloased heare: Bleste be ye man yt spares thes stones, And cvrst be he yt moves my bones.
+
+Mark Twain and later doubters held these lines up as the only verse that can be connected to the Stratford man's own hand or wishes, and found them a doggerel unthinkable from the author of the plays [twain1909; ogburn1984].
+
+== Refutation ==
+
+Nothing shows that Shakespeare wrote the epitaph. The attribution is a local tradition first recorded in the 1690s. In 1693 a visitor named Dowdall reported that the clerk who showed him the church said Shakespeare had written it himself [chambers1930, vol. 2]. Even if he did, the verse is an inscription with a practical purpose, not a poem. Bones in the chancel were liable to be moved to the charnel house to make room for new burials. The plain curse is addressed to the sexton and the ordinary parishioner, and it worked: the grave has never been opened [schoenbaum1977].
