@@ -4,6 +4,9 @@
 
 (def statuses {"standing" true "retracted" true})
 
+# How well an argument survives its refutation; defined in front.txt.
+(def strengths ["strong" "moderate" "weak" "negligible"])
+
 (defn arg-path [n] (string/format "arguments/%03d.txt" n))
 
 (defn argument-files
@@ -36,6 +39,7 @@
     :title (h :title)
     :category (h :category)
     :status (h :status)
+    :strength (h :strength)
     :retracted (h :retracted)
     :related (map scan-number (comma-list (h :related)))
     :advanced-by (comma-list (h :advanced-by))
@@ -87,6 +91,8 @@
       (unless (args r) (array/push problems (string/format "argument %d: Related: %d does not exist" n r))))
     (each k (a :advanced-by)
       (unless ((sources :by-key) k) (array/push problems (string/format "argument %d: Advanced-By: unknown source %s" n k))))
+    (unless (index-of (a :strength) strengths)
+      (array/push problems (string/format "argument %d: Strength: must be one of %s" n (string/join strengths ", "))))
     (unless (find |(= "Refutation" (first $)) (a :sections))
       (array/push problems (string/format "argument %d: no == Refutation == section" n)))
     (walk-inline a

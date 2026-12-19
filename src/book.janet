@@ -87,6 +87,8 @@
         (when (= "retracted" (a :status))
           (push out "#block(stroke: 1pt, inset: 6pt, width: 100%)[*Retracted.* "
                        (inline corpus (a :retracted)) "]\n\n"))
+        (when (a :strength)
+          (push out "#text(size: 8.5pt)[Strength: " (esc (a :strength)) "]\n\n"))
         (unless (empty? (a :advanced-by))
           (push out "#text(size: 8.5pt)[Advanced by: "
                        (string/join (map |(string "#link(<src-" $ ">)[" (esc (render/cite-text (corpus :sources) [$])) "]")

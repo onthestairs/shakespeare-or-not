@@ -54,3 +54,5 @@ pre.diff .hunk { font-style: italic; }
   body { font-size: 11pt; max-width: none; }
 }
 .missing { border-bottom: 1px dashed #000; color: #555; }
+.strength { font-variant: small-caps; }
+table.toc td.str { font-variant: small-caps; font-size: 0.85em; text-align: right; white-space: nowrap; padding-left: 1em; color: #333; }

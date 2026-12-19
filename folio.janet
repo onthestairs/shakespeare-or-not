@@ -129,6 +129,7 @@
                      "Title: " (if (empty? (o :pos)) "Untitled" (string/join (o :pos) " ")) "\n"
                      "Category: \n"
                      "Status: standing\n"
+                     "Strength: \n"
                      "Related: \n"
                      "Advanced-By: \n"
                      "\n"

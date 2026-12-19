@@ -102,6 +102,9 @@
   (push out "<h1>&sect;" (a :n) ". " (inline corpus (a :title)) "</h1>\n")
   (when (= "retracted" (a :status))
     (push out "<div class=\"banner\"><p><b>Retracted.</b> " (inline corpus (a :retracted)) "</p></div>\n"))
+  (when (a :strength)
+    (push out "<p class=\"meta\">Strength: <a class=\"strength\" href=\"index.html#strength\">"
+          (esc (a :strength)) "</a></p>\n"))
   (unless (empty? (a :advanced-by))
     (push out "<p class=\"meta\">Advanced by: "
                  (string/join (map |(string "<a href=\"sources.html#" (esc $) "\">"
@@ -208,7 +211,8 @@
   (push out "<h1>" (inline corpus (fh :title)) "</h1>\n")
   (when (fh :subtitle) (push out "<p class=\"subtitle\">" (inline corpus (fh :subtitle)) "</p>\n"))
   (each [name bs] (get-in corpus [:front :sections])
-    (push out "<h2>" (esc name) "</h2>\n" (blocks corpus bs)))
+    (push out "<h2 id=\"" (string/ascii-lower (string/replace-all " " "-" name)) "\">"
+          (esc name) "</h2>\n" (blocks corpus bs)))
   (unless (empty? (corpus :problems))
     (push out "<div class=\"banner\"><p><b>Problems</b> (shown in preview; <code>folio check</code> fails on these):</p><ul>\n")
     (each p (corpus :problems) (push out "<li>" (esc p) "</li>\n"))
@@ -220,7 +224,8 @@
       (def a (get-in corpus [:args n]))
       (when (= c (a :category))
         (push out "<tr><td class=\"num\">&sect;" n ".</td><td><a href=\"" (arg-href n) "\">"
-                     (inline corpus (a :title)) "</a>" (status-mark a) "</td></tr>\n")))
+                     (inline corpus (a :title)) "</a>" (status-mark a) "</td>"
+              "<td class=\"str\">" (esc (or (a :strength) "")) "</td></tr>\n")))
     (push out "</table>\n"))
   (page corpus state (fh :title) (string out) dev))
 
