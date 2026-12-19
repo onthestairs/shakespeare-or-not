@@ -1,0 +1,20 @@
+Folio-Patch: 1
+Argument: 53
+Sequence: 2
+Date: 2026-12-19T13:57:14Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Report the stylometry study
+Result: sha256:66cdb988deab6547ebd2c53a63124d30c11ff83a6061dd3f97a5fd4bd4ef9a22
+
+--- a/arguments/053.txt
++++ b/arguments/053.txt
+@@ -14,3 +14,9 @@
+ Word-length distribution is a crude measure, much influenced by genre and form. C. B. Williams showed in 1975 that the difference Mendenhall found between Shakespeare and Bacon arose because Mendenhall compared Shakespeare's verse with Bacon's prose. Verse and prose by the same writer differ in the same way. Marlowe and Shakespeare both wrote blank verse for the same stage in the same decade, so similar curves are to be expected [williams1975].
+ 
+ Modern stylometric methods based on the frequencies of common function words and on other markers distinguish Marlowe's writing from Shakespeare's consistently [elliott1996; taylor2016].
++
++This register has run its own test (research/stylometry). It was registered before anything was counted, and its settings were fixed in advance. It took 203 plays of agreed single authorship by 30 dramatists of 1580–1642 from EEBO-TCP, counted their 500 commonest words other than names, and asked which other play each play was nearest to. Five plays in six were nearest to a play by the same author, and no random shuffle of the authors' names, in 10,000, did as well. The chart gives each dramatist's share:
++
++chart: stylometry
++
++Twenty-six of Shakespeare's 27 plays were nearest to another of his. None was nearest to Marlowe, except _Henry V_ at the crudest setting tried, of 100 words. One of Marlowe's five plays, _The Jew of Malta_ in its edition of 1633, was nearest to Shakespeare's _The Taming of the Shrew_, so the study's prediction that no such pair would be found failed, by that one play. Marlowe's other plays were nearest to his own or to Peele's. On a method that tells most dramatists of the period apart, Marlowe and Shakespeare are two writers, not one.
