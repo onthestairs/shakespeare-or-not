@@ -15,3 +15,6 @@ _book/
 
 # research corpora (large, downloaded by the study scripts)
 corpora/
+
+# stylometry: extracted texts (rebuilt by research/stylometry/prepare.janet)
+research/stylometry/build/
