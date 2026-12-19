@@ -3,6 +3,7 @@ Title: The documented life is that of a grain-hoarder, moneylender and litigant
 Category: The Documentary Record
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 7, 11
 Advanced-By: twain1909, price2001
 
