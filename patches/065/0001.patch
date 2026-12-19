@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 65
+Sequence: 1
+Date: 2026-12-19T10:55:25Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:02a473f09ea10ecac41c93b47b39c20b1fc814b6147e94a16c732bcd4efae01a
+
+--- /dev/null
++++ b/arguments/065.txt
+@@ -0,0 +1,16 @@
++Argument: 65
++Title: The Countess of Oxford's will kept up an allowance to her "dumb man"
++Category: The Case for Oxford
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 47, 66
++Advanced-By: nir2024b, nir2023b
++
++Elizabeth Trentham, Oxford's widow, made her will in November 1612 and died a few weeks later [tna1613]. Phoebe Nir says that the will orders the continued payment of an annual allowance to someone the Countess called her "dumb man", until his death. She suggests that this was the Stratford man, a front ("dumb" in the sense of silent) who was paid by Oxford's family, in theatre shares and in cash, for the danger of claiming politically sensitive writings as his own [nir2024b; nir2023b].
++
++== Refutation ==
++
++We have found no evidence for this bequest. Descriptions of the will list bequests to the Countess's son, relatives, friends and servants, to the poor of Hackney and Castle Hedingham, and to London prisons and hospitals, but none that we have seen mentions a "dumb man", and Nir does not cite the passage [tna1613]. If the words are found in the will, this argument will be revised.
++
++If the bequest exists, a "dumb man" in a will of 1612 is most naturally a mute servant or dependant, whom a charitable household might well support for life. Nothing would connect him with Stratford. The Stratford man was a prosperous householder there, with his own income from land, tithes and his share in the King's Men, and he was named in his own will in 1616.
