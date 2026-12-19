@@ -4,6 +4,7 @@
 # Writes candidates.tsv with forty words of context either side.
 #
 #   janet research/elegies/extract.janet   (from the project root)
+#   janet research/elegies/extract.janet corpora/eebo-tcp1 research/elegies/beaumont.tsv research/elegies/beaumont-candidates.tsv
 
 (import ../ever-living/extract :as eebo)
 (import ../ever-living/summarise :as tsv)
@@ -35,8 +36,8 @@
   (def name (first (string/split "," writer)))
   (last (string/split " " name)))
 
-(defn main [_ &opt corpus-dir]
-  (def roster (seq [r :in (tsv/read-tsv (string dir "/roster.tsv"))]
+(defn main [_ &opt corpus-dir roster-file out-file]
+  (def roster (seq [r :in (tsv/read-tsv (or roster-file (string dir "/roster.tsv")))]
                 (def spellings (string/split "|" (r :spellings)))
                 (merge r {:died (scan-number (r :died))
                           :slug (slug (r :writer))
@@ -78,6 +79,7 @@
                 "\n"))))))
     (when (= 0 (mod (+ n 1) 2000))
       (eprint (+ n 1) "/" (length files) " files, " in-range " in range")))
-  (spit (string dir "/candidates.tsv") out)
+  (def out-path (or out-file (string dir "/candidates.tsv")))
+  (spit out-path out)
   (print (length files) " files; " in-range " dated " first-year "-" last-year "; "
-         (sum (values counts)) " candidates -> " dir "/candidates.tsv"))
+         (sum (values counts)) " candidates -> " out-path))
