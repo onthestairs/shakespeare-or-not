@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 14
+Sequence: 1
+Date: 2026-12-19T01:17:34Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:342b2306945936f69389e259139f16563f3421ea49502ef5853041175eb5856a
+
+--- /dev/null
++++ b/arguments/014.txt
+@@ -0,0 +1,14 @@
++Argument: 14
++Title: Shakespeare's daughter Judith could not write her name
++Category: Education and Family
++Status: standing
++Related: 13
++Advanced-By: price2001, sac2007
++
++Judith Shakespeare, the poet's younger daughter, made a mark when she witnessed a deed in 1611. Her sister Susanna Hall could sign her name, but anti-Stratfordians cite an anecdote by the physician James Cooke, in his preface to John Hall's _Select Observations_ (1657), as evidence that she could not recognise her late husband's handwriting. They argue that a great writer would have made sure his own children could read and write [price2001; sac2007].
++
++== Refutation ==
++
++Literacy among women in early modern England was low across all classes below the gentry. Cressy estimates that about ninety per cent of women could not sign their names in the early seventeenth century [cressy1980]. Judith's mark is typical of her time and place, not evidence about her father.
++
++Susanna could write her name, and her epitaph calls her "Witty above her sexe". Cooke's anecdote is not clearly a test of her literacy. He records that she showed him the manuscripts and was cautious in parting with them, and the story bears more than one reading [schoenbaum1977].
