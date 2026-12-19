@@ -55,13 +55,23 @@
 (def- ever-living
   (peg/compile ~(* (! (> -1 (range "az"))) "e" (set "uv") "er" (? (set "- ")) "l" (set "iy") (set "uv") "ing")))
 
+# Context windows are cut by bytes, so the outermost word may be a fragment
+# of a multi-byte character; it is always dropped.
 (defn- words-before [s i n]
-  (def ws (string/split " " (string/trim (string/slice s (max 0 (- i (* 12 n))) i))))
+  (def from (max 0 (- i (* 12 n))))
+  (def ws (string/split " " (string/trim (string/slice s from i))))
+  (when (> from 0) (array/remove ws 0))
   (string/join (array/slice ws (max 0 (- (length ws) n))) " "))
 
 (defn- words-after [s i n]
-  (def ws (string/split " " (string/trim (string/slice s i (min (length s) (+ i (* 12 n)))))))
+  (def to (min (length s) (+ i (* 12 n))))
+  (def ws (string/split " " (string/trim (string/slice s i to))))
+  (when (< to (length s)) (array/pop ws))
   (string/join (array/slice ws 0 (min n (length ws))) " "))
+
+(defn- short-title [t]
+  (if (<= (length t) 120) t
+    (string/slice t 0 (or (last (string/find-all " " (string/slice t 0 120))) 0))))
 
 (defn- tsv-safe [s] (string/replace-all "\t" " " s))
 
@@ -86,7 +96,7 @@
         (def len (length (first (peg/match ~(<- (thru "ing")) lower i))))
         (def m (string/slice text i (+ i len)))
         (buffer/push out (string/join (map tsv-safe
-                                           [(string id "-" (+ k 1)) (string year) (string/slice title 0 (min 120 (length title)))
+                                           [(string id "-" (+ k 1)) (string year) (short-title title)
                                             m (words-before text i context-words)
                                             (words-after text (+ i (length m)) context-words)])
                                       "\t")
