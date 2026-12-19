@@ -2,6 +2,7 @@ Argument: 33
 Title: The dedications to Southampton are too intimate for a commoner to have written
 Category: The Poems and Sonnets
 Status: standing
+Strength: weak
 Related: 20, 32
 Advanced-By: ogburn1984, anderson2005
 
