@@ -2,6 +2,7 @@ Argument: 10
 Title: Shakespeare's death in 1616 passed without public notice or published elegy
 Category: The Documentary Record
 Status: standing
+Strength: moderate
 Related: 7, 25
 Advanced-By: price2001, sac2007
 
