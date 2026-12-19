@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 53
+Sequence: 1
+Date: 2026-12-19T01:36:48Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Initial version
+Result: sha256:cbeece257406c331efafc67947fb1b8c39c12659a82e23133b15e5308e0834ef
+
+--- /dev/null
++++ b/arguments/053.txt
+@@ -0,0 +1,16 @@
++Argument: 53
++Title: Mendenhall's word-length measurements found Marlowe's style indistinguishable from Shakespeare's
++Category: The Case for Marlowe
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 52
++Advanced-By: hoffman1955
++
++In 1901 the physicist T. C. Mendenhall published the results of counting the lengths of hundreds of thousands of words, with the help of assistants, to produce the characteristic curve of each author's word lengths. Shakespeare's curve differed clearly from Bacon's, but it matched Marlowe's almost exactly. Mendenhall observed that the agreement between Shakespeare and Marlowe was as close as that between different works by the same author [mendenhall1901]. Marlovians cite the study as objective evidence that Marlowe and Shakespeare were one writer [hoffman1955].
++
++== Refutation ==
++
++Word-length distribution is a crude measure, much influenced by genre and form. C. B. Williams showed in 1975 that the difference Mendenhall found between Shakespeare and Bacon arose because Mendenhall compared Shakespeare's verse with Bacon's prose. Verse and prose by the same writer differ in the same way. Marlowe and Shakespeare both wrote blank verse for the same stage in the same decade, so similar curves are to be expected [williams1975].
++
++Modern stylometric methods based on the frequencies of common function words and on other markers distinguish Marlowe's writing from Shakespeare's consistently [elliott1996; taylor2016].
