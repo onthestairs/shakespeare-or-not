@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 21
+Sequence: 2
+Date: 2026-12-19T01:33:28Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:acb2fb47d3fa66246957adeb8c151af87398c518545d03edaf449dc0200f3ba8
+
+--- a/arguments/021.txt
++++ b/arguments/021.txt
+@@ -2,6 +2,7 @@
+ Title: The size of the author's vocabulary implies an exceptional education
+ Category: Learning in the Works
+ Status: standing
++Strength: negligible
+ Related: 16
+ 
+ It is frequently stated that Shakespeare's works use a vocabulary of some 17,000 to 29,000 different words, far more than any contemporary, and that he coined well over a thousand words recorded first in his works. In authorship debates these figures are often taken to show a breadth of learning that a provincial grammar-school boy could not have acquired [craig2011].
