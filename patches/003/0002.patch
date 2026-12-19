@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 3
+Sequence: 2
+Date: 2026-12-19T01:32:59Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as moderate
+Result: sha256:c70dbbef2f20c1484d34e5181225262045d9c2b59ae9fc8fae8eea35ae15271d
+
+--- a/arguments/003.txt
++++ b/arguments/003.txt
+@@ -2,6 +2,7 @@
+ Title: Shakespeare's will mentions no books, manuscripts or literary property
+ Category: The Documentary Record
+ Status: standing
++Strength: moderate
+ Related: 1, 4
+ Advanced-By: twain1909, greenwood1908, price2001, sac2007
+ 

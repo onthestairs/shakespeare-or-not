@@ -2,6 +2,7 @@ Argument: 3
 Title: Shakespeare's will mentions no books, manuscripts or literary property
 Category: The Documentary Record
 Status: standing
+Strength: moderate
 Related: 1, 4
 Advanced-By: twain1909, greenwood1908, price2001, sac2007
 
