@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 30
+Sequence: 2
+Date: 2026-12-19T01:33:33Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:fc5588ae9dc01faab1993ca443ddef234c72d0df84daa354ba937cc6f87d1882
+
+--- a/arguments/030.txt
++++ b/arguments/030.txt
+@@ -2,6 +2,7 @@
+ Title: Dugdale's 1656 engraving shows the Stratford monument holding a sack of grain, not a pen
+ Category: Portraits and Monuments
+ Status: standing
++Strength: negligible
+ Related: 10, 25, 29, 31
+ Advanced-By: greenwood1908, price2001
+ 

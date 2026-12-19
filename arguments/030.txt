@@ -2,6 +2,7 @@ Argument: 30
 Title: Dugdale's 1656 engraving shows the Stratford monument holding a sack of grain, not a pen
 Category: Portraits and Monuments
 Status: standing
+Strength: negligible
 Related: 10, 25, 29, 31
 Advanced-By: greenwood1908, price2001
 
