@@ -3,6 +3,7 @@ Title: Henslowe's diary, which records payments to dozens of playwrights, never 
 Category: The Documentary Record
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 7
 Advanced-By: price2001
 
