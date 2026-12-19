@@ -80,7 +80,8 @@
   [rows &opt title]
   (def bar-h 20)
   (def gap 8)
-  (def label-w 230)
+  # Wide enough for the longest label, at about 7px a character.
+  (def label-w (max 230 (+ 8 (* 7 (max 0 ;(map |(length (string ($ 0))) rows))))))
   (def plot-w 300)
   (def top (if title 30 8))
   (def width (+ label-w plot-w 70))
@@ -204,14 +205,18 @@
 (defn- svg-histogram
   "Rows x,count,label: bars of the given counts over bins starting at x, and
   a marked vertical line at each x whose label is not empty (its count may
-  be empty). The header names the axes."
+  be empty). The header names the axes. The axis is marked in tens, or in
+  ones when the data span 12 or less."
   [{:header header :rows rows}]
   (def bins (seq [[x c l] :in rows :when (empty? l)] [(scan-number x) (scan-number c)]))
   (def marks (seq [[x c l] :in rows :unless (empty? l)] [(scan-number x) l]))
   (def xs (sorted (map first bins)))
   (def bin-w (if (> (length xs) 1) (min ;(seq [i :range [1 (length xs)]] (- (xs i) (xs (- i 1))))) 1))
-  (def x-min (* 10 (math/floor (/ (min ;(map first bins) ;(map first marks)) 10))))
-  (def x-max (* 10 (math/ceil (/ (max ;(map |(+ (first $) bin-w) bins) ;(map first marks)) 10))))
+  (def lo (min ;(map first bins) ;(map first marks)))
+  (def hi (max ;(map |(+ (first $) bin-w) bins) ;(map first marks)))
+  (def step (if (> (- hi lo) 12) 10 1))
+  (def x-min (* step (math/floor (/ lo step))))
+  (def x-max (* step (math/ceil (/ hi step))))
   (def c-max (max 1 ;(map last bins)))
   (def left 60)
   (def plot-w 480)
@@ -229,7 +234,7 @@
   (buffer/push out
     (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" left (+ top plot-h) (+ left plot-w) (+ top plot-h))
     (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" left top left (+ top plot-h)))
-  (loop [t :range-to [x-min x-max 10]]
+  (loop [t :range-to [x-min x-max step]]
     (buffer/push out
       (string/format "<line x1=\"%g\" y1=\"%d\" x2=\"%g\" y2=\"%d\" stroke=\"#000\"/>\n" (px t) (+ top plot-h) (px t) (+ top plot-h 5))
       (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-size=\"12\">%d</text>\n" (px t) (+ top plot-h 18) t)))
