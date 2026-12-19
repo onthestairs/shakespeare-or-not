@@ -3,6 +3,7 @@ Title: Hamlet's capture by pirates repeats an episode from Oxford's life
 Category: The Case for Oxford
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 37
 Advanced-By: ogburn1984, anderson2005
 

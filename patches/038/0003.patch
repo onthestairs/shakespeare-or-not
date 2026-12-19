@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 38
+Sequence: 3
+Date: 2026-12-19T01:34:48Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:4361719177c673ef820b21b15a53d22b85c209c19f28be0dcb4307a2e8172779
+
+--- a/arguments/038.txt
++++ b/arguments/038.txt
+@@ -3,6 +3,7 @@
+ Category: The Case for Oxford
+ Status: standing
+ Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 37
+ Advanced-By: ogburn1984, anderson2005
+ 
