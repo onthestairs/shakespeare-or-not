@@ -1,0 +1,14 @@
+Argument: 41
+Title: The plays express the philosophy of Francis Bacon and his circle
+Category: The Case for Bacon
+Status: standing
+Related: 45
+Advanced-By: bacon1857, twain1909
+
+Delia Bacon (no relation to Francis) argued in 1857 that the plays were the work of a group of philosophers and statesmen led by Francis Bacon and including Sir Walter Ralegh and Edmund Spenser. In her view they used the stage to teach a political philosophy, opposed to tyranny, that could not be published openly under Elizabeth and James. The philosophy of the plays, she argued, was that of Bacon's _Advancement of Learning_ and his other writings, and the plays' authorship had to be concealed for political safety [bacon1857]. Mark Twain, though he did not commit himself to Bacon, found the case for a learned author persuasive [twain1909].
+
+== Refutation ==
+
+Delia Bacon's book identifies no documentary evidence and rests on her reading of the plays' meaning. Similarities between the plays and Bacon's thought are of the kind that can be found between any two writers of one age who drew on the same classical and humanist commonplaces [shapiro2010; schoenbaum1991].
+
+The styles of the two writers are strikingly different, and Bacon's surviving verse, his metrical versions of certain psalms (1625), shows no gift for poetry. Bacon's career as lawyer, politician and philosopher is well documented and leaves no room in which the writing of nearly forty plays could be concealed. Stylometric comparisons have consistently distinguished Bacon's writing from Shakespeare's [mccrea2005].
