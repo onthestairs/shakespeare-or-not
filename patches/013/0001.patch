@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 13
+Sequence: 1
+Date: 2026-12-19T01:17:34Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:b01dfb0fb34fa655b573a8ab49bae6c2aff09dea72b3fb7a69748f84ec40d1c0
+
+--- /dev/null
++++ b/arguments/013.txt
+@@ -0,0 +1,14 @@
++Argument: 13
++Title: Shakespeare's parents signed with marks and were presumably illiterate
++Category: Education and Family
++Status: standing
++Related: 14
++Advanced-By: twain1909, price2001
++
++John Shakespeare, the poet's father, authenticated borough documents with a mark, sometimes drawn as a pair of glover's compasses, not a signature. Mary Arden, his mother, also signed with a mark. Anti-Stratfordians argue that a household in which neither parent could write is an implausible origin for the most literate writer in the language [twain1909; price2001].
++
++== Refutation ==
++
++Making a mark was not reliable evidence of illiteracy in the sixteenth century. Reading was taught before writing, and many people who could read never learned to write, while some who could write used a mark by habit or convention [cressy1980]. John Shakespeare held offices in Stratford that involved accounts and records, including chamberlain and bailiff, the town's chief officer [schoenbaum1977].
++
++In any case, the literacy of a writer's parents tells us little. Marlowe was the son of a Canterbury shoemaker, and Jonson the stepson of a bricklayer. The question is what education the son received (#12).
