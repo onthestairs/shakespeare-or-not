@@ -1,0 +1,76 @@
+Study: legal-uses
+Title: Counting only legal uses: is Shakespeare's use of the terms of English law unusual among the dramatists of 1580–1642?
+Status: registered
+Registered: 2026-12-19
+Arguments: 18
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Legal uses of technical terms of law per 10,000 words, median play, by dramatist
+
+This study follows the legal-vocabulary study and repairs its main weakness. It will be registered, and committed to the repository, before any match is read.
+
+What the analyst already knows. The analyst ran the legal-vocabulary study and knows its result: the three dramatists trained at the Inns of Court did not score above the rest, so its control failed, and Shakespeare ranked 25th of 30. The analyst knows each dramatist's median rate on that measure, and has read 200 matches, 47 of them legal uses, and has seen which plays those 47, and a few others, came from. The analyst has not looked at which terms any dramatist used. A result here that agrees with the first study is therefore weaker evidence than a fresh study would be, and should be read as such. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such.
+
+== Question ==
+
+The legal-vocabulary study counted every match of the terms in Rastell's glossary of 1595. Only 23.5% of a sample of its matches were legal uses. Most were ordinary words that are also terms of law, such as "fine", "pound", "sake" and "charge", and they swamped the count. Its control failed, perhaps for that reason.
+
+This study counts only legal uses. It keeps the technical terms of the glossary, which are rare in ordinary writing, and reads every one of their matches in the plays, marking each as a legal use or not. We ask the same questions as before:
+
+- how often each dramatist's plays use the terms of English law in their legal sense;
+- whether the dramatists trained at the Inns of Court use them more often than the rest, so that the measure can detect legal training at all;
+- where Shakespeare falls among the 30 dramatists.
+
+As before, the study does not judge whether a term is used correctly.
+
+== Prediction ==
+
+The predictions are those of the legal-vocabulary study, on the new measure, U.
+
+- P1 (control). The median U of the three dramatists trained at the Inns of Court is higher than the median of the 24 other dramatists' medians.
+- P2. Shakespeare's median U ranks 11th or lower of the 30 dramatists.
+- P3. At least two of Jonson, Middleton and Webster have a higher median U than Shakespeare.
+
+== Interpretation ==
+
+Shakespeare's rank is his place among the 30 dramatists by median U, 1 being the highest. Ties are broken in his favour. The table is that of the legal-vocabulary study:
+
+- P1 fails: the measure does not separate the dramatists trained in law from the rest, so it cannot show whether anyone's use of legal terms points to training. Shakespeare's rank is reported but not used. #18 stays _weak_.
+- P1 holds, and Shakespeare ranks 1st to 3rd and above all three Inns of Court dramatists: his use of legal terms is exceptional even against men trained in law. The premise is supported, and #18 is raised to _moderate_.
+- P1 holds, and Shakespeare ranks 1st to 10th but the case above does not apply: his use is high but not exceptional. #18 stays _weak_, and its refutation is revised to give his rank.
+- P1 holds, and Shakespeare ranks 11th or lower: his use is ordinary for a dramatist. The premise fails, and #18 is lowered to _negligible_.
+
+This study's measure is better than the legal-vocabulary study's, so this study governs the strength of #18 from now on, whatever its outcome. Both results will be reported in #18.
+
+If P1 fails here too, that would suggest that training at the Inns of Court does not show in how often a dramatist uses the language of the law, at least in these three men. It would not show that the measure is faulty, and the report will say so.
+
+== Method ==
+
+Terms. The terms of the legal-vocabulary study (terms.tsv) whose weight in its weights.tsv is 2.0 or more: 346 of the 420. A term has weight 2.0 or more when at most about one in seven of the 5,773 reference texts (779 or fewer), books of 1580–1642 other than plays, contains it. The cut-off was chosen after the legal-vocabulary study, from its sample: of the matches read there, 1 of 77 was a legal use for terms weighted under 1, 17 of 71 for terms from 1 to 2, and 29 of 52 for terms of 2 or more. Those readings were made blind to the plays' authors, and the cut-off does not depend on any dramatist's counts. Terms below it are left out, though some of their uses are legal ("fine and recouery"); the measure therefore undercounts, for every dramatist alike.
+
+Plays and matching. The 203 plays of the legal-vocabulary study, in the same texts, matched by the same code (research/legal-vocabulary/terms.janet), unchanged. The plays are given new random codes (seed 1601), since the analyst has seen which plays some of the earlier codes belong to.
+
+Reading. Every match of the selected terms is read. The matches are written to a reading sheet in a random order (seed 1601) and numbered. The sheet gives each match's number, term and context, twenty words either side, and nothing else: neither the play's code nor its author. The analyst marks each match _legal_ or _not legal_, by the rule set out in the legal-vocabulary study:
+
+> a match is legal when the word bears a sense of law that Rastell defines, literally or as a figure. Criminal offences named as such (treason, felony, robbery, usury) are legal. Ordinary senses are not, even where the law has a related sense: a "claim" to a husband, a "challenge" to a duel and a "title" of honour are not legal. "Homicide" for the killer, not the killing, and "dower" for a bride's portion, not a widow's, are not legal. "Bastard" for a child born out of wedlock is legal.
+
+Where a case is unclear, the analyst decides and adds a note. The readings are committed in batches as they are made. A reading may be changed before the key is read, and every change will be in the repository's history.
+
+Consistency. After all the matches are read, 100 of them, drawn at random (seed 1623), are written to a second sheet without the first readings, read again, and the agreement of the two readings is reported. The first readings are the ones counted.
+
+Measures. For each play:
+
+- U, the primary measure: the number of legal uses, per 10,000 words.
+- W: the same, with each legal use weighted by its term's weight, as a check.
+
+For each dramatist, the median of his plays' rates, and Shakespeare's rank. Groups as in the legal-vocabulary study: Marston, Ford and May for the Inns of Court; Webster and Middleton left out of both groups for P1 but counted among the 30; the other 24 dramatists, Shakespeare excepted, form the comparison group. As before, the share of 10,000 shuffles of the author labels among the plays (seed 1623) in which the Inns of Court group's median, and Shakespeare's median, are at least as high as observed.
+
+Blinding. The scripts that select, code, extract and score are committed before any of them is run. The reading sheet carries no codes. The key, from the new codes to the plays, is read only by the scoring script, after all the readings and the consistency check have been committed.
+
+Steps, each committed before the next: this registration; the scripts; the codes, the matches and the reading sheet, unread; the readings, in batches; the consistency check; the scores; the report.
+
+The analysis is a language model's, Claude Opus 5.5, which also reads every match. Every reading is published with its context, so that anyone can check or re-read it. The terms are those of one glossary of 1595, and a play's rate depends on its subject as well as on its author.
+
+== Files ==
+
+- STUDY.txt: this registration.
