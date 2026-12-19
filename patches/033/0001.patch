@@ -1,0 +1,29 @@
+Folio-Patch: 1
+Argument: 33
+Sequence: 1
+Date: 2026-12-19T01:19:28Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:85adaeccbbb5a9bf9bfff00b226afd68bf2b3fda0c105f15a9fb0de5589daec0
+
+--- /dev/null
++++ b/arguments/033.txt
+@@ -0,0 +1,18 @@
++Argument: 33
++Title: The dedications to Southampton are too intimate for a commoner to have written
++Category: The Poems and Sonnets
++Status: standing
++Related: 20, 32
++Advanced-By: ogburn1984, anderson2005
++
++_Venus and Adonis_ (1593) and _Lucrece_ (1594) are dedicated to Henry Wriothesley, third Earl of Southampton. The second dedication is unusually warm:
++
++> The love I dedicate to your Lordship is without end ... What I have done is yours, what I have to do is yours, being part in all I have, devoted yours.
++
++Oxfordians argue that no actor from Stratford could address a young earl with such familiarity. No record shows Southampton rewarding or even knowing the Stratford man, whereas Oxford was a peer and was at one time proposed as Southampton's father-in-law, through his daughter Elizabeth Vere [shakespeare1594; ogburn1984; anderson2005].
++
++== Refutation ==
++
++Dedications to noble patrons by commoner writers were normal, and their language was conventionally effusive. Thomas Nashe, the son of a clergyman, dedicated _The Unfortunate Traveller_ (1594) to the same earl. The warmth of the _Lucrece_ dedication compared with the first is just what one would expect if the first had been well received [schoenbaum1977].
++
++Tradition records a reward. Nicholas Rowe, drawing on information passed down from Sir William Davenant, reported in 1709 that Southampton once gave Shakespeare £1,000 "to enable him to go through with a purchase which he heard he had a mind to" [rowe1709]. The sum is surely exaggerated, but the story shows that the patronage was remembered.
