@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 31
+Sequence: 4
+Date: 2026-12-19T21:52:31Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:b62b1e63675c46f0cf0968adbaf827a336c137e0f7c6997590ae678215b36990
+
+--- a/arguments/031.txt
++++ b/arguments/031.txt
+@@ -15,4 +15,4 @@
+ 
+ == Refutation ==
+ 
+-Nothing shows that Shakespeare wrote the epitaph. The attribution is a local tradition first recorded in the 1690s. In 1693 a visitor named Dowdall reported that the clerk who showed him the church said Shakespeare had written it himself [chambers1930, vol. 2]. Even if he did, the verse is an inscription with a practical purpose, not a poem. Bones in the chancel were liable to be moved to the charnel house to make room for new burials. The plain curse is addressed to the sexton and the ordinary parishioner, and it worked: the grave has never been opened [schoenbaum1977].
++Nothing shows that Shakespeare wrote the epitaph. The attribution is a local tradition first recorded in the 1690s. In 1693 a visitor named Dowdall reported that the clerk who showed him the church said Shakespeare had written it himself [chambers1930, vol. 2]. Even if he did, the verse is an inscription with a practical purpose, not a poem. Bones in the chancel were liable to be moved to the charnel house to make room for new burials. The plain curse is addressed to the sexton and the ordinary parishioner, and it seems to have worked: the grave has never been opened by excavation [schoenbaum1977]. A radar survey in 2016 found signs of a disturbance and repair at its head end, which its leader took to support an old story that the skull was stolen, but this has not been tested by opening the grave.
