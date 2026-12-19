@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 20
+Sequence: 1
+Date: 2026-12-19T01:17:37Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:a55385e9e87b8beaee700b9a7a22e119dbbc9ba0e5cb6deaecccaf9f4b9e4542
+
+--- /dev/null
++++ b/arguments/020.txt
+@@ -0,0 +1,14 @@
++Argument: 20
++Title: The author knew the manners and pastimes of the court and aristocracy from the inside
++Category: Learning in the Works
++Status: standing
++Related: 18, 33
++Advanced-By: looney1920, ogburn1984
++
++J. Thomas Looney, who founded the Oxfordian theory, began by drawing up a profile of the author from the works. It described a man of aristocratic outlook with "feudal connections", a follower of sports including falconry, and someone familiar with court life. He then searched for a nobleman who matched it [looney1920]. The plays are full of the language of falconry (Petruchio's "My falcon now is sharp and passing empty"), of real tennis, of heraldry and of courtly protocol, and their sympathies lie with kings and nobles. Their commoners are mostly comic. Ogburn argues that only someone born to that world could have written it [ogburn1984].
++
++== Refutation ==
++
++Falconry and hunting vocabulary was widely used in Elizabethan writing and conversation and was spread by printed manuals such as George Turberville's _Booke of Faulconrie_ (1575). It occurs freely in the works of commoner writers [shapiro2010].
++
++Shakespeare's company performed at court regularly. From 1603, as the King's Men, its members were grooms of the chamber and received red cloth for James I's royal entry in 1604 [chambers1930, vol. 2]. The plays' picture of courts is that of the stage, not of a courtier. Shakespeare also renders the Eastcheap taverns, Mistress Quickly, carriers in an inn yard and a Warwickshire country justice in close detail, which on the same reasoning would require him to have been a commoner [mccrea2005].
