@@ -1,0 +1,14 @@
+Argument: 39
+Title: The verses marked in Oxford's Geneva Bible correspond to the biblical allusions in the plays
+Category: The Case for Oxford
+Status: standing
+Related: 37
+Advanced-By: stritmatter2001, anderson2005
+
+The Folger Shakespeare Library owns a Geneva Bible bought for the Earl of Oxford in 1569–70 and bearing his heraldic devices. About a thousand passages in it are marked or annotated. In his doctoral dissertation Roger Stritmatter compared the marked verses with the biblical allusions identified in Shakespeare's works. He argued that the overlap is too great to be chance, and that the annotator of the Bible, whom he identifies as Oxford, was the author of the plays [stritmatter2001; anderson2005].
+
+== Refutation ==
+
+Critics have pointed out that most of the marked passages have no counterpart in the plays. Many of Shakespeare's most frequent biblical allusions, as catalogued by Naseeb Shaheen, are not marked. Many of the overlaps that do exist involve passages familiar to every churchgoer through the liturgy and the Book of Common Prayer, which any writer of the period might allude to [shaheen1999; shapiro2010].
+
+It has not been established that the marks are in Oxford's hand, or that they were made by a single reader. Even if Oxford marked the Bible, owning and reading a Bible in common use is evidence only that he shared the religious culture of his time.
