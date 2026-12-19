@@ -1,0 +1,29 @@
+Folio-Patch: 1
+Argument: 4
+Sequence: 1
+Date: 2026-12-19T01:06:21Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:f1ccba7bfbe927f512bb9a99c9dc8ea5995c9c207ef886d7f5ace488dd1f4be5
+
+--- /dev/null
++++ b/arguments/004.txt
+@@ -0,0 +1,18 @@
++Argument: 4
++Title: The will's only mention of his wife is the bequest of the "second best bed"
++Category: The Documentary Record
++Status: standing
++Related: 3
++Advanced-By: ogburn1984, price2001
++
++Anne Shakespeare is named once in her husband's will, in a line added between the lines of the third sheet:
++
++> Item I gyve unto my wief my second best bed with the furniture
++
++Anti-Stratfordians cite the bequest, together with the will's businesslike treatment of money and property, as evidence of a coldly commercial man at odds with the author of the Sonnets and the love scenes of the plays [ogburn1984; price2001].
++
++== Refutation ==
++
++The bequest is uninformative about Shakespeare's character, and even less so about authorship. Under common law a widow was entitled to dower, a life interest in a third of her husband's estate, without any mention in his will. The best bed in a substantial house was commonly kept for guests, so the second-best bed was very probably the marital bed, and bequests of a particular bed to a spouse are found in other wills of the period [schoenbaum1977; greenblatt2004].
++
++In any event, the claim that a great poet must have written a tender will assumes a link between private documents and literary achievement that the lives of other writers do not bear out.
