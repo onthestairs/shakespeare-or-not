@@ -1,0 +1,77 @@
+Study: greece-rome
+Title: Was it common to praise a modern writer by setting him against Greece and Rome?
+Status: registered
+Registered: 2026-12-19
+Arguments: 49
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Modern writers praised by comparison with Greece and Rome, in books of 1590–1650, by writers other than Jonson
+
+This study was registered, and committed to the repository, before the corpus was searched for Greece and Rome together. The corpus has been searched before, for earlier studies, and some passages may have been seen then. The analyst knows, from general reading:
+
+- Jonson's two passages, and the elder Seneca's words on Cicero ("quod insolenti Graeciae aut opponat aut praeferat");
+- that Francis Meres's _Palladis Tamia_ (1598) sets English writers beside Greek and Latin ones, writer by writer;
+- that commendatory verse of the period often sets its subject above the ancients.
+
+The analyst does not know how often Greece and Rome are named together in such praise, or of whom. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Ben Jonson set Shakespeare against "all, that insolent _Greece_, or haughtie _Rome_ / sent forth" (First Folio, 1623). He praised Francis Bacon as having performed "that in our tongue, which may be compar'd, or preferr'd, either to insolent Greece, or haughty Rome" (_Discoveries_, 1641). Baconians argue that Jonson gave one unique tribute to one man under two names (#49).
+
+We ask whether praising a modern writer by setting him against Greece and Rome was common in print in Jonson's time. If many writers were praised in this way by others, then the tribute was not unique, and Jonson's use of it for two men is no sign that they were one.
+
+== Prediction ==
+
+- P1. At least five modern writers, other than Bacon and Shakespeare, are praised in this way, in books of 1590–1650 by writers other than Jonson.
+- P2. Seneca's phrase, "insolent Greece" in English or _insolenti Graeciae_ in Latin, is found in print before 1641 in a text not by Jonson.
+
+These predictions, if borne out, support the refutation. They are included because we expect them to be true. P2 is the less certain. If they fail, the argument gains.
+
+== Interpretation ==
+
+Write _W_ for the number of distinct modern writers, other than Bacon and Shakespeare, praised in this way in the matches read. The strength of §49 is then set by this table, which covers every result:
+
+- _W_ of 5 or more: the comparison was a common form of praise. §49 is lowered to _negligible_.
+- _W_ from 1 to 4: the comparison was used of others, but rarely. §49 stays at _weak_.
+- _W_ of 0: no other writer was praised in this way in the matches read. §49 is raised to _moderate_.
+
+Whatever the outcome, §49 will be revised to report the result, with this study's chart. A high _W_ would not show that Jonson meant nothing by his choice of words, only that the words themselves were not a unique tribute. A _W_ of 0 would not show that Jonson meant Bacon and Shakespeare to be one, but it would leave the Baconian reading unrefuted by this test.
+
+== Method ==
+
+Texts. The texts searched are those in EEBO-TCP Phase I whose source date is 1590–1650. Texts by Jonson, identified by author, are searched separately, at any date, and reported apart; they do not count toward _W_.
+
+Matching. Words are normalised as in the Promus study:
+
+- lower case, u for v, i for j and y;
+- letters only, a final e dropped;
+- words split at spaces and hyphens.
+
+A match is a word for Greece within twelve words of a word for Rome, in either order:
+
+- Greece: _greec_, _grec_, _greic_, _grecia_, _graecia_, _graeciam_, _graecias_.
+- Rome: _rom_, _roma_, _romam_.
+
+That is, "Greece", "Grece", "Greice", "Grecia", "Graecia" and their Latin cases, and "Rome" and "Roma" and their Latin cases. Overlapping matches in the same passage are one match: a match begins at the first word of the pair, and the next match must begin after the end of the last. Each match is recorded with forty words of context either side.
+
+Reading:
+
+- If there are 1,200 matches or fewer, all are read.
+- Otherwise the matches are put in a random order, drawn with seed 1641, and the first 1,200 in that order are read.
+
+Each match read is coded _praise_ or _other_.
+
+- _Praise_: a writer active after 1400 is compared with, set equal to, or set above Greece and Rome, or their writers, eloquence, learning or poetry. "Writer" includes poets, orators, preachers, historians, translators and scholars, praised for their writing or speech. The praised writer and the praising author are recorded.
+- _Other_: anything else, including praise of a nation, a language, a city or a ruler for anything but writing, and comparisons of modern writers that do not name Greece and Rome as the standard.
+
+Seneca's phrase. Separately, all texts dated 1640 or earlier are searched for "insolent" within three words of a word for Greece, in any spelling or Latin case (_insolent_, _insolenti_, _insolentis_ and so on). Every match is read, and those not by Jonson are counted.
+
+Measures:
+
+- _W_, the primary measure: the number of distinct modern writers, other than Bacon and Shakespeare, coded _praise_ in texts not by Jonson.
+- The number of _praise_ matches, by decade, and the praising authors.
+- Jonson's own uses, reported apart.
+- For P2, the texts with Seneca's phrase.
+
+The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every match read is published with its code and context. The search finds only Greece and Rome named within twelve words of each other. Praise in other words, such as "the Greeks and Latins", "Homer and Virgil", or "Athens and Rome", is missed. Phase I holds only part of what was printed. These limitations make _W_ lower than a full count, so they work against the predictions.
