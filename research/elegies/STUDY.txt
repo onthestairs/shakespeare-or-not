@@ -1,7 +1,8 @@
 Study: elegies
 Title: Were the deaths of English writers marked in print?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 10
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -70,4 +71,58 @@ Limitations: Phase I holds only part of what was printed, so a commemoration mis
 
 == Result ==
 
-Not yet run.
+The roster has 48 writers, 17 of them professional playwrights, Shakespeare included. The registered search found 1,784 candidate passages for 40 of them, in 7,968 texts dated 1586–1648. Eight writers had none: Dekker, Warner, Brunsword, Fitzgeffrey, Eedes, Gager, Barnfield and Googe. No writer had more than 400 candidates, so none was sampled. Every candidate is listed in decisions.tsv with the decision on it. Some were not read; see the next heading. The shares commemorated within two years are plotted under Data, below.
+
+Professional playwrights, apart from Shakespeare (16):
+
+- Commemorated within two years, 5: Tarlton (d. 1588; _Tarltons newes out of purgatorie_, 1590), Greene (d. 1592; R. B., _Greenes Funeralls_, 1594), Drayton (d. 1631; the epitaph on his tomb, printed in Stow's _Survey of London_, 1633), Munday (d. 1633; memorial verses in the same _Survey_, 1633) and Jonson (d. 1637; Davenant's poem "in Honour of Ben. Iohnson's memory", _Madagascar_, 1638).
+- Commemorated within seven years but not two, 3: Marlowe (d. 1593; Petowe, _The second part of Hero and Leander_, 1598), Nashe (d. 1600; Dekker, _A knights coniuring_, 1607) and Chapman (d. 1634; Habington, _Castara_, 1640).
+- A notice only, 1: Heywood (d. 1641; a satire of 1642).
+- Nothing found, 7: Kyd, Peele, Porter, Lyly, Daniel, Lodge and Dekker.
+
+So _E_ = 5/16 = 31.2% (95% CI 14.2–55.6%). Within seven years the share is 8/16 = 50.0% (28.0–72.0%), and with any notice 9/16 = 56.2% (33.2–76.9%).
+
+Shakespeare himself (d. 1616) has no commemoration within two years. His first is the First Folio (1623), seven years after his death, the same lag as Nashe's. Francis Beaumont (d. 1616), searched in the same way but not counted, has no commemoration within seven years. His only notice is a passing one, in Jonson's First Folio poem ("bid Beaumont lye A little further").
+
+All writers, apart from Shakespeare (47):
+
+- Within two years: 9/47 = 19.1% (10.4–32.5%). Besides the five playwrights, these are Sidney (d. 1586; Churchyard, _The epitaph of Sir Phillip Sidney_, 1586), Queen Elizabeth (d. 1603; "A sorrowfull Epitaph on the death of Queene Elizabeth", 1603), Spenser (d. 1599; "An Epitaph vpon Poet Spencer", in _Melancholike humours_, 1600) and Buckhurst (d. 1608; George Abbot's sermon at his funeral, 1608).
+- Within seven years: 12/47 = 25.5% (15.3–39.5%).
+- Any notice: 17/47 = 36.2% (24.0–50.5%).
+
+By rank, within two years:
+
+- Knights, peers and the sovereign: 3/8 = 37.5% (13.7–69.4%), namely Sidney, Elizabeth and Buckhurst. Oxford, Ralegh, Dyer, Harington and the Countess of Pembroke have none. Ralegh's notices, after his execution, are hostile.
+- The others: 6/39 = 15.4% (7.2–29.7%).
+
+Predictions:
+
+- P1 fails: 31.2% of the professional playwrights were commemorated within two years, not fewer than a quarter. The confidence interval reaches down to 14%.
+- P2 holds: 19.1% of all writers were commemorated within two years.
+- P3 holds: 37.5% of knights and peers against 15.4% of the rest. With eight in the first group, the intervals overlap widely.
+- P4 holds for two years: neither Kyd nor Nashe was commemorated within two years. But Nashe was commemorated within seven, by Dekker in 1607.
+
+== Interpretation ==
+
+_E_ is 31.2%, which falls between 25% and 75%. Under the table fixed in advance, silence at a professional playwright's death was common, though not usual, and §10 stays at _moderate_.
+
+The result is close to the lower threshold, and its interval spans it. What it shows plainly is that Shakespeare's case was not exceptional. About two professional playwrights in three had no printed commemoration within two years, among them Kyd, Peele, Lyly, Daniel, Lodge and Dekker. Half had one within seven years, and Shakespeare's, in 1623, is among them. The refutation's claim about Kyd and Nashe is right for the first two years, but Nashe was commemorated later, and §10 is corrected to say so.
+
+== Departures and decisions after registration ==
+
+- _The roster._ Left out because the identity of the writer meant, or his year of death, is uncertain: Rowley, Wilson, Hathway, Chettle, Breton, Ocland, Roydon, Achelley, Fraunce, Turbervile, Whitney, Kendall, Combe, Willey and "Dauies". Left out as not English: Stanyhurst and James VI. Left out as dying outside 1586–1641: Chaucer, Gower, Lydgate, Surrey, Wyatt, Skelton, Phaer, Edwards and Haddon, who died earlier, and Joseph Hall, who died later. Queen Elizabeth, whom Meres names as a poet, was counted with the knights and peers. These choices were made, and committed, before any search.
+- _Nashe's death._ He died in 1600 or 1601. The roster uses 1600, so that texts of both years are searched. With 1601 the result would be the same.
+- _Candidates not read: screening._ Nine surnames are also common words or the names of many other people: Bastard, Page, Churchyard, Legge, Dyer, Harvey, Harington, Vere (Oxford) and Herbert (Pembroke). For these, a passage was read only if its context contained the writer's forename, title or calling (for example "Thomas", "Poet", "Earle of"). The other 695 passages are marked _screened out_, with the pattern used. The method did not provide for this. A commemoration that names a writer by surname alone, among these nine, could have been missed.
+- _Candidates not read: after the first commemoration._ Once a writer's earliest commemoration had been found, the passages dated after it were not read. There are 556, marked _not reviewed_. Every measure depends only on the earliest commemoration and the earliest notice, and a commemoration counts as a notice, so none is affected. But the registration promised a decision on every passage, and these have none.
+- _Borderline decisions._ The account of Greene's last days (1592) was counted as a notice, not a commemoration, as was Camden's quotation of a jesting epitaph on Churchyard (1605). Peele's line "To Watson, worthy many Epitaphes" (1593) is under four lines. None of these changes _E_, since Greene was commemorated within two years in any case.
+- _Beaumont._ He was searched with the same extractor and death words, from a one-line roster, beaumont.tsv. The extractor was given optional roster and output arguments for this.
+
+Limitations, beyond those above. A commemoration is found only if the writer's surname stands within forty words of one of the death words. A poem that names him only by forename or nickname, as "Kit" for Marlowe, or only in its title many lines away, can be missed. The search found no printed elegy for Daniel or Lodge, but this is evidence of absence only within Phase I.
+
+== Files ==
+
+- roster.tsv: the writers, fixed before the search.
+- candidates.tsv: every candidate passage, with forty words of context either side, produced by extract.janet.
+- decisions.tsv: the decision on each candidate, with a note where it needed one.
+- beaumont.tsv, beaumont-candidates.tsv, beaumont-decisions.tsv: the same for Beaumont.
+- chart.csv: the shares plotted under Data, produced by summarise.janet.
