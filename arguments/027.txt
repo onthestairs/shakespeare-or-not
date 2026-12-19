@@ -2,7 +2,7 @@ Argument: 27
 Title: The hyphenated form "Shake-speare" signals a pseudonym
 Category: The Name
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 26, 28
 Advanced-By: durninglawrence1910, ogburn1984
@@ -19,10 +19,10 @@ Our own pre-registered count shows what is right in the argument, and where it f
 - Invented descriptive names such as "Mar-prelate" and "Tell-troth" were hyphenated in 59%.
 - Seven real surnames of two words (Whitgift, Littleton, Wingfield, Fairfax, Turnbull, Lovelace and Wagstaffe) were hyphenated in fewer than 2%. Hyphenating a surname was therefore not common, and "Shakespeare" was hyphenated unusually often.
 
-But the one real surname built like "Shakespeare", a verb followed by "spear", was hyphenated more often still. "Breakspeare", the family name of Nicholas Breakspear, Pope Adrian IV, was printed "Breake-speare" or "Break-speare" in 9 of 30 occurrences (30%). The method and every decision are given with the study.
+But the one real surname built like "Shakespeare", a verb followed by "spear", was hyphenated more often still. "Breakspeare", the family name of Nicholas Breakspear, Pope Adrian IV, and of others, was printed with a hyphen in 9 of 30 occurrences (30%). The method and every decision are given with the study.
 
 chart: hyphenation
 
-The hyphen follows the shape of the name: a surname that reads as an action and a weapon invited it, whether the bearer was real or invented. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. Applied consistently, the argument would make a twelfth-century pope a pseudonym.
+The hyphen may follow the shape of the name: a surname that reads as an action and a weapon may have invited it, whether the bearer was real or invented. That rests on Breakspeare alone, though, and the study was not designed to test it. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. Applied consistently, the argument would make a twelfth-century pope a pseudonym. The count gives the argument some support, since "Shakespeare" was hyphenated far more often than most real surnames, and its strength is set at weak. But a hyphen alone cannot show that a name was invented.
 
 Contemporaries who played on the name treated it as belonging to a real man called Will. Thomas Heywood wrote "Mellifluous _Shake-speare_, whose inchanting Quill / Commanded Mirth or Passion, was but _Will_" [heywood1635]. The poet himself puns on "Will" in Sonnets 135 and 136 ("my name is Will") (#35).
