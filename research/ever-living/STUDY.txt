@@ -1,0 +1,55 @@
+Study: ever-living
+Title: What did "ever-living" refer to in print, 1550–1650?
+Status: registered
+Registered: 2026-12-19
+Arguments: 34
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, plain-text release of the Visualizing English Print project (original spelling), texts dated 1550–1650
+Chart-Title: Referents of "ever-living" in EEBO-TCP Phase I, 1550–1650
+
+This study was registered, and committed to the repository, before any data was downloaded or examined. The question, predictions, method and interpretation rules below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+The 1609 Sonnets are dedicated with a wish for "that eternitie promised by our ever-living poet". Oxfordians argue that "ever-living" was applied to the dead, so that the poet was dead by 1609 (#34). Foster argued that the word most often refers to God [foster1987]. We ask: in English books printed between 1550 and 1650, what does the adjective "ever-living" (in any spelling) describe? Each occurrence is assigned to one of these classes:
+
+- _divine_: God, Christ, the Holy Spirit or the Trinity;
+- _dead person_: a human being dead at the time of writing;
+- _living person_: a human being alive at the time of writing;
+- _abstract_: fame, memory, name, verse, soul, or any other thing;
+- _unclear_: the referent cannot be determined from the context.
+
+We also report separately every occurrence in which "ever-living" describes a poet or writer, with whether that person was then alive or dead.
+
+== Prediction ==
+
+- P1. More than half of all adjectival occurrences have a _divine_ referent.
+- P2. Fewer than one in ten have a _living person_ as referent.
+- P3. Among occurrences with a human referent, _dead person_ outnumbers _living person_.
+
+P3, if borne out, favours the Oxfordian reading of the dedication. It is included because we expect it to be true, not to be refuted.
+
+== Interpretation ==
+
+Fixed in advance:
+
+- If P1 holds, Foster's reading of "ever-living" as predominantly theological is supported, and the strength of §34 stays at _weak_.
+- If P1 fails and P3 holds, so that human uses are common and mostly of the dead, the Oxfordian premise is supported and §34 will be raised to _moderate_.
+- If living persons account for at least a quarter of human uses, the refutation's claim that the word is natural praise for a living poet is supported.
+- Whatever the outcome, §34 will be revised to report the result, with this study's chart.
+
+== Method ==
+
+- Download the corpus and record its source address and SHA-256 checksum.
+- Select texts whose catalogue date falls between 1550 and 1650 inclusive.
+- Find every match of the pattern "e[uv]er" followed by an optional hyphen or space and then "l[iy][uv]ing", ignoring case and line breaks.
+- Discard matches in which "ever" is an adverb attached to a verb or clause rather than part of the adjective (for example "for ever living in his grace"). Such matches are counted and reported, but excluded from the proportions.
+- If more than 400 adjectival matches remain, classify a random sample of 400, drawn with a fixed seed (1609). Otherwise classify all of them.
+- The analyst classifies each match from about forty words of context on either side, consulting the text's title and date where needed. All classifications are published as a CSV file with the context, so that anyone can check them.
+- Report counts, proportions and 95% Wilson confidence intervals for each class, and the number of distinct texts.
+
+The classifications are made by a language model, Claude Opus 5.5. This is a limitation, and is the reason every judgement is published with its context for checking.
+
+== Result ==
+
+Not yet run.
