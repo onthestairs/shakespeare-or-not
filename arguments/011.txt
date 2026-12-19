@@ -3,6 +3,7 @@ Title: No one in Stratford, including his son-in-law, recorded him as a writer d
 Category: The Documentary Record
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 6, 25
 Advanced-By: twain1909, price2001
 
