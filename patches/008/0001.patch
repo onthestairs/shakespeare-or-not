@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 8
+Sequence: 1
+Date: 2026-12-19T01:06:21Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:54620af98da0add3baca9a6e6bd143d95df33a2660f4dfc25e6e79b0874f5f2f
+
+--- /dev/null
++++ b/arguments/008.txt
+@@ -0,0 +1,14 @@
++Argument: 8
++Title: Henslowe's diary, which records payments to dozens of playwrights, never names Shakespeare
++Category: The Documentary Record
++Status: standing
++Related: 7
++Advanced-By: price2001
++
++The account book of the theatre owner Philip Henslowe, covering 1592 to 1609, is the single most important record of the business of playwriting in the period. It records payments to some two dozen playwrights, including Ben Jonson, Thomas Dekker, Henry Chettle, Michael Drayton, Anthony Munday and John Webster. Shakespeare's name does not appear in it [foakes2002; price2001].
++
++== Refutation ==
++
++Henslowe's diary records the business of the companies Henslowe financed, chiefly the Lord Admiral's Men at the Rose. From 1594 Shakespeare was a sharer in, and the principal dramatist of, the rival Lord Chamberlain's Men, whose business papers have not survived. His absence from a competitor's accounts is to be expected [chambers1923, vol. 2; foakes2002].
++
++The diary does record performances of plays that may be his, including "harey the vj" in March 1592, which is plausibly the first part of _Henry VI_ [foakes2002; wells1987].
