@@ -593,3 +593,93 @@ Short: Vasari 1568
 Author: Giorgio Vasari
 Title: Le Vite de' più eccellenti pittori, scultori, e architettori
 Published: 2nd ed. Florence: Giunti, 1568
+
+Key: nir2024a
+Short: Nir 2024a
+Author: Phoebe Nir
+Title: Shakespeare Wrote Propaganda! With Robert Prechter
+Published: Video interview, YouTube (Phoebe_DeVere), 8 July 2024
+URL: https://www.youtube.com/watch?v=i4Lpb2qLmQM
+
+Key: nir2024b
+Short: Nir 2024b
+Author: Phoebe Nir
+Title: Who REALLY Wrote Shakespeare? Your Top Questions Answered!
+Published: Video, YouTube (Phoebe_DeVere), 19 November 2024
+URL: https://www.youtube.com/watch?v=8fehhOv4YUA
+
+Key: nir2025a
+Short: Nir 2025a
+Author: Phoebe Nir
+Title: Shakespeare's CRAZY War of the Words!! Feat. Edward de Vere vs Gabriel Harvey
+Published: Video, YouTube (Phoebe_DeVere), 20 March 2025
+URL: https://www.youtube.com/watch?v=nJvymeh9ZCQ
+
+Key: nir2026a
+Short: Nir 2026a
+Author: Phoebe Nir
+Title: Did Shakespeare Have a Secret Royal Son? Investigating Prince Tudor Theory
+Published: Video, YouTube (Phoebe_DeVere), 22 May 2026
+URL: https://www.youtube.com/watch?v=Sq1JOUUygBw
+
+Key: prechter2021
+Short: Prechter 2021
+Author: Robert R. Prechter, Jr.
+Title: Oxford's Voices: What Shakespeare Wrote Before He Was Shakespeare
+Published: Online book, 2021 onwards
+URL: https://oxfordsvoices.com
+
+Key: hope1994
+Short: Hope 1994
+Author: Jonathan Hope
+Title: The Authorship of Shakespeare's Plays: A Socio-Linguistic Study
+Published: Cambridge: Cambridge University Press, 1994
+
+Key: tna1613
+Short: Countess of Oxford's will
+Author: Elizabeth de Vere, Countess of Oxford
+Title: Will of Elizabeth Vere, Countess of Oxford (made 25 November 1612, proved 15 February 1613)
+Published: The National Archives, PROB 11/121/171
+URL: https://discovery.nationalarchives.gov.uk/details/r/D904551
+
+Key: camden1625
+Short: Camden 1625
+Author: William Camden
+Title: Annales: The True and Royall History of the Famous Empresse Elizabeth
+Published: Trans. Abraham Darcie. London: for Benjamin Fisher, 1625. EEBO-TCP A17808
+
+Key: harvey1592
+Short: Harvey 1592
+Author: Gabriel Harvey
+Title: Foure Letters, and Certaine Sonnets
+Published: London: John Wolfe, 1592
+
+Key: venn1922
+Short: Venn 1922–27
+Author: John Venn and J. A. Venn
+Title: Alumni Cantabrigienses, Part I: From the Earliest Times to 1751
+Published: 4 vols. Cambridge: Cambridge University Press, 1922–27
+
+Key: ogburn1952
+Short: Ogburn and Ogburn 1952
+Author: Dorothy Ogburn and Charlton Ogburn [Sr.]
+Title: This Star of England
+Published: New York: Coward-McCann, 1952
+
+Key: whittemore2005
+Short: Whittemore 2005
+Author: Hank Whittemore
+Title: The Monument: "Shake-speares Sonnets" by Edward de Vere, 17th Earl of Oxford
+Published: Marshfield Hills, MA: Meadow Geese Press, 2005
+
+Key: akrigg1968
+Short: Akrigg 1968
+Author: G. P. V. Akrigg
+Title: Shakespeare and the Earl of Southampton
+Published: London: Hamish Hamilton, 1968
+
+Key: kepler1606
+Short: Kepler 1606
+Author: Johannes Kepler
+Title: De Stella Nova in Pede Serpentarii
+Published: Prague: Paul Sessius, 1606
