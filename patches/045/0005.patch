@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 45
+Sequence: 5
+Date: 2026-12-19T21:52:44Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:9009a47b7fb88439a6ce5ad31a55cb245979614b7ba0ad0695be3b4427ed77ca
+
+--- a/arguments/045.txt
++++ b/arguments/045.txt
+@@ -17,6 +17,6 @@
+ 
+ chart: promus
+ 
+-Her claim about the salutations fails outright. She held that "good morrow" and "good night" were unknown in England before Bacon's notes. They are used as greetings in 152 printed texts from Caxton (1473) on, including Chaucer, Malory, Hall's chronicle and Marlowe. Holinshed (1577) calls "god morrow" the common English phrase.
++Her claim about the salutations fails outright. She held that "good morrow" and "good night" were unknown in England before Bacon's notes. They are used as greetings in 152 printed texts from Caxton (1473) on, including Chaucer, Malory, Hall's chronicle and Marlowe. Holinshed (1577) says that the Irish "vse also the contracted english phrase, god morrow".
+ 
+-The study counts only exact wording, so 21% is a lower bound. An exploratory search, made after the result and not counted, found three of six unfound sayings before 1595 in slightly different words. One example is Heywood's "Seldom comth the better". Even so, the search could not show that most entries were in print before Bacon wrote them down. The argument therefore keeps a little force: some of the parallels Pott collected are not yet traced elsewhere. But a shared phrase is evidence of shared authorship only if it is distinctive and found nowhere else, and the phrases most often cited fail that test. The full method and every decision are given with the study.
++The study counts only exact wording, so 21% is a lower bound. An exploratory search, made after the result and not counted, found three of six unfound sayings before 1595 in slightly different words. One example is Heywood's "Seldom comth the better". Even so, the search could not show that most entries were in print before Bacon wrote them down. The argument therefore keeps a little force: some of the parallels Pott collected are not yet traced elsewhere. But a shared phrase is evidence of shared authorship only if it is distinctive and found nowhere else, and one in five of the entries sampled fails that test on the strictest count. The full method and every decision are given with the study.
