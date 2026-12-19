@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 37
+Sequence: 1
+Date: 2026-12-19T01:19:31Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:e452daa1b82bc41687abbc7a449dfa71cf0163e0225fbb5ae0b02552bb50bbd1
+
+--- /dev/null
++++ b/arguments/037.txt
+@@ -0,0 +1,14 @@
++Argument: 37
++Title: Polonius is a portrait of Lord Burghley, Oxford's guardian and father-in-law
++Category: The Case for Oxford
++Status: standing
++Related: 22, 38, 39
++Advanced-By: looney1920, ogburn1984, anderson2005
++
++J. Thomas Looney's identification of Oxford began with _Hamlet_, which he read as autobiography. Oxford was a royal ward brought up in the household of William Cecil, Lord Burghley, the Queen's chief minister, whose daughter Anne he married. Polonius, the tedious and meddling chief counsellor, is in this reading a caricature of Burghley, and Ophelia stands for Anne Cecil. Polonius's precepts to Laertes ("Neither a borrower nor a lender be") parallel the precepts Burghley wrote for his son Robert. In the first quarto of _Hamlet_ (1603) Polonius is called Corambis, which Oxfordians connect with Burghley's motto _Cor unum, via una_ ("one heart, one way") [looney1920; ogburn1984; anderson2005].
++
++== Refutation ==
++
++Advice from a father to a departing son was a stock literary form, from Isocrates' _To Demonicus_ to the counsel of Eubulus in John Lyly's _Euphues_ (1578). Polonius's precepts resemble the commonplace tradition at least as much as Burghley's, which were not printed until 1617 [shapiro2010].
++
++The name Corambis is at least as plausibly derived from the proverbial _crambe repetita_ ("cabbage served up again", meaning tedious repetition), which suits the character. Parallels between a play and a life can be found for any candidate, and resemblances of this kind cannot establish authorship. That is all the more so because Burghley's household and manner were matters of common gossip [mccrea2005; nelson2003].
