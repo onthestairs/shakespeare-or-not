@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 18
+Sequence: 2
+Date: 2026-12-19T01:33:11Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:a8c33dbce721144cb18e15541a89dab6751dff255f6dc0c3bfc035e11070ce7a
+
+--- a/arguments/018.txt
++++ b/arguments/018.txt
+@@ -2,6 +2,7 @@
+ Title: The plays display a trained lawyer's knowledge of English law
+ Category: Learning in the Works
+ Status: standing
++Strength: weak
+ Related: 20
+ Advanced-By: greenwood1908, sac2007
+ 

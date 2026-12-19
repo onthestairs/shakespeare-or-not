@@ -2,6 +2,7 @@ Argument: 18
 Title: The plays display a trained lawyer's knowledge of English law
 Category: Learning in the Works
 Status: standing
+Strength: weak
 Related: 20
 Advanced-By: greenwood1908, sac2007
 
