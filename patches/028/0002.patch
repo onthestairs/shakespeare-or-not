@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 28
+Sequence: 2
+Date: 2026-12-19T01:33:31Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:be4788b5e3ed270cf4077ed6bd429e6306c16084b1ad213b1ed0c2529f995845
+
+--- a/arguments/028.txt
++++ b/arguments/028.txt
+@@ -2,6 +2,7 @@
+ Title: The Stratford man spelled his name "Shakspere", unlike the author "Shakespeare"
+ Category: The Name
+ Status: standing
++Strength: negligible
+ Related: 2, 27
+ Advanced-By: greenwood1908, ogburn1984
+ 
