@@ -1,7 +1,8 @@
 Study: pseudonyms
 Title: How often were books published under a name that was not the writer's own?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 72
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -82,8 +83,63 @@ Measures:
 
 The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every text coded is published with its code and the evidence for it. Phase I holds only part of what was printed, chosen for scholarly use. A sample of 400 gives intervals of a few percentage points either side. Allonyms are found only where they were exposed, so their count is a lower bound.
 
+== Result ==
+
+The population is 4,904 texts. Of the 400 in the sample, 33 are official and are left out, which leaves 367. Of these, 46 have no title page in the transcription, mostly ballads and other broadsides; they were coded from their opening and closing words and their signatures. Every code is in codes.tsv, with the evidence for it.
+
+The 367 texts, by the name under which the writer appeared:
+
+- own name: 249 (67.8%);
+- initials only: 50 (13.6%);
+- no name: 64 (17.4%);
+- an invented name: 4 (1.1%);
+- an allonym, a misattribution or a dead person's name: none.
+
+By genre, the writer's name is missing (initials or none) from 38% of literary texts, 48% of controversy and 22% of other texts. Anonymity was commonest in religious and political controversy, where a name could be dangerous, and in ballads, plays and pamphlets.
+
+_H_ is 4/367 = 1.1%, with a 95% interval of 0.4% to 2.8%. The four books under invented names are:
+
+- _The Rogue_ (1623), Mabbe's translation of Alemán, whose dedication is signed "Don Diego Puede-Ser" ("Mr. Maybe"), a pun on James Mabbe's own name;
+- Harington's _A New Discourse of a Stale Subject_ (1596), by "Misacmos";
+- Edmund Bolton's translation of Florus (1619), whose dedication is signed "Philanactophil" ("lover of the king");
+- the Spenser–Harvey letters (1580), in which Spenser signs "Immerito".
+
+In each, the invented name was transparent or soon known. Harington's authorship of the _Metamorphosis of Ajax_ was notorious, and he was banished from court for it; Mabbe's pun gives his name away to anyone who has it.
+
+Predictions:
+
+- P1 holds: initials or no name, 114/367 = 31.1%.
+- P2 holds: _H_ is 1.1%.
+- P3 holds: no allonym was found.
+
+== Interpretation ==
+
+_H_ is under 2%, and no allonym was found. Under the table fixed in advance, #72 is lowered to _negligible_.
+
+This result depends on a coding decision taken after the sample was seen, and set out under Departures: books signed with initials that were not the writer's own, such as Parsons's "N. D." (for "Nicholas Doleman") or Verstegan's "D. N.", were coded _initials_, not _invented_. Nine books in the sample are of this kind, six of them Catholic controversy. Counted as invented names, they would make _H_ 13/367 = 3.5% (95% interval 2.1% to 6.0%), and #72 would stay at _weak_. The decision was taken at the first such book, the 119th coded, before the outcome was known, and was then applied to all of them. Readers who think the false initials are pen names should read the result as _weak_.
+
+Either way, the argument's premise is half right. Concealing one's name was common: nearly a third of the books give the writer only by initials or not at all. Writing under a made-up name was uncommon, and was found mostly as a joke or a mask that everyone could see through, or in controversy, where a writer had reason to fear the law. Writing under the name of another real person, which the case for Oxford requires, was not found at all. Not one of the 367 books was published under the name of a living man who had lent it to cover another's work. A successful allonym would leave no trace, so the study cannot show that "Shakespeare" was not one. It shows that nothing in the ordinary practice of the book trade made such a thing usual.
+
+== Departures and decisions after registration ==
+
+- _Texts without a title page._ The method says to code these "from what remains". The coding viewer printed the first 45 and last 35 words of such texts, with their signatures. Most are broadside ballads and proclamations, whose names, if any, appear at the end.
+- _Title page words._ The viewer printed the first 70 words of each title page. Where the name might lie beyond them, the full text was checked: for example Coote's _English Schoole-master_ (A19300) and Marston's _Pigmalion_ (A07075), where "W. Kinsayder" does not occur.
+- _False initials._ Initials that were not the writer's own were coded _initials_, since the method has no code for them and they are not a name: A07958 ("D. N.", Verstegan), A00535 ("B. D.", Falconer), A09109 and A09112 ("N. D.", Parsons), A09111 ("P. R.", Parsons, reversed), A15697 ("B. C.", Woodward), A13461 ("M. Q.", Taylor), A02822 ("H. A.", Hawkins), and A11264 (_The Puritan_, "W. S.", now given to Middleton). The effect of the alternative is given under Interpretation. _Selimus_ (A68114, "T. G.") was also coded _initials_; its writer is unknown, so whether the initials are his is not known.
+- _Titles in place of names._ A unique title that identified one man was coded _named_: "the Cardinal of England" (A16774, William Allen), "T. Ellesmere Canc." (A69269, Egerton), "Thomas Lord Bishop of Duresme" (A07819, Morton) and "the Lord Bishop of Winchester" (A16148, Bilson).
+- _Latin names._ "R. Iunius" for Richard Younge (A15845) was coded _named_, as a Latin form of the name.
+- _Several writers._ Where one of several translators was named in full, the text was coded _named_ (A05105). Where a translator was not named but an editor was, the text was coded _none_ (A13569), since the translator is the writer.
+- _Devices in titles._ A dead man's name used as a device in a title, where the writer's own name is printed, was coded _named_ (A20408, Dickenson's _Greene in Conceipt_). The method's _dead name_ code is for books presented as by the dead man.
+- _Doubted attributions._ _Tubus Historicus_ (A10378), printed in 1636 as Ralegh's, was coded _named_, following the catalogue, though the attribution has been doubted. If it is not Ralegh's, it would be _dead name_; that would not change _H_.
+- _Catalogue notes._ For Knevet's _Rhodon and Iris_ (A04896), the dedication's signature was taken from the catalogue note, since the transcription's signatures did not include it.
+
+== Data ==
+
+chart.csv, written by summarise.janet, gives the 367 non-official books by code.
+
 == Files ==
 
 - sample.janet: finds the population, draws the sample with the registered seed, and writes sample.tsv with each text's title page, signatures and catalogue details.
 - codes.tsv: the code and genre for every text in the sample, with the evidence.
-- summarise.janet: computes the shares and writes chart.csv.
+- sample.tsv: the 400 texts, in the seeded order, with what the coder read.
+- summarise.janet: checks that every text in the sample is coded, computes the shares and writes chart.csv.
+- chart.csv: the books by code.
