@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 21
+Sequence: 4
+Date: 2026-12-19T21:52:26Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:51b811cab2558f09221b211413d0a45a73c95a2ceceea82019142ff3ac087675
+
+--- a/arguments/021.txt
++++ b/arguments/021.txt
+@@ -6,7 +6,7 @@
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 16
+ 
+-It is frequently stated that Shakespeare's works use a vocabulary of some 17,000 to 29,000 different words, far more than any contemporary, and that he coined well over a thousand words recorded first in his works. In authorship debates these figures are often taken to show a breadth of learning that a provincial grammar-school boy could not have acquired [craig2011].
++It is frequently stated that Shakespeare's works use a vocabulary of some 17,000 to 29,000 different words, far more than any contemporary, and that he coined well over a thousand words recorded first in his works. In authorship debates these figures are sometimes taken to show a breadth of learning that a provincial grammar-school boy could not have acquired [craig2011]. We have not yet traced this inference to a particular anti-Stratfordian text, and so no proponent is cited.
+ 
+ == Refutation ==
+ 
