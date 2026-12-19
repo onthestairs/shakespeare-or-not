@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 41
+Sequence: 3
+Date: 2026-12-19T01:34:52Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:e45cf609f03ed626361645a5c6056c380452cea0fe9f151dc307aae9e3e9cc84
+
+--- a/arguments/041.txt
++++ b/arguments/041.txt
+@@ -3,6 +3,7 @@
+ Category: The Case for Bacon
+ Status: standing
+ Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 45
+ Advanced-By: bacon1857, twain1909
+ 
