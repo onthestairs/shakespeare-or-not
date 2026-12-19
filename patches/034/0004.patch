@@ -1,0 +1,24 @@
+Folio-Patch: 1
+Argument: 34
+Sequence: 4
+Date: 2026-12-19T02:00:00Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Report the ever-living study: 72% divine, human uses rare and mostly of the dead
+Result: sha256:3706755c412e1693c7390eb2eeda99dbd28655e4f953c63cb6a04a97771ec0dd
+
+--- a/arguments/034.txt
++++ b/arguments/034.txt
+@@ -15,6 +15,12 @@
+ 
+ == Refutation ==
+ 
+-The phrase can be read in more than one way. Donald Foster's study of the usage of "ever-living" in the period found that it most often referred to God. On his reading the "eternitie promised by our ever-living poet" is the eternity promised by the Creator, not the poet of the Sonnets [foster1987]. Even read as a reference to the author, "ever-living" is natural praise for a living poet whose verse will make him immortal, a theme of the Sonnets themselves.
++The phrase can be read in more than one way. Donald Foster's study of the usage of "ever-living" in the period found that it most often referred to God. On his reading the "eternitie promised by our ever-living poet" is the eternity promised by the Creator, not the poet of the Sonnets [foster1987].
+ 
++Our own pre-registered count supports Foster. We sampled 400 adjectival uses of "ever-living", in any spelling, from English books of 1550–1650 in EEBO-TCP Phase I. Of these, 72% describe God, 24% describe a thing (fame, glory, memory, works, death or the soul), and 8 describe a person. Seven of the eight people were dead and one was living. Only one use in the sample calls a poet himself "ever-living": "the euer-liuing Homer" in 1620. The full method and every classification are given with the study.
++
++chart: ever-living
++
++The count therefore cuts both ways. The usage the Oxfordians describe was real: where the word does describe a person, that person is usually dead. But such uses are rare, about one in fifty, while the divine reading is the ordinary one. A reader of 1609 meeting "our ever-living poet" would most naturally have thought of God, the maker who promises eternity, and the dedication gives no reliable sign that the author was dead. The sample does not support the further suggestion that "ever-living" was common praise for living writers. Where the Sonnets promise immortality through verse, they give it to the friend, not to the poet.
++
+ Publishers often printed works without the author's involvement, so the dedication by the publisher is no evidence of death. The argument also depends on placing all the plays before 1604, which the evidence does not allow (#40).
