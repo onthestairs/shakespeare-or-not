@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 29
+Sequence: 2
+Date: 2026-12-19T01:33:32Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:d262cf853b784367110dcc8b4df4de64a0e8d072232973e3c2d26096f9b40914
+
+--- a/arguments/029.txt
++++ b/arguments/029.txt
+@@ -2,6 +2,7 @@
+ Title: The Droeshout engraving is a mask, with a costume made of two left halves
+ Category: Portraits and Monuments
+ Status: standing
++Strength: negligible
+ Related: 25, 30
+ Advanced-By: durninglawrence1910, ogburn1984
+ 

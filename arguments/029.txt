@@ -2,6 +2,7 @@ Argument: 29
 Title: The Droeshout engraving is a mask, with a costume made of two left halves
 Category: Portraits and Monuments
 Status: standing
+Strength: negligible
 Related: 25, 30
 Advanced-By: durninglawrence1910, ogburn1984
 
