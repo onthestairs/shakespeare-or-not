@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 31
+Sequence: 3
+Date: 2026-12-19T01:34:38Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:0da4a3707d269ad7b330ed7b7da3a4f274d958186380ec6b2f4904d35d2f3827
+
+--- a/arguments/031.txt
++++ b/arguments/031.txt
+@@ -3,6 +3,7 @@
+ Category: Portraits and Monuments
+ Status: standing
+ Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 30
+ Advanced-By: twain1909, ogburn1984
+ 

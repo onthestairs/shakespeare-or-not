@@ -3,6 +3,7 @@ Title: The doggerel epitaph on the grave is unworthy of the poet
 Category: Portraits and Monuments
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 30
 Advanced-By: twain1909, ogburn1984
 
