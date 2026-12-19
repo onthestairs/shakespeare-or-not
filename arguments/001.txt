@@ -2,10 +2,10 @@ Argument: 1
 Title: No manuscript of any play or poem survives in Shakespeare's hand
 Category: The Documentary Record
 Status: standing
-Related:
+Related: 2, 3, 7
 Advanced-By: twain1909, greenwood1908, price2001
 
-Not one manuscript of the thirty-six plays in the First Folio, of the narrative poems, or of the Sonnets survives in the handwriting of William Shakespeare. No draft, fair copy, commonplace book or fragment of verse has been found among the papers of Stratford-upon-Avon or of his London associates. The only writing in his hand that is undisputed consists of six signatures on legal documents [chambers1930, vol. 2].
+Not one manuscript of the thirty-six plays in the First Folio, of the narrative poems, or of the Sonnets survives in the handwriting of William Shakespeare. No draft, fair copy, commonplace book or fragment of verse has been found among the papers of Stratford-upon-Avon or of his London associates. The only writing in his hand that is undisputed consists of six signatures on legal documents (#2) [chambers1930, vol. 2].
 
 Anti-Stratfordians argue that the complete disappearance of the working papers of so prolific a writer, who died wealthy, in his own house, with literate heirs, is more easily explained if he was never the author [greenwood1908; price2001].
 
