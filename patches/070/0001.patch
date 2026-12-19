@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 70
+Sequence: 1
+Date: 2026-12-19T10:55:40Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:ec598b36e14c40fa559c4aa6e733827ee0603fe5bbbf013f270e5c1cd157b661
+
+--- /dev/null
++++ b/arguments/070.txt
+@@ -0,0 +1,16 @@
++Argument: 70
++Title: Oxford and Queen Elizabeth had a secret son, the Earl of Southampton
++Category: The Case for Oxford
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 33, 36, 51
++Advanced-By: ogburn1952, whittemore2005
++
++The "Prince Tudor" theory holds that Oxford and Queen Elizabeth were lovers in the early 1570s, and that their son was secretly raised as Henry Wriothesley, third Earl of Southampton, the dedicatee of _Venus and Adonis_ and _Lucrece_. Southampton is then the "fair youth" of the Sonnets, which on this reading are a coded record of a royal heir denied his throne. Hank Whittemore reads the central sonnets as a chronicle of Southampton's imprisonment after the Essex rising of 1601, and of his release on the accession of James I, bought by Oxford's agreement to bury his own identity as Shakespeare. The theory was developed by Percy Allen and B. M. Ward in the 1930s and by Dorothy and Charlton Ogburn [ogburn1952; whittemore2005]. It explains why so much effort would have been spent to hide the author's identity.
++
++== Refutation ==
++
++There is no evidence of a pregnancy. Elizabeth lived surrounded by courtiers and watched by foreign ambassadors who reported every rumour, and no one recorded that she was with child in 1573. Southampton's birth on 6 October 1573 at Cowdray was announced by his father, the second earl, in a letter to a neighbour the same month [akrigg1968]. The Sonnets do not name the youth, and their language of a "beauteous" and "tender heir" is the language of the conventional poems urging a young man to marry.
++
++Phoebe Nir, who once held the theory, has investigated its origins and concluded that its evidence "simply evaporated under scrutiny", and that it grew from weak inferences by its early proponents [nir2026a]. Most Oxfordians do not accept it.
