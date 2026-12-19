@@ -1,0 +1,15 @@
+Argument: 55
+Title: Sir Henry Neville's Tower notebook contains notes matching the coronation scene of Henry VIII
+Category: The Case for Neville
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Advanced-By: james2005
+
+Sir Henry Neville (c. 1562–1615) was a diplomat and ambassador to France, whom his proponents describe as distantly related to Shakespeare's mother. He was imprisoned in the Tower of London from 1601 to 1603 for his part in the Essex rebellion. Brenda James and William D. Rubinstein argue that he was the author. Their central exhibit is a manuscript notebook that they attribute to Neville during his imprisonment, containing detailed notes on the ceremonial of Anne Boleyn's coronation. They argue that these notes correspond to the elaborate stage directions for the coronation procession in _Henry VIII_ (4.1), written a decade later. They also argue that the darker tone of the plays after 1601 reflects Neville's imprisonment, and that his life and family connections fit the works throughout [james2005].
+
+== Refutation ==
+
+The coronation procession in _Henry VIII_ is taken closely from the account in Holinshed's _Chronicles_, the play's main source [bullough1957, vol. 4]. Any notes on the same ceremony drawn from chronicle or heraldic records would correspond to it, so the notebook shows only that two writers used similar sources. The attribution of the notebook to Neville has itself been questioned [shapiro2010].
+
+The "darkening" of the plays is a critical interpretation, not a fact that requires a biographical cause. No contemporary connects Neville with poetry or plays, and there is no evidence that he had any link with the Lord Chamberlain's Men.
