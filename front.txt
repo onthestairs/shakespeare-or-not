@@ -3,7 +3,20 @@ Subtitle: A numbered register of the arguments against William Shakespeare of St
 
 This register collects the traditional arguments, advanced since the middle of the nineteenth century, that the man baptised at Stratford-upon-Avon on 26 April 1564 did not write the plays and poems attributed to "William Shakespeare". Each argument is stated as specifically as possible and in the strongest form its proponents have given it, with the works in which it was advanced. Each is followed by the refutation offered by mainstream scholarship, with sources.
 
+Most of the register concerns arguments that the man from Stratford was not the author. Its later sections collect the positive arguments that someone else was: one section for each of the principal alternative candidates. An argument that another person wrote the works is, by implication, an argument against Shakespeare.
+
 The arguments are grouped by subject and numbered. A number, once given, is permanent: it is never reused or reassigned, so that a citation such as §12 always names the same argument. Related arguments are linked from each page. Citations in parentheses are author and date, and point to the list of sources.
+
+== Strength ==
+
+Each argument carries an editorial assessment of how well it survives its refutation, on a four-point scale:
+
+- _strong_: the refutation leaves a substantial difficulty unanswered.
+- _moderate_: the refutation answers the argument, but only by appeal to probability or to the loss of documents, not by positive evidence.
+- _weak_: the refutation answers the argument with documentary or textual evidence.
+- _negligible_: the argument rests on a misreading of its evidence, or on a method that could produce any conclusion.
+
+The assessment is a judgement, open to dispute and revision like everything else here, and every change to it is recorded in the argument's history. No argument in the register is currently assessed as strong.
 
 == Editorial Policy ==
 
