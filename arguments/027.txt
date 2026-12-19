@@ -2,6 +2,7 @@ Argument: 27
 Title: The hyphenated form "Shake-speare" signals a pseudonym
 Category: The Name
 Status: standing
+Strength: negligible
 Related: 26, 28
 Advanced-By: durninglawrence1910, ogburn1984
 

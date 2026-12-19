@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 27
+Sequence: 2
+Date: 2026-12-19T01:33:30Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:7f0980996fea0794579dcdfd8ed24bab4da59b102be295f1caf678050545447b
+
+--- a/arguments/027.txt
++++ b/arguments/027.txt
+@@ -2,6 +2,7 @@
+ Title: The hyphenated form "Shake-speare" signals a pseudonym
+ Category: The Name
+ Status: standing
++Strength: negligible
+ Related: 26, 28
+ Advanced-By: durninglawrence1910, ogburn1984
+ 
