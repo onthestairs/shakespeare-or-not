@@ -1,0 +1,16 @@
+Argument: 51
+Title: Bacon described himself as a "concealed poet"
+Category: The Case for Bacon
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 41, 49, 50
+Advanced-By: durninglawrence1910
+
+In March 1603, as James VI of Scotland travelled south to take the English throne, Bacon wrote to the poet John Davies, who was among those going to meet the new king, asking him to speak well of Bacon to James. He closed: "So desiring you to be good to concealed poets, I continue your very assured, Fr. Bacon" [spedding1861, vol. 3]. Baconians take this as Bacon's own admission that he was a poet who wrote under concealment [durninglawrence1910].
+
+== Refutation ==
+
+Bacon did write verse and entertainments that were not published under his name. They include devices and speeches for the Earl of Essex's entertainments at court in the 1590s and his contributions to the Gray's Inn revels, which were known to his friends. Writing to a poet, he playfully includes himself among the poets in a self-deprecating closing. The phrase cannot carry the weight of a secret authorship of thirty-six plays [spedding1861, vol. 3; shapiro2010].
+
+When Bacon's verse did appear under his name, in _The Translation of Certaine Psalmes into English Verse_ (1625), it showed none of the dramatic gift the argument requires (#41).
