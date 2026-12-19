@@ -1,0 +1,16 @@
+Argument: 58
+Title: Joseph Hall's "Labeo" was a poet who hid behind another's name
+Category: Contemporary Testimony
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 24, 26, 51
+Advanced-By: nir2023b
+
+Joseph Hall's verse satires, _Virgidemiarum_ (1597–98), repeatedly attack a poet called Labeo: "For shame write better Labeo, or write none, / Or better write, or Labeo write alone" [hall1598, 2.1]. In a later book Hall says that Labeo "is whip't, and laughs mee in the face", and asks: "Who list complaine of wronged faith or fame / When hee may shift it to anothers name?" [hall1598, 4.1]. John Marston, answering Hall in 1598, wrote "So Labeo did complaine his loue was stone, / Obdurate, flinty, so relentlesse none" [marston1598]. This echoes Venus's complaint to Adonis in _Venus and Adonis_: "Art thou obdurate, flintie, hard as steele?" Anti-Stratfordians, Baconian and Oxfordian, conclude that the author of _Venus and Adonis_ was known in 1597–98 as a poet who wrote under another man's name [nir2023b].
+
+== Refutation ==
+
+The line about shifting blame "to anothers name" is about Hall's own satire, not about a pseudonymous poet. Hall complains that because he "smite[s] and hide[s] the galled place", veiling his targets, those he attacks can laugh it off. Like the cuttle-fish hiding in its ink, a victim need not complain of slander when he can pretend that the satire is aimed at someone else [hall1598, 4.1].
+
+The name comes from Persius, whose Labeo is a bad translator of Homer, and Hall uses it for a type of bad poet. His fullest description of Labeo is of a writer of heroic verse who borrows whole pages from Petrarch, coins compound epithets in the manner of Sidney's _Arcadia_, invokes "the spirit of Astrophel" and began his career with pastoral [hall1598, 6.1]. That does not fit the author of _Venus and Adonis_, and critics have proposed several poets, among them Drayton and Marston himself. Marston's echo of _Venus and Adonis_ shows that he connected the name with that poem, in a quarrel in which both satirists used the name loosely, but it does not show that its author wrote under a false name.
