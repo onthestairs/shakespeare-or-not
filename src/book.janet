@@ -34,7 +34,7 @@
       :cite (do
               (push out "(")
               (eachp [i c] x
-                (when (> i 0) (push out "; "))
+                (when (> i 0) (push out "\\; "))
                 (push out "#link(<src-" (c 0) ">)[" (esc (render/cite-text (corpus :sources) c)) "]"))
               (push out ")"))))
   # Inline text is joined into one line, so only its start can trigger list syntax.
@@ -90,7 +90,7 @@
         (unless (empty? (a :advanced-by))
           (push out "#text(size: 8.5pt)[Advanced by: "
                        (string/join (map |(string "#link(<src-" $ ">)[" (esc (render/cite-text (corpus :sources) [$])) "]")
-                                         (a :advanced-by)) "; ")
+                                         (a :advanced-by)) "\\; ")
                        "]\n\n"))
         (each [name bs] (a :sections)
           (push out "=== " (esc (if (= name "Argument") "The Argument" name)) "\n\n" (blocks corpus bs)))
