@@ -1,7 +1,8 @@
 Study: stylometry
 Title: Do the most common words sort the plays of 1580–1642 by author, and do Shakespeare's plays form one group?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 40, 52, 53
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -84,9 +85,74 @@ Blinding. The scripts that count and measure use plays only by a random code, dr
 
 The analysis is a language model's, Claude Opus 5.5. Everything it does is in the scripts and files listed below and can be checked and rerun. Phase I holds only part of what was printed. The plays used are the transcriptions of single printed copies, with their errors. The view of which plays are of sole authorship is the analyst's reading of the scholarship, recorded play by play in plays.tsv, and it can be disputed.
 
+== Result ==
+
+Of the 226 main-set plays in plays.tsv, the cap on authors left 203, by 30 dramatists. All 49 test plays were used. The plays were cut into 951 sections of about 5,000 words. The name rule left out 20,093 words. Among the 400 commonest, these were titles and forms of address ("lord", "king", "lady", "god", "madam", "master", "duke", "queene") and also "ile" and "i'le" ("I'll"), which are always capitalised. Every result below is in results/score.txt, for every setting. Every nearest neighbour is in results/nn.tsv and every merge in results/merges.tsv, by code. key.tsv gives the codes.
+
+Main set, at the primary setting of 500 words:
+
+- M1: 170 of the 203 plays (83.7%) are nearest to a play by the same author. For 13 of the 30 dramatists every play is: Brome, Carlell, Cartwright, Daniel, Davenant, Day, Ford, Glapthorne, Goffe, Massinger, Middleton, Nabbes and Webster. The weakest are Randolph (0 of 4), Davenport (1 of 3), Peele (2 of 5), Jonson (4 of 8), Marlowe (3 of 5) and Chapman (7 of 11). Most of the 33 misses fall among the earliest dramatists (Peele, Marlowe, Greene, Lyly and Wilson are each other's neighbours) or among the comedies of 1598–1612 (Jonson, Chapman, Dekker and Heywood).
+- M2: 26 of Shakespeare's 27 plays (96.3%) are nearest to another play by Shakespeare. The exception is _The Taming of the Shrew_, nearest to Chapman's _An Humorous Day's Mirth_.
+- M3: _The Jew of Malta_, in its edition of 1633, is nearest to _The Taming of the Shrew_. No play of Shakespeare's is nearest to Marlowe. Of Marlowe's other plays, three are nearest to Marlowe and _Tamburlaine_ to Peele's _Battle of Alcazar_.
+- M4: no shuffle of the author labels, of 10,000, equalled M1, M2 or M5.
+- M5: Ward's clusters, cut into 30, agree with the authors with an adjusted Rand index of 0.455. At this setting there is no cluster smaller than the whole tree that holds all of Shakespeare's plays. At 300 words there is one of 30 plays, 3 of them by others; at 1,000 and 2,000, the smallest has over 90.
+- M6: 568 of 772 sections (73.6%) are nearest to a section of another play by the same author; for Shakespeare's, 96 of 118 (81.4%).
+
+Test set, at the primary setting:
+
+- Every one of the 11 good quartos is nearest to Shakespeare. So are four of the six reported quartos (_Hamlet_ 1603, _Henry V_, _The Merry Wives of Windsor_ and _Romeo and Juliet_ 1597). The other two, _The First Part of the Contention_ and _The True Tragedy of Richard Duke of York_ (the early versions of _2_ and _3 Henry VI_), are nearest to Marlowe.
+- _Measure for Measure_, _All's Well that Ends Well_ and _Macbeth_ are nearest to Shakespeare, as wholes and in every section.
+- _Henry VIII_: four sections nearest to Shakespeare, and the last nearest to Fletcher. _The Two Noble Kinsmen_: the first section nearest to Shakespeare, the second and third to Fletcher, the fourth and fifth to Jonson and Daniel. _Timon of Athens_: every section nearest to Shakespeare; no Middleton was found. _Titus Andronicus_ (Folio): sections nearest to Marlowe, Shakespeare, Marlowe, Shakespeare; no Peele was found, although the first section of the quarto of 1594 is nearest to Peele. _Pericles_: the first section nearest to Shakespeare, the second and third to Heywood and Brome. Wilkins, its co-author, has no plays in the main set.
+- _The Puritan_, _A Yorkshire Tragedy_ and _The Revenger's Tragedy_ are each nearest to Middleton, as wholes; so are all their sections but the first of _The Revenger's Tragedy_.
+- Of the nine apocryphal plays, only _The Taming of a Shrew_ is nearest to Shakespeare.
+- _Dido, Queen of Carthage_ is nearest to Lyly, with sections nearest to Peele, Lyly and Lyly. _Lust's Dominion_ is nearest to Goffe.
+- With no prediction: _1 Henry VI_ is nearest to Marlowe (sections Marlowe, Shakespeare, Marlowe, Peele); _2 Henry VI_ to Shakespeare (Shakespeare three times, then Marlowe twice); _3 Henry VI_ to Marlowe (Marlowe, Shakespeare, Shakespeare, Marlowe, Shakespeare); _Arden of Faversham_ to Marlowe.
+
+Predictions at the primary setting:
+
+- P1 holds (83.7%).
+- P2 holds (96.3%).
+- P3 fails, by one play: _The Jew of Malta_ is nearest to _The Taming of the Shrew_.
+- P4 holds.
+- P5 holds (11 of 11).
+- P6 holds.
+- P7 fails: Fletcher was found in both his collaborations with Shakespeare, but Middleton was not found in _Timon_, nor Peele in the Folio _Titus_.
+- P8 holds.
+- P9 holds (one of nine).
+- P10 fails: _Dido_ is nearest to Lyly.
+
+By setting (100, 200, 300, 500, 1,000 and 2,000 words), P1 and P2 hold at every setting but 100. P3 holds at 200, 300 and 2,000 and fails at the others. P4, P5 and P6 hold at every setting, and P7 and P10 fail at every one. P8 holds up to 500, and P9 only at 500 and 1,000.
+
+== Interpretation ==
+
+P1, P2 and P4 hold. Under the table fixed in advance, the method works on these plays, and its results on the test set may be cited in arguments, with its accuracy stated: at the primary setting, five plays in six, and three sections in four, are nearest to their own author.
+
+On Shakespeare it is clearer than that. All but one of his 27 plays are nearest to another of his, at every setting from 200 words up, and at 1,000 and 2,000 words all 27 are. Every good quarto, printed by other houses in other years, joins the Folio texts. So the grouping is not an effect of the Folio's printing. Ward's clustering, a cruder test, does not keep his plays in one cluster: _The Taming of the Shrew_ falls away from the rest.
+
+P3 failed by one play, and the failure is one-sided: a late, edited text of _The Jew of Malta_ is nearest to _The Shrew_, the least typical of Shakespeare's plays by this measure. None of Shakespeare's 27 plays is nearest to Marlowe at any setting. Marlowe's style is not indistinguishable from Shakespeare's.
+
+The method's weakness is the earliest drama. Peele, Marlowe, Greene, Lyly and Wilson are often each other's neighbours, and the early versions of the _Henry VI_ plays, _Arden of Faversham_, _Locrine_ and _Dido_ fall among them. That several of these are nearest to Marlowe agrees with the _New Oxford Shakespeare_'s view that Marlowe had a hand in the _Henry VI_ plays. But it may reflect the date and kind of play as much as its author, since the main set has only five plays by Marlowe and few early histories by anyone else. The method should not be cited on its own for early plays.
+
+The collaborations give mixed results. Fletcher was found in _Henry VIII_ and _The Two Noble Kinsmen_, in the parts scholars give him; Middleton was not found in _Timon_, nor Peele in the Folio _Titus_. In sections of 5,000 words the method finds a collaborator only where he wrote a large share of the play.
+
+== Departures and decisions after registration ==
+
+- _Numbering plays in volumes._ The first run of prepare.janet stopped: the Brome volume of 1659 (A77567) begins with an empty division marked as a play, for its general title. plays.tsv numbers that volume's plays from the first that has speeches, as the analyst's listing did. prepare.janet was changed to number plays the same way, before anything was counted. No other volume had an empty division.
+- _A program error._ The first run of analyse.janet stopped with an error, because a variable was named after a Janet macro (label). It was renamed before any result was computed.
+- _Checks of the extracted texts._ After prepare.janet ran, the analyst looked at the number of words in the shortest and longest texts, by code, to check the extraction. No text or passage was read.
+- _The name rule._ As registered, it also left out "ile" and "i'le", the common spellings of "I'll", since they are always capitalised. They are not names. This was found after the results were committed, and nothing was changed.
+- _Chart._ chart.csv gives, for each dramatist, the share of his plays nearest to one of his own, at the primary setting. The chart's form was chosen after the result.
+
+== Data ==
+
+chart.csv, written by score.janet, gives each dramatist's share of plays whose nearest neighbour is by the same author, at 500 words.
+
 == Files ==
 
 - plays.tsv: every play used, with its set and authorship.
 - prepare.janet: extracts the spoken words of each play, applies the spelling rules, assigns the random codes and writes the key.
 - analyse.janet: computes the word list, z-scores and distances, and the nearest neighbours and clusters, by code.
 - score.janet: reads the key and computes the measures and predictions.
+- codes.tsv, key.tsv: the random code of every play, and the key to them.
+- results/: the word list (words.txt), the words left out as names (names.txt), every nearest neighbour (nn.tsv), every merge (merges.tsv) and the scores (score.txt).
+- chart.csv: each dramatist's share of plays nearest to his own, at 500 words.
