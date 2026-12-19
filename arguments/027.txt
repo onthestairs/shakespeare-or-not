@@ -3,6 +3,7 @@ Title: The hyphenated form "Shake-speare" signals a pseudonym
 Category: The Name
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 26, 28
 Advanced-By: durninglawrence1910, ogburn1984
 
