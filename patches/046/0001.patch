@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 46
+Sequence: 1
+Date: 2026-12-19T01:36:37Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Initial version
+Result: sha256:8a81bcf13284eb76fca2b2ff7c540a1096e0fa0fb4e67323a54cf26aa3794c02
+
+--- /dev/null
++++ b/arguments/046.txt
+@@ -0,0 +1,16 @@
++Argument: 46
++Title: Contemporaries named Oxford as an excellent writer whose work was concealed
++Category: The Case for Oxford
++Status: standing
++Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 47, 48
++Advanced-By: looney1920, ogburn1984, anderson2005
++
++Oxford was recognised in his lifetime as a poet and dramatist. _The Arte of English Poesie_ (1589) describes a "crew of Courtly makers" among the nobility "who have written excellently well as it would appeare if their doings could be found out and made publicke with the rest". It names first "that noble Gentleman Edward Earle of Oxford" [puttenham1589]. Francis Meres in 1598 placed "Edward Earle of Oxenforde" first in his list of "the best for Comedy amongst us" [meres1598]. Yet no play by Oxford survives under his own name. Oxfordians argue that the comedies Meres praised are those we know as Shakespeare's, published under a pseudonym because a nobleman could not be seen to write for the public stage [looney1920; ogburn1984; anderson2005].
++
++== Refutation ==
++
++Meres's list of the best for comedy names Oxford and Shakespeare separately, as two different writers. The same book names Shakespeare repeatedly and lists twelve of his plays [meres1598]. Puttenham's remark is about courtly poets in general who circulated verse in manuscript, a normal practice among gentlemen, and not about Oxford in particular [shapiro2010].
++
++Oxford's surviving poems, about sixteen attributed with reasonable confidence, have been edited [may1980]. They are competent courtly verse of the 1570s in an older style, and stylometric comparison finds them unlike Shakespeare's [elliott1996]. That Oxford wrote comedies, now lost, is consistent with the documents. That he wrote Shakespeare's is not required by them.
