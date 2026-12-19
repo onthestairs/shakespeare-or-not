@@ -1,0 +1,14 @@
+Argument: 15
+Title: Ben Jonson said Shakespeare had "small Latine, and lesse Greeke", yet the author was learned
+Category: Education and Family
+Status: standing
+Related: 12, 16
+Advanced-By: greenwood1908, ogburn1984
+
+In his memorial poem in the First Folio, Ben Jonson wrote that Shakespeare had "small Latine, and lesse Greeke" [folio1623]. Anti-Stratfordians treat this as testimony from someone who knew the man that William Shakespeare lacked classical learning. They set it against the plays and poems, which draw on Ovid, Plautus, Seneca and Plutarch, sometimes in the original, and conclude that the man Jonson knew was not the author [greenwood1908; ogburn1984].
+
+== Refutation ==
+
+The line needs to be read with its context and its author. Jonson was among the most learned classicists of his time, and "small Latin" by his standard could still be substantial. The full sentence reads "though thou hadst small Latine, and lesse Greeke, / From thence to honour thee, I would not seeke / For names; but call forth thund'ring _Aeschilus_ ...", going on to rank Shakespeare above the classical tragedians in spite of any such lack [folio1623].
+
+The plays' classical learning is consistent with a grammar-school education [baldwin1944]. Shakespeare used translations freely, such as North's Plutarch and Golding's Ovid, alongside Latin texts that grammar schools taught (#16) [bate1993]. Read this way, Jonson's line confirms the picture of a grammar-school poet that anti-Stratfordians seek to deny.
