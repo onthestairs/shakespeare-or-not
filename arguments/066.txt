@@ -1,0 +1,14 @@
+Argument: 66
+Title: The Stratford man made no major purchase after Oxford died in 1604
+Category: The Documentary Record
+Status: standing
+Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 6, 47, 65
+Advanced-By: nir2024b
+
+The Stratford man bought New Place, the second-largest house in Stratford, in 1597, and 107 acres of land in Old Stratford in 1602. Phoebe Nir says that he "never made another major purchase after Edward de Vere died in 1604, even though he lived for another 12 years". The implication is that his money came from Oxford, as payment for the use of his name, and stopped at Oxford's death [nir2024b].
+
+== Refutation ==
+
+The claim is false. On 24 July 1605, a year after Oxford's death, the Stratford man paid £440 for a half-interest in a lease of tithes in Old Stratford, Welcombe and Bishopton, which was the largest single purchase of his life. On 10 March 1613 he bought the gatehouse of the old Blackfriars priory in London for £140 [chambers1930, vol. 2; schoenbaum1977]. Both deeds survive, and his signature on the Blackfriars conveyance and mortgage is one of the six (#2).
