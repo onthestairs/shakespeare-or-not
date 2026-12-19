@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 30
+Sequence: 1
+Date: 2026-12-19T01:17:42Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:e98384b4a0003f4bcedf62843979f4771237a07bea4c934ccc1fa0a3a7393d37
+
+--- /dev/null
++++ b/arguments/030.txt
+@@ -0,0 +1,14 @@
++Argument: 30
++Title: Dugdale's 1656 engraving shows the Stratford monument holding a sack of grain, not a pen
++Category: Portraits and Monuments
++Status: standing
++Related: 10, 25, 29, 31
++Advanced-By: greenwood1908, price2001
++
++The funerary monument to Shakespeare in Holy Trinity Church, Stratford, now shows the poet with pen and paper resting on a cushion. The earliest engraving of it, in Sir William Dugdale's _Antiquities of Warwickshire_ (1656), shows a gaunt figure with a drooping moustache, clasping a sack or bolster to his stomach, with no pen or paper [dugdale1656]. The monument was restored in 1749. Anti-Stratfordians argue that the original commemorated a dealer in grain and wool, and that it was later altered to represent a writer [greenwood1908; price2001].
++
++== Refutation ==
++
++Dugdale's engravings are unreliable as records of detail. His plates of other monuments in the same volume differ in comparable ways from monuments that survive unaltered, which shows that the engraver worked from rough sketches and supplied details freely [schoenbaum1977; mccrea2005].
++
++The monument's inscription, which dates from the 1620s, identifies the man it commemorates as a writer. It compares him in Latin to Nestor in judgement, Socrates in genius and Virgil ("Maro") in art. The English verses say that his name honours the tomb more than its cost, "sieh all, yt He hath writt, / Leaves living art, but page, to serve his witt." Leonard Digges's reference in the First Folio to "thy Stratford Moniment" shows that by 1623 the monument was understood as a memorial to the poet [folio1623; chambers1930, vol. 2].
