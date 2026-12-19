@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 17
+Sequence: 1
+Date: 2026-12-19T01:17:36Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:5725576d793fbb1823c910c08c2b77e1fb22d1a58a726cce6a029e11baf7885d
+
+--- /dev/null
++++ b/arguments/017.txt
+@@ -0,0 +1,14 @@
++Argument: 17
++Title: The author used Italian sources that existed in no English translation
++Category: Learning in the Works
++Status: standing
++Related: 16, 19
++Advanced-By: ogburn1984, anderson2005
++
++The plot of _Othello_ is taken from a story in Giovanni Battista Giraldi Cinthio's _Gli Hecatommithi_ (1565), which was not translated into English until the eighteenth century. The bond plot of _The Merchant of Venice_ follows a tale in Ser Giovanni Fiorentino's _Il Pecorone_ (printed 1558), likewise untranslated. Oxfordians argue that the author must have read Italian fluently, as the widely travelled Earl of Oxford did, and that there is no evidence the Stratford man knew the language [ogburn1984; anderson2005].
++
++== Refutation ==
++
++Cinthio's collection was available in a French translation by Gabriel Chappuys (1584), and Shakespeare's French was good enough to write the French scenes of _Henry V_. Close verbal comparison suggests he used the Italian original in places as well [bullough1957, vol. 7].
++
++Reading knowledge of Italian was not confined to aristocrats who had travelled. Italian was fashionable in London, grammars and dialogue books were published there, and John Florio, author of the Italian–English manuals _First Fruits_ (1578) and _Second Fruits_ (1591) and later a dictionary, was tutor to the Earl of Southampton, Shakespeare's patron (#33) [mccrea2005]. A Latin-trained grammar-school boy would have found written Italian quite accessible.
