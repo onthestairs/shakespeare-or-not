@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 46
+Sequence: 2
+Date: 2026-12-19T21:52:46Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:add3e967415390a0f5fd8e33a43596bfa517c7a610d64e1b1b6ecc995013eec2
+
+--- a/arguments/046.txt
++++ b/arguments/046.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-Meres's list of the best for comedy names Oxford and Shakespeare separately, as two different writers. The same book names Shakespeare repeatedly and lists twelve of his plays [meres1598]. Puttenham's remark is about courtly poets in general who circulated verse in manuscript, a normal practice among gentlemen, and not about Oxford in particular [shapiro2010].
++Meres's list of the best for comedy names Oxford and Shakespeare separately, as two different writers. The same book names Shakespeare repeatedly and lists twelve of his plays [meres1598]. Puttenham counts Oxford among the courtiers whose verse circulated in manuscript rather than in print, a normal practice among gentlemen. That shows that Oxford wrote, which is not in dispute, not that he wrote the plays [shapiro2010].
+ 
+ Oxford's surviving poems, about sixteen attributed with reasonable confidence, have been edited [may1980]. They are competent courtly verse of the 1570s in an older style, and stylometric comparison finds them unlike Shakespeare's [elliott1996]. That Oxford wrote comedies, now lost, is consistent with the documents. That he wrote Shakespeare's is not required by them.
