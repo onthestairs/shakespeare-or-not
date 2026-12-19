@@ -1,6 +1,6 @@
 Study: legal-uses
 Title: Counting only legal uses: is Shakespeare's use of the terms of English law unusual among the dramatists of 1580–1642?
-Status: registered
+Status: reported
 Registered: 2026-12-19
 Arguments: 18
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
@@ -71,6 +71,72 @@ Steps, each committed before the next: this registration; the scripts; the codes
 
 The analysis is a language model's, Claude Opus 5.5, which also reads every match. Every reading is published with its context, so that anyone can check or re-read it. The terms are those of one glossary of 1595, and a play's rate depends on its subject as well as on its author.
 
+== Result ==
+
+The 346 selected terms have 1,986 matches in the 203 plays. All were read: 1,184 are legal uses (59.6%) and 802 are not. In the legal-vocabulary study, 23.5% of the sampled matches were legal uses. The terms read most often as legal are _arrest_ (135), _usury_ (110), _divorce_ (71), _mortgage_ (64), _bail_ and _homage_ (55 each). Those read most often as not legal are _bote_ ("boot", "to boot", 77), _gard_ ("guard", 75), _admiral_ (67), _idiot_ (60), _dower_ (41, mostly a bride's portion) and _Scot_ (37). The readings, with a note on 136 of the unclear ones, are in sheet.tsv.
+
+Consistency. The second reading of 100 matches agrees with the first on 99. The one difference is M0373, Webster's "this paper may doe knights seruice", read first as legal and then as not legal. As the departures below explain, the two readings were not independent, so this figure overstates the agreement.
+
+Now that the key has been read, the plays can be named. Some of the legal uses, in the study's normalised spelling:
+
+- _The Merry Wives of Windsor_: "if the diuell haue him not in fee simple with fine and recouery";
+- _Hamlet_: "but is this law | i marry is't crowners quest law";
+- _The Merchant of Venice_: "thy lands and goods are by the lawes of uenice confiscate unto the state of uenice";
+- _King Lear_: "edmund i arrest thee on capitall treason";
+- _Troilus and Cressida_: "how now a kisse in fee farme";
+- _Much Ado about Nothing_: "this plaintiffe here the offendour did call mee asse";
+- Wilson, _The Three Ladies of London_: "usurie hath undone mee and now he hates me to the death". Usury is a character in this play.
+
+The median U, legal uses per 10,000 words, of each dramatist's plays (results/authors.tsv):
+
+- the Inns of Court group: Ford 2.23, Marston 2.18, May 0.00. The group's median is 2.18. Three of May's five plays have no legal use of these terms;
+- the comparison group of 24 dramatists: median 2.04. It ranges from Wilson (16.77), Day (5.18) and Davenant (4.37) to Lyly and Goffe (0.00);
+- Webster 4.52 and Middleton 3.56, whose training is uncertain;
+- Shakespeare 2.00, 18th of the 30. On W he is 15th.
+
+Jonson (2.21), Middleton and Webster are all above him. The rates are close in the middle of the table: eight dramatists, from Fletcher (2.34) to Shakespeare, lie within 0.34 of one another.
+
+Wilson's lead comes from Usury, a character in two of his three plays. Of his 94 legal uses, 79 are of _usury_ and 48 of those name the character. The reading rule counts usury named as an offence as legal, and the analyst applied it to the allegorical figure as well. Wilson is in the comparison group, and his place does not move its median much.
+
+Shuffles. In 10,000 shuffles of the author labels among the plays, the Inns of Court group's median was at least as high as observed in 36.4%. Shakespeare's median was at least as high as observed in 45.2%. Neither is distinguished from chance.
+
+Predictions:
+
+- P1 holds, narrowly: the Inns of Court median, 2.18, is higher than the comparison group's, 2.04.
+- P2 holds: Shakespeare ranks 18th.
+- P3 holds: Jonson, Middleton and Webster are all above him.
+
+== Interpretation ==
+
+Under the table fixed in advance, P1 holds and Shakespeare ranks 11th or lower. His use of legal terms is ordinary for a dramatist, the premise of #18 fails, and #18 is lowered to _negligible_. The registration says this study governs #18's strength from now on, whatever its outcome.
+
+The result is weaker than that label suggests, and the reader should know why. P1 holds by 0.14 legal uses per 10,000 words, and the shuffles show that a group of three dramatists drawn at random would do as well more than a third of the time. The control, then, passes as registered, but it does not show that the measure detects legal training. May, who was trained at the Inns of Court, has almost no legal terms in most of his plays.
+
+As the registration foresaw, this suggests that training at the Inns of Court may not show in how often a dramatist uses the language of the law, at least in these three men. Nothing here shows that Shakespeare's use of legal terms is unusual. Counting only legal uses, his plays use them about as often as the typical dramatist's plays do, and less often than Jonson's, Middleton's or Webster's. That is what both studies found, on two measures.
+
+Like the first study, this one counts and does not judge whether a term is used correctly or technically. The stronger form of #18 is not tested here.
+
+== Departures and decisions after registration ==
+
+- _The reading window._ The sheet gives twenty words either side of each match. The analyst read the matches through a helper that showed about eleven words before and twelve from the match, and turned to the sheet only where that was not enough. Every reading can be checked against the full context in sheet.tsv.
+- _Conventions made while reading._ The registered rule did not settle every term. The analyst decided the following as the reading went on, and kept to them afterwards:
+  - _Legal:_ arrest, bail and the like, also as figures ("death arrests the organe of my uoice"); usury, including the allegorical character Usury; homage and fealty, also as figures; a guardian of a ward, or of a person or estate in law; divorce that ends a marriage; scot and lot, and "scot free"; a dower confirmed or assured in a settlement; reversion of an office or estate, also as a figure; farming out a realm or a revenue, and a farm held from a landlord; prescription as title by long use; defendant and appellant in a trial by combat; forestalling a market, also as a figure.
+  - _Not legal:_ a bride's dower; idiot as an insult; Scot the nation or a surname; boot and "to boot"; guard; an admiral; a guardian angel or a protector; divorce meaning any parting; misprision as a mistake; remainder as what is left; reversions as leftovers; farm as a holding or a farmhouse; rout as a crowd; homicide for the killer; executor as a doer or an executioner; warranty as authority; attaint and attainder as a stain; titles such as abbot and viscount.
+- _Readings changed before the key was read._ M0238 was changed to legal, and M0905 and M0873 to not legal, to match readings of the same kind made later. The changes are in the repository's history.
+- _Matcher artefacts._ The matcher splits some words: "banck route" (bankrupt) matches _rout_, and "ferme" (firm) matches _farm_. These were read as not legal.
+- _The consistency check is not independent._ The second reading was made by the same analyst, in the same working session as the first, with the first readings still in its context. The registration did not rule this out, but it makes the 99 of 100 an upper bound on the agreement rather than a measure of it. An independent re-reading, by another reader or by a fresh session of the model without the first readings, would be a fair test. Its result would be reported here without changing the counts, which by the registration use the first readings.
+
+== Data ==
+
+chart.csv, written by score.janet, gives each dramatist's median U, with the Inns of Court dramatists marked.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration and report.
+- prepare.janet: selects the terms, codes the plays and writes the reading sheet.
+- codes.tsv, key.tsv: the plays' new codes, and the key read only by score.janet.
+- matches.tsv: every match, with its play's code and its term's weight.
+- sheet.tsv: the reading sheet, with the reading of every match and notes on the unclear ones.
+- recheck.janet, recheck.tsv: the consistency check, with the second readings.
+- score.janet, results/score.txt, results/authors.tsv, results/plays.tsv: the measures and the predictions.
+- chart.csv: the medians, for the chart.
