@@ -1,0 +1,14 @@
+Argument: 18
+Title: The plays display a trained lawyer's knowledge of English law
+Category: Learning in the Works
+Status: standing
+Related: 20
+Advanced-By: greenwood1908, sac2007
+
+The plays and poems use legal terms and concepts frequently and, it is argued, with technical precision. Examples include the conveyancing jargon of the gravedigger scene and Hamlet's meditation on the lawyer's skull ("his statutes, his recognizances, his fines, his double vouchers, his recoveries"), and the sustained legal conceits of the Sonnets (Sonnets 46, 87 and 134). Sir George Greenwood, a barrister, argued that such knowledge could only have been gained by professional training, which the Stratford man is not known to have had [greenwood1908; sac2007].
+
+== Refutation ==
+
+Lord Campbell, Lord Chief Justice, collected the legal passages in 1859, but concluded only that the author might have worked in an attorney's office, and declined to find proof even of that [campbell1859]. Later legal scholars have noted errors and theatrical liberties, such as the trial in _The Merchant of Venice_, which follows no English procedure [mccrea2005].
+
+Legal language was common in the drama of the period. Jonson, Middleton, Webster and others use it as freely, for an audience that included many members of the Inns of Court, and Elizabethans of all classes were highly litigious. The Shakespeare family was involved in many suits, including John Shakespeare's long dispute over the Arden property of Asbies, in which William was named in 1588 [schoenbaum1977; shapiro2010].
