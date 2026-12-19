@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 44
+Sequence: 4
+Date: 2026-12-19T21:52:41Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:93f7d5facc8ae4a55fc5ee5cbd26037aad44ae38b3110d60782fde027145a6e2
+
+--- a/arguments/044.txt
++++ b/arguments/044.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-The cover sheet is a scrivener's wrapper, and its scribbles are pen trials by a copyist of the kind common on such sheets. The copyist wrote down names and phrases he had in mind, including the name of a popular author and the titles of two of his popular plays, which had been printed with Shakespeare's name in 1598 [burgoyne1904; schoenbaum1991].
++The cover sheet is a scrivener's wrapper, and its scribbles are pen trials by a copyist of the kind common on such sheets. The copyist wrote down names and phrases he had in mind, including the name of a popular author and the titles of two of his popular plays, which had been acted since the mid-1590s and were printed in 1597 [burgoyne1904; schoenbaum1991]. The sheet is usually dated about 1596–97, before the plays were printed with Shakespeare's name in 1598, so the scribe may have known them from the stage or from talk among playgoers.
+ 
+ If anything the sheet is evidence that by the later 1590s the name "William Shakespeare" was associated with _Richard II_ and _Richard III_ by a London scribe working on unrelated papers. There is no evidence that the plays were ever copied into the manuscript, or that Bacon had anything to do with the scribbling.
