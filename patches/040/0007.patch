@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 40
+Sequence: 7
+Date: 2026-12-19T13:57:42Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct the account of the stylometry results
+Result: sha256:24cafec6ebb55d8a65fa3801c250a659c93dca6497ff1a8cec3975e02d16bcf0
+
+--- a/arguments/040.txt
++++ b/arguments/040.txt
+@@ -15,4 +15,4 @@
+ 
+ Several late plays are collaborations with younger dramatists whose careers began after Oxford's death. These are _Pericles_ with George Wilkins (about 1607), _Timon of Athens_ with Thomas Middleton, and _Henry VIII_ and _The Two Noble Kinsmen_ with John Fletcher (1613–14) [vickers2002]. The development of the verse, including its rising proportion of feminine endings and run-on lines, continues steadily through this period [wells1987].
+ 
+-This register's own stylometric study (research/stylometry), registered before anything was counted, found Fletcher's style in the parts of _Henry VIII_ and _The Two Noble Kinsmen_ that scholars give him, while the rest of each play was nearest to Shakespeare. It did not find Middleton in _Timon of Athens_, and could not test _Pericles_, since no plays of Wilkins's alone survive in its corpus.
++This register's own stylometric study (research/stylometry), registered before anything was counted, found Fletcher's style in part of _Henry VIII_ (its last fifth) and of _The Two Noble Kinsmen_ (its second and third fifths), and Shakespeare's in most of the rest of _Henry VIII_ and in the opening of _The Two Noble Kinsmen_. It did not find Middleton in _Timon of Athens_. It could not test _Pericles_, since only one play of Wilkins's own survives, too few for the study.
