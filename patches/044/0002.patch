@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 44
+Sequence: 2
+Date: 2026-12-19T01:33:24Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:6775214ce7927bbd1c160c4e765eb372c30667db959612477a241355561422d7
+
+--- a/arguments/044.txt
++++ b/arguments/044.txt
+@@ -2,6 +2,7 @@
+ Title: The Northumberland Manuscript links Bacon's papers with Shakespeare's plays
+ Category: The Case for Bacon
+ Status: standing
++Strength: weak
+ Related: 42, 43
+ Advanced-By: durninglawrence1910
+ 

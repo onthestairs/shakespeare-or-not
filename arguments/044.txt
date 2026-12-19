@@ -2,6 +2,7 @@ Argument: 44
 Title: The Northumberland Manuscript links Bacon's papers with Shakespeare's plays
 Category: The Case for Bacon
 Status: standing
+Strength: weak
 Related: 42, 43
 Advanced-By: durninglawrence1910
 
