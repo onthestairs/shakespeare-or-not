@@ -3,6 +3,7 @@ Title: The author used Italian sources that existed in no English translation
 Category: Learning in the Works
 Status: standing
 Strength: moderate
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 16, 19
 Advanced-By: ogburn1984, anderson2005
 
