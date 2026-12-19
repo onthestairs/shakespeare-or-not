@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 61
+Sequence: 1
+Date: 2026-12-19T10:47:02Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:8dc09f7cc3a1e84f94e876ba1adb4da6cde3105efb6ecc5486414398cfd316dc
+
+--- /dev/null
++++ b/arguments/061.txt
+@@ -0,0 +1,16 @@
++Argument: 61
++Title: The plays satirise the court of the 1570s and 1580s, when the Stratford man was a child
++Category: The Case for Oxford
++Status: standing
++Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 37, 40, 62
++Advanced-By: nir2026, nir2025, greenhill2023, ogburn1984, anderson2005
++
++Oxfordians read several plays as satires on court politics of the 1570s and early 1580s. Following Eva Turner Clark (1931), they see in _A Midsummer Night's Dream_ a mockery of Queen Elizabeth's courtship by the Duke of Alençon (1579–82): Titania, the fairy queen, dotes on Bottom with an ass's head, and Oberon's love-juice recalls the "love potions" Alençon's envoy Jean de Simier was accused of giving the Queen. Rima Greenhill argues that _Love's Labour's Lost_, with its masque of Muscovites and its talk of sables, reflects English negotiations with Ivan the Terrible, including his proposal in 1582–83 to marry Lady Mary Hastings, the Queen's kinswoman [greenhill2023; nir2025]. Such satire, the argument goes, could only have been written by a courtier who saw these events, at a time when the Stratford man was a boy in Warwickshire, and only a nobleman could have dared it [nir2026; ogburn1984; anderson2005].
++
++== Refutation ==
++
++Allegorical readings of this kind can be found in any play, and they are chosen after the fact. Nobody in the period is recorded as reading _A Midsummer Night's Dream_ as a satire on the Queen, and an author who showed Elizabeth besotted with an ass, if he were understood, would have been in trouble whatever his rank. The play is usually dated to 1595–96, and it was printed in 1600 with no sign of offence.
++
++The Russian matter was public knowledge in print. Sir Jerome Bowes's embassy of 1583 and the earlier Muscovy voyages were printed in Hakluyt's _Principal Navigations_, and Giles Fletcher published _Of the Russe Common Wealth_ in 1591 [hakluyt1598]. At the Gray's Inn Christmas revels of 1594–95, gentlemen of the inn disguised themselves as Russians in a masque, and editors of _Love's Labour's Lost_ have long connected the play's Muscovites with that entertainment [woudhuysen1998]. A London playwright of the 1590s had all he needed. The plays' dating is discussed further under #40.
