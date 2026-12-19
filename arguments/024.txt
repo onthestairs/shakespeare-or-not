@@ -1,0 +1,18 @@
+Argument: 24
+Title: Jonson's epigram "On Poet-Ape" mocks Shakespeare as a thief of other men's work
+Category: Contemporary Testimony
+Status: standing
+Related: 23, 25
+Advanced-By: price2001, ogburn1984
+
+Ben Jonson's _Epigrammes_, printed in his _Workes_ (1616), include "On Poet-Ape":
+
+> Poore Poet-Ape, that would be thought our chiefe, Whose workes are eene the fripperie of wit, From brocage is become so bold a thiefe, As we, the rob'd, leave rage, and pittie it. At first he made low shifts, would picke and gleane, Buy the reversion of old playes; now growne To'a little wealth, and credit in the scene, He takes up all, makes each mans wit his owne.
+
+Anti-Stratfordians identify Poet-Ape with Shakespeare, a wealthy man of the theatre "who would be thought our chief" among poets. They take the epigram as Jonson's private opinion that Shakespeare's reputation rested on other men's work, at odds with Jonson's public praise in the First Folio [jonson1616; price2001; ogburn1984].
+
+== Refutation ==
+
+The epigram names no one, and nothing in it points specifically to Shakespeare. Many actor-writers and play-brokers of the period acquired "a little wealth, and credit in the scene", and scholars have proposed several other targets. Identifying Poet-Ape with Shakespeare assumes the conclusion that it is offered to support [mccrea2005; shapiro2010].
+
+Jonson's opinions of Shakespeare are on record elsewhere and are not those of a man who thought him a fraud. In _Discoveries_ Jonson criticises him as a writer, wishing he had "blotted a thousand" lines, but says "I lov'd the man, and doe honour his memory (on this side Idolatry) as much as any" [jonson1641].
