@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 12
+Sequence: 5
+Date: 2026-12-19T21:52:21Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:023fae4a3b7bf568b4b3d25f947586c3ad307b4b60c62fdc41e49b9e6f2abb00
+
+--- a/arguments/012.txt
++++ b/arguments/012.txt
+@@ -11,7 +11,7 @@
+ 
+ == Refutation ==
+ 
+-The admission registers of the Stratford grammar school (the King's New School) for the period do not survive, so there is no list of pupils for any Stratford boy of Shakespeare's generation. As the son of a man who served as alderman and bailiff, he was entitled to free tuition there [schoenbaum1977; honan1998].
++The admission registers of the Stratford grammar school (the King's New School) for the period do not survive, so there is no list of pupils for any Stratford boy of Shakespeare's generation. As a Stratford boy he was entitled to free tuition there, since the master was paid by the borough, and his father was then one of the town's leading men [schoenbaum1977; honan1998].
+ 
+ The curriculum of an Elizabethan grammar school was intensive and Latin-based. It included Lily's grammar, Terence, Plautus, Ovid, Virgil, Cicero, Seneca and the rhetorical manuals, and its traces in the plays have been documented in detail [baldwin1944]. Thomas Jenkins, master in the later 1570s, when Shakespeare would have been a pupil, was a former fellow of St John's College, Oxford [honan1998].
+ 
