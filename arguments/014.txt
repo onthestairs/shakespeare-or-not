@@ -3,6 +3,7 @@ Title: Shakespeare's daughter Judith could not write her name
 Category: Education and Family
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 13
 Advanced-By: price2001, sac2007
 
