@@ -1,7 +1,8 @@
 Study: hyphenation
 Title: Were real surnames printed with hyphens?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 27
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256), texts dated 1588–1640
@@ -63,4 +64,55 @@ The checking is done by a language model, Claude Opus 5.5. This is a limitation,
 
 == Result ==
 
-Not yet run.
+The registered patterns found 1,310 matches in 4,848 texts dated 1588–1640. Littleton had 351 matches, so 300 of them were checked, drawn with seed 1623. Every match of the other names was checked, 1,259 in all. Of these, 86 were discarded as not being a name of a person. Most were places: Turnbull Street in London, the town of Wingfield, and manors in gazetteers. The proportions below count only matches written solid or with a hyphen. Matches broken at a line end (76) or written with a space (9) are excluded. The counts are plotted under Data, below.
+
+- _Shakespeare_: 29 of 165 occurrences hyphenated, H(S) = 17.6% (95% CI 12.5–24.1%). The occurrences come from 50 texts, of which 14 use a hyphenated form.
+- _Real surnames_, pooled: H(R) = 1.4% (0.8–2.4%), from 857 occurrences in 245 texts, of which 12 use a hyphenated form.
+  - Breakspeare: 9 of 30 (30.0%; 16.7–47.9%).
+  - Turnbull: 1 of 32.
+  - Fairfax: 2 of 93.
+  - Whitgift: 1 of 220.
+  - Wingfield: 0 of 195.
+  - Littleton: 0 of 273, in the sample.
+  - Lovelace: 0 of 12.
+  - Wagstaffe: 0 of 2.
+- _Pseudonyms_, pooled: H(P) = 59.1% (47.0–70.1%), from 66 occurrences in 39 texts, of which 22 use a hyphenated form.
+  - Marmartin: 13 of 13.
+  - Telltroth: 8 of 9.
+  - Curryknave: 3 of 3.
+  - Marprelate: 15 of 41.
+
+Predictions:
+
+- P1 fails: 17.6% of occurrences of "Shakespeare" are hyphenated, a little below the predicted range of 20–50%. The confidence interval reaches 24%.
+- P2 holds: the real surnames, pooled, are hyphenated far less often than "Shakespeare".
+- P3 holds: the pseudonyms are hyphenated in 59% of occurrences.
+- P4 holds: Breakspeare, with 30 occurrences, is hyphenated in 30% of them. That is more often than "Shakespeare".
+
+== Interpretation ==
+
+None of the rules fixed in advance applies.
+
+- The first and second rules need H(R) to be at least half of H(S), or at least 5%, and it is 1.4%.
+- The third rule, which would raise §27 to _weak_, needs H(R) below 5% _and_ H(S) at least 20%. H(S) is 17.6%.
+
+The registration did not say what to do in this case, and we report that as a gap in it. Since no rule calls for a change, the strength of §27 stays at _negligible_. That decision is ours, made after seeing the data, and is open to dispute.
+
+The reasons for it are these. On the pooled figures, the premise of the argument has some support. Most real surnames made of two words were almost never hyphenated, while "Shakespeare" was hyphenated about one time in six, and the invented names more often than not. But the pooled real surnames are mostly of other shapes (Whitgift, Littleton, Wingfield). The one name built like "Shakespeare", a verb followed by "spear", is Breakspeare, the surname of a real twelfth-century Englishman, Pope Adrian IV. It was hyphenated more often than "Shakespeare" (30% against 18%).
+
+The likelier explanation of the hyphen is therefore the shape of the name. Where a surname reads as an action plus a weapon, printers tended to split it. Whether the bearer was real or invented made no difference. William Camden made the same grouping in 1605. In his chapter on surnames he lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from things men carried, i.e. as real names [camden1605, p. 111]. An argument from the hyphen that makes Pope Adrian IV a pseudonym proves too much.
+
+== Departures and decisions after registration ==
+
+- _The gap in the rules_, described above.
+- _Places._ The method says only that a match is kept if it is the name of a person. We read this as excluding places named like the surname: Turnbull Street, Wingfield in Suffolk, Breakspeares in Middlesex, and manors in gazetteers. We also excluded generic uses such as "a Marprelate".
+- _What was kept._ Uses of "Littleton" for Littleton's _Tenures_ were kept, as the surname of its author. Discussions of a surname's origin were kept as occurrences of the name; there are four for Fairfax, and Camden's list. A baptism record of two daughters of a different Shakespeare family (1598) was kept, since it is the name of real people.
+- _Missed forms._ The registered spellings do not match some forms of the name. "Sheakspeare", in Benson's 1640 _Poems_, is one. The opening of Holland's poem in the First Folio, "S Hake-speare", is another: its first letter is a separate large initial. These forms are not counted.
+- _Unequal texts._ One anthology, _Englands Parnassus_ (1600), attributes 53 quotations to "W. Shakespeare", all solid. Without it, 29 of 112 occurrences (25.9%) are hyphenated. This figure was computed after seeing the data and plays no part in the interpretation. The share of texts that use a hyphen at least once is less sensitive to such books: 28% for Shakespeare, 5% for the real surnames and 56% for the pseudonyms.
+
+== Files ==
+
+- matches.tsv: every match, with twelve words of context either side.
+- sample.txt: the matches checked, including the seeded sample of Littleton.
+- checks.tsv: whether each checked match was kept, with the reason where it was not.
+- chart.csv: the shares plotted under Data, produced by summarise.janet.

@@ -69,6 +69,12 @@ Author: E. K. Chambers
 Title: The Elizabethan Stage
 Published: 4 vols. Oxford: Clarendon Press, 1923
 
+Key: camden1605
+Short: Camden 1605
+Author: William Camden
+Title: Remaines of a Greater Worke, Concerning Britaine
+Published: London: G. E. for Simon Waterson, 1605
+
 Key: chambers1930
 Short: Chambers 1930
 Author: E. K. Chambers
