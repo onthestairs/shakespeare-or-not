@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 40
+Sequence: 2
+Date: 2026-12-19T01:33:38Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:180a54497dea66eb8481daa19b7359ff4aa8ea25d0862fb5b0ac988f5f9d32f6
+
+--- a/arguments/040.txt
++++ b/arguments/040.txt
+@@ -2,6 +2,7 @@
+ Title: The plays can all be dated before Oxford's death in 1604
+ Category: The Case for Oxford
+ Status: standing
++Strength: negligible
+ Related: 34
+ Advanced-By: ogburn1984, anderson2005
+ 
