@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 40
+Sequence: 6
+Date: 2026-12-19T13:57:20Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Report the stylometry study
+Result: sha256:964b0c3e16dd03c1b3c3951545f7296bc862b4a0ba15b70005bff49d8a601c13
+
+--- a/arguments/040.txt
++++ b/arguments/040.txt
+@@ -14,3 +14,5 @@
+ Several plays depend on sources or events after 1604. _The Tempest_ echoes in detail William Strachey's account of the 1609 Bermuda wreck, written in 1610 and circulated in manuscript before its printing in 1625. Tom Reedy's reply to Stritmatter and Kositsky argues from the manuscript's sources and its transmission that Strachey's text was complete and had reached England by late 1610 [reedy2010]. The Porter's jokes on "equivocation" in _Macbeth_ allude to the trial of the Jesuit Henry Garnet for the Gunpowder Plot in 1606. _Henry VIII_ was a new play when the Globe burned down during its performance in 1613 [wells1987; shapiro2010].
+ 
+ Several late plays are collaborations with younger dramatists whose careers began after Oxford's death. These are _Pericles_ with George Wilkins (about 1607), _Timon of Athens_ with Thomas Middleton, and _Henry VIII_ and _The Two Noble Kinsmen_ with John Fletcher (1613–14) [vickers2002]. The development of the verse, including its rising proportion of feminine endings and run-on lines, continues steadily through this period [wells1987].
++
++This register's own stylometric study (research/stylometry), registered before anything was counted, found Fletcher's style in the parts of _Henry VIII_ and _The Two Noble Kinsmen_ that scholars give him, while the rest of each play was nearest to Shakespeare. It did not find Middleton in _Timon of Athens_, and could not test _Pericles_, since no plays of Wilkins's alone survive in its corpus.
