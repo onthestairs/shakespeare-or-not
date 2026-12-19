@@ -1,0 +1,20 @@
+Folio-Patch: 1
+Argument: 18
+Sequence: 5
+Date: 2026-12-19T22:10:45Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: report the legal-vocabulary study (stays weak)
+Result: sha256:6d5d584c27910a359f9888053e38d3296dddcdb3ebe8805ce60c703368bdce3a
+
+--- a/arguments/018.txt
++++ b/arguments/018.txt
+@@ -14,3 +14,9 @@
+ Lord Campbell, Lord Chief Justice, collected the legal passages in 1859, but he did not conclude that the author must have been a lawyer. He considered the theory that Shakespeare had been an attorney's clerk and allowed that his legal knowledge "may be accounted for otherwise" [campbell1859]. Later legal scholars have noted errors and theatrical liberties, such as the trial in _The Merchant of Venice_, which follows no English procedure [mccrea2005].
+ 
+ Legal language was common in the drama of the period. Jonson, Middleton, Webster and others use it as freely, for an audience that included many members of the Inns of Court, and Elizabethans of all classes were highly litigious. The Shakespeare family was involved in many suits, including John Shakespeare's long dispute over the Arden property of Asbies, in which William was named in 1588 [schoenbaum1977; shapiro2010].
++
++Our own pre-registered count (research/legal-vocabulary) put this to a test. It took as its terms the 427 headwords of Rastell's _Exposition of certaine difficult and obscure words, and termes of the lawes_ (1595), the standard law glossary of the time, and counted them in 203 plays by 30 dramatists. Each term was weighted by how rare it was in other books of the period, so that terms of art counted for more than ordinary words like "charge" or "fine":
++
++chart: legal-vocabulary
++
++As a control, the study asked first whether the three dramatists known to have trained at the Inns of Court, Marston, Ford and May, use the terms more than the others. They do not, so the count cannot show legal training in anyone, and this argument's rating is unchanged. The reason is that most matches are ordinary words: only about a quarter of those sampled are used in their legal sense. On this measure, though, Shakespeare's plays come 25th of the 30, below Jonson, Middleton and Webster. Nothing in the count supports the premise that he used the vocabulary of the law more than his fellow dramatists. Whether he used it more correctly, the stronger form of the argument, a count cannot test. The full method and every decision are given with the study.
