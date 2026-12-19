@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 9
+Sequence: 1
+Date: 2026-12-19T01:06:22Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:a210ed00724b588ae11a8e3ca0064ad7a8cd04765e86d5df7620fda78fa9cedf
+
+--- /dev/null
++++ b/arguments/009.txt
+@@ -0,0 +1,14 @@
++Argument: 9
++Title: No record explains how a glover's son acquired his learning during the "lost years" of 1585–1592
++Category: The Documentary Record
++Status: standing
++Related: 12
++Advanced-By: twain1909, greenwood1908
++
++After the baptism of his twins, Hamnet and Judith, at Stratford on 2 February 1585, Shakespeare disappears from the record until Robert Greene's attack on an "upstart Crow" in 1592 (#23). Twain argued that the biographers filled these years with conjecture. Anti-Stratfordians hold that no documented period exists in which he could have acquired the knowledge of law, languages, court manners and foreign places displayed in the plays [twain1909; greenwood1908].
++
++== Refutation ==
++
++The gap is not complete. In 1588 he is named with his parents in a suit in the Court of Queen's Bench, John Shakespeare v. John Lambert, over the Arden property of Asbies [schoenbaum1977]. Gaps of several years are normal in the documentary lives of commoners of the period, and comparable gaps exist for other dramatists.
++
++Early testimony also fills it in part. John Aubrey recorded, on the authority of the actor William Beeston, whose father had been a member of Shakespeare's company, that Shakespeare "had been in his younger yeares a Schoolmaster in the Countrey" [aubrey1898, vol. 2]. Scholars have also proposed service in a Lancashire Catholic household, identifying him with the "William Shakeshafte" named in the will of Alexander Hoghton (1581) [honigmann1985]. More fundamentally, the learning in the plays is the kind available from a grammar-school education and from wide reading (#12, #16), which needs no special period of study.
