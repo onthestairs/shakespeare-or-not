@@ -1,0 +1,16 @@
+Argument: 69
+Title: Camden's history of Elizabeth's reign erases Oxford
+Category: Contemporary Testimony
+Status: standing
+Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 46, 51
+Advanced-By: nir2026
+
+William Camden's _Annales_ of Elizabeth's reign was written with the help of Lord Burghley's papers, and Phoebe Nir calls it "a work of PR". Oxford, she says, is mentioned by name only once, apart from his attendance at great events, in a note on his father's death: "Edw. Earle of Oxford, who ouer-threw and wasted his Patrimony" [camden1625; nir2026]. Oxford knew Camden and had praised him. Nir argues that so curt a dismissal of the age's greatest writer, the Queen's favourite, is one of many signs that Oxford was deliberately erased from the historical record [nir2026].
+
+== Refutation ==
+
+The _Annales_ is a political history of the reign: its subjects are diplomacy, war, religion, Parliament, plots and the deaths of statesmen. Oxford held no office of state apart from his hereditary place as Lord Great Chamberlain, and Camden records him in that capacity: among the commissioners who tried Mary Queen of Scots in 1586, and among the noblemen who volunteered against the Armada in 1588 [camden1625]. His remark on Oxford's spending is accurate, since Oxford sold most of his inherited estates.
+
+Camden did name the age's writers when he wrote about them, and he named Shakespeare. His _Remaines_ (1605), published a year after Oxford's death, lists "Sir Philipp Sidney, Ed. Spencer, Samuel Daniel, Hugh Holland, Ben: Iohnson, Th. Campion, Mich. Drayton, George Chapman, Iohn Marston, William Shakespeare, & other most pregnant witts of these our times" [camden1605]. Oxford is not on the list. If Camden knew that his friend was Shakespeare, he concealed it by naming Shakespeare.
