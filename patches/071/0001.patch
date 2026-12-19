@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 71
+Sequence: 1
+Date: 2026-12-19T10:55:43Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:4dd03460958315434c42bfd646317a4dcfa2c5b7f45d735745fb0c0da0344e22
+
+--- /dev/null
++++ b/arguments/071.txt
+@@ -0,0 +1,14 @@
++Argument: 71
++Title: Jonson's "Starre of Poets" is the supernova of 1604, which marked Oxford's death
++Category: The Case for Oxford
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 25, 34, 40
++Advanced-By: nir2023b, nir2026a
++
++Ben Jonson's poem in the First Folio ends: "But stay, I see thee in the Hemisphere / Aduanc'd, and made a Constellation there! / Shine forth, thou Starre of Poets" [folio1623]. Phoebe Nir argues that this refers to a real event, the supernova of 1604, which "exploded across the heavens in 1604 right after de Vere's death", as if "the heavens seemed to grieve his loss". It remains the last supernova in our galaxy seen with the naked eye [nir2023b; nir2026a].
++
++== Refutation ==
++
++The new star of 1604 was first seen in October 1604, more than three months after Oxford's death on 24 June, and it stayed visible for about a year [kepler1606]. Nothing connected it with Oxford at the time, and Jonson's poem says nothing of a new star. Its comparison of the dead poet with a constellation is the classical figure of stellification, as when Ovid's Julius Caesar is turned into a star at the end of the _Metamorphoses_, and it was common in elegies. Jonson used it for a writer he named, in a book whose author it places at Stratford (#25).
