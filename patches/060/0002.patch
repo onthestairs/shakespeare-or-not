@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 60
+Sequence: 2
+Date: 2026-12-19T21:52:55Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:302e109c1e9a846f3628ea1130389bd1f449ab32f026191365538d01b38316f4
+
+--- a/arguments/060.txt
++++ b/arguments/060.txt
+@@ -13,4 +13,4 @@
+ 
+ These books were printed, and they were best-sellers. Golding's Ovid went through at least seven editions by 1612 and was the standard English Ovid for every reader of poetry. _Cardanus Comforte_ was printed in 1573 and again in 1576, and anyone in London could buy it. That Oxford sponsored a book Shakespeare later used shows only that both read popular books. The _Beowulf_ manuscript was unknown to anyone in the period and was not printed until 1815; resemblances between it and _Hamlet_ are of the kind found between any two tales of revenge at a royal court.
+ 
+-Craig's "Hamlet's book" is itself a conjecture: _Hamlet_ does not name the book [craig1934]. The thoughts it shares with Cardano, on death as a sleep and on the troubles of life, are commonplaces of consolation literature that go back to Seneca and Boethius. Oxford's rose makes the opposite point to Juliet's: he says that a rose is worth more than another only because of its sweeter smell, and Juliet says that the name makes no difference to it. The rose and its scent were among the most common figures of the period.
++Craig's "Hamlet's book" is itself a conjecture: _Hamlet_ does not name the book [craig1934]. The thoughts it shares with Cardano, on death as a sleep and on the troubles of life, are commonplaces of consolation literature that go back to Seneca and Boethius. Oxford's rose makes a different point from Juliet's. His letter asks what avails the tree unless it yields fruit to another, and the rose unless another takes pleasure in its smell: a thing has value only when others enjoy it. Juliet says that a name makes no difference to what a thing is. The rose and its scent were among the most common figures of the period.
