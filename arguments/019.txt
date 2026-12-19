@@ -2,6 +2,7 @@ Argument: 19
 Title: The Italian plays show first-hand knowledge of Italian places
 Category: Learning in the Works
 Status: standing
+Strength: weak
 Related: 17, 22
 Advanced-By: roe2011, anderson2005
 

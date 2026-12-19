@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 19
+Sequence: 2
+Date: 2026-12-19T01:33:12Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:3165b8fe9a40f8dc07e0daaef36366e3a665cd31c1c48f0be5ac18d9987fc0b4
+
+--- a/arguments/019.txt
++++ b/arguments/019.txt
+@@ -2,6 +2,7 @@
+ Title: The Italian plays show first-hand knowledge of Italian places
+ Category: Learning in the Works
+ Status: standing
++Strength: weak
+ Related: 17, 22
+ Advanced-By: roe2011, anderson2005
+ 
