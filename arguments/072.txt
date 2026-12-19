@@ -2,7 +2,7 @@ Argument: 72
 Title: Writing under pseudonyms was common, so "Shakespeare" could easily be a pen name
 Category: The Name
 Status: standing
-Strength: weak
+Strength: negligible
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 26, 27, 46, 51, 58, 68
 Advanced-By: nir2023b, nir2023c
@@ -13,4 +13,10 @@ Phoebe Nir argues that "pseudonyms have a proud tradition in the arts", from Hom
 
 Anonymous publication was common, but it does not help the argument, because Shakespeare's works were not anonymous. They bore a name, and that name belonged to a living man in the same theatre company that performed the plays. What the argument needs is not anonymity, nor an invented name such as "Martin Marprelate", but an allonym: the name of a real, living person, used with his consent as a cover for someone else's work over twenty years. The pseudonyms the argument cites are of the other kinds. "Astrophil" is a character in a poem, not a byline; "Immerito" and "Martin" are evidently invented, and were soon traced to their authors.
 
-How common each practice was can be counted. We have registered a study of a random sample of books printed in 1580–1639, which will report the share published anonymously, under initials, under invented names and under the names of other living people (see research/pseudonyms). This argument will be revised to report it.
+How common each practice was can be counted. A pre-registered study (research/pseudonyms) coded a random sample of 400 English books of 1580–1639 from EEBO-TCP, leaving out 33 official publications such as proclamations, by the name under which the writer appeared:
+
+chart: pseudonyms
+
+The premise is half right. Concealment was common: 31% of the 367 books give the writer only by initials or by no name at all, rising to nearly half in religious and political controversy. But only four books, 1.1% (95% interval 0.4% to 2.8%), appeared under an invented name, and each of these was a joke or a thin disguise: Harington's "Misacmos", Spenser's "Immerito", Mabbe's "Don Diego Puede-Ser" (a pun on his own name) and Bolton's "Philanactophil". Not one book appeared under the name of another real person. The practice the argument needs was not found at all.
+
+The rating rests partly on a judgment made during the coding. Nine books are signed with initials that were not the writer's own, most of them Catholic controversy such as Parsons's "N. D." These were coded as initials. Counted as invented names instead, they would raise the share to 3.5%, and under the study's registered table this argument would be weak rather than negligible. Either way, the allonym count is zero. A successful allonym would leave no trace, so the study cannot prove that "Shakespeare" was not one. What it shows is that the book trade gave such a thing no ordinary precedent. Hiding a name was usual, but borrowing a living man's name was not.
