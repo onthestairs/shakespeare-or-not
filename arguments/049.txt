@@ -2,7 +2,7 @@ Argument: 49
 Title: Jonson praised Bacon and Shakespeare in the same words, comparing each to "insolent Greece or haughty Rome"
 Category: The Case for Bacon
 Status: standing
-Strength: weak
+Strength: negligible
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 41, 50, 51
 Advanced-By: durninglawrence1910
@@ -12,5 +12,11 @@ In his First Folio poem Ben Jonson sets Shakespeare against "all, that insolent 
 == Refutation ==
 
 _Discoveries_ is a commonplace book. Much of it adapts or translates passages from classical and modern authors, and this passage on Bacon echoes the elder Seneca's tribute to Cicero, whose eloquence was compared with that of "insolent Greece". Jonson reused a favourite phrase for the two men he most admired in prose and in poetry. That says something about Jonson's habits of composition but nothing about identity [friedman1957; shapiro2010].
+
+Nor was the tribute unique. We searched the books of EEBO-TCP Phase I printed in 1590–1650 for every passage that names Greece and Rome within twelve words of each other, and read all 418. Other writers used the same comparison to praise six modern writers: Sidney, Du Bartas and Ronsard (Dallington, 1604), Webster (1623), Milton (1645) and Thomas Stanley (1648). The closest is John Ford's commendatory poem in _The Duchess of Malfi_, printed in 1623, the year of the First Folio. It crowns Webster "a Poet, whom no Rome, nor Greece, Transcend". An Italian admirer wrote of Milton: "Greece boasts Homer, Rome boasts Virgil; England boasts Milton, equal to both." The full method and every decision are given with the study.
+
+chart: greece-rome
+
+The comparison was not frequent, and three of the six writers come from a single sentence of Dallington's. But it was a form of praise that writers of the time gave to playwrights and poets they admired. Jonson's use of it for two men no more makes them one than Ford's makes Webster into Bacon. The adjective "insolent", Seneca's own, was not found in English print before Jonson's Folio poem. So it may be Jonson's borrowing, used twice, as the commonplace-book account would lead us to expect.
 
 _Discoveries_ also contains a separate passage about Shakespeare, "De Shakespeare nostrat[i]". In it Jonson treats him as a different person, a fellow writer whom he "lov'd" and whose fault was that he "flowed with that facility, that sometime it was necessary he should be stop'd" [jonson1641]. Bacon's prose is the reverse of that description.
