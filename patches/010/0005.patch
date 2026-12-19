@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 10
+Sequence: 5
+Date: 2026-12-19T19:52:05Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Qualify the elegies result for the most celebrated writers, after review
+Result: sha256:a9368961b224211b790bd9ef58ef8c6f8ba6a253b91d251105b02d4d4eeba5fb
+
+--- a/arguments/010.txt
++++ b/arguments/010.txt
+@@ -19,6 +19,6 @@
+ 
+ chart: elegies
+ 
+-Silence at a playwright's death was therefore common, though not universal, and Shakespeare's case was not exceptional. The argument keeps some force because Shakespeare was more celebrated than most of the writers who went unmarked.
++Silence at a playwright's death was therefore common, though not universal, and Shakespeare's case was not unusual for a playwright. The argument keeps some force because Shakespeare was more celebrated than most of the writers who went unmarked, and most of the best-known writers on the list, among them Sidney, Spenser, Greene, Jonson and Drayton, were commemorated within two years.
+ 
+ Tributes did follow within a few years. William Basse's elegy, which survives in many manuscript copies and was written before 1623, invites Chaucer, Spenser and Beaumont to make room in Westminster Abbey for Shakespeare [chambers1930, vol. 2]. A funerary monument naming him as a writer was erected in Holy Trinity Church by 1623, when Leonard Digges refers to "thy Stratford Moniment" [folio1623] (#30).
