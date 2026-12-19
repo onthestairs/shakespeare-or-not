@@ -31,9 +31,11 @@
 (defn- has-speech? [s]
   (var found false)
   (var at 0)
-  (while (and (not found) (def i (string/find "<SP" s at)))
-    (def c (get s (+ i 3)))
-    (if (or (= c (chr ">")) (= c (chr " "))) (set found true) (set at (+ i 3))))
+  (while (and (not found) at)
+    (if-let [i (string/find "<SP" s at)]
+      (let [c (get s (+ i 3))]
+        (if (or (= c (chr ">")) (= c (chr " "))) (set found true) (set at (+ i 3))))
+      (set at nil)))
   found)
 
 (defn main [& _]
