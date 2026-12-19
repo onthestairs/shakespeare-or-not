@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 25
+Sequence: 4
+Date: 2026-12-19T01:44:31Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:32c06e6291f1366ea846fbda92b5d7aaa329e15cae30a9fafa8e83221eb4947c
+
+--- a/arguments/025.txt
++++ b/arguments/025.txt
+@@ -15,4 +15,4 @@
+ 
+ The connection is established by a chain of documents. The Stratford man's will leaves money for memorial rings to "my ffellowes John Hemynges Richard Burbage & Henry Cundell", actor-sharers of the King's Men [chambers1930, vol. 2]. This identifies him as the London actor named in the royal patent of 1603 and the Folio's list of "Principall Actors". Heminge and Condell then published the Folio and declared in it that its author was their "Friend, & Fellow" [folio1623]. So the actor is the man of Stratford, and the actor is the author.
+ 
+-There is lifetime evidence too. In about 1602 Ralph Brooke, York Herald, objected to the arms granted to John Shakespeare of Stratford, and his complaint refers to them as the arms of "Shakespear ye Player" [schoenbaum1977]. _Venus and Adonis_ and _Lucrece_ were printed by Richard Field, a Stratford man of Shakespeare's generation (#32). Oxford sold Bilton in 1581, long before any of the works appeared [nelson2003].
++There is lifetime evidence too. In about 1602 Ralph Brooke, York Herald, objected to the arms granted to John Shakespeare of Stratford, and his complaint refers to them as the arms of "Shakespear ye Player" [schoenbaum1977]. _Venus and Adonis_ and _Lucrece_ were printed by Richard Field, a Stratford man of Shakespeare's generation (#32). Oxford sold Bilton in 1580, long before any of the works appeared [vch1951].
