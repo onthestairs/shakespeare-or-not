@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 52
+Sequence: 3
+Date: 2026-12-19T19:50:20Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Do not rest on the stylometry for the Henry VI plays, after review
+Result: sha256:0317f9cb1fe01534c10066968a7328f2387c9a0c4ac8e77ff4e501b809b94845
+
+--- a/arguments/052.txt
++++ b/arguments/052.txt
+@@ -15,4 +15,4 @@
+ 
+ _Venus and Adonis_ was entered for publication in April, while Marlowe was alive, so its timing proves nothing. Shakespeare was already a working dramatist by 1592 (#23, #32). Modern attribution studies treat the two as different writers who collaborated: the _New Oxford Shakespeare_ credits Marlowe as co-author of the _Henry VI_ plays, which presupposes two hands [taylor2016].
+ 
+-This register's own stylometric study (research/stylometry; see #53) found that none of Shakespeare's 27 plays of single authorship is nearest in style to a play of Marlowe's, at any setting from 200 words up. It also found that _1_ and _3 Henry VI_, and the early printed versions of _2_ and _3 Henry VI_, are nearest to Marlowe. That fits the view that Marlowe collaborated on them, though for plays of the early 1590s the method is less reliable. A collaboration needs two living writers.
++This register's own stylometric study (research/stylometry; see #53) found that none of Shakespeare's 27 plays of single authorship is nearest in style to a play of Marlowe's, at any setting from 200 words up, though the method recognises Marlowe poorly. It placed _1_ and _3 Henry VI_ and the early printed versions of _2_ and _3 Henry VI_ nearest to Marlowe as wholes. But it placed _Arden of Faversham_ and _Locrine_ there too, every section of _The True Tragedy_ (the early _3 Henry VI_) nearest to Peele, and the Folio _2 Henry VI_ nearest to Shakespeare. The study's own rule is that it should not be cited on its own for plays of the early 1590s, so these results neither support nor weaken the view that Marlowe collaborated on the _Henry VI_ plays.
