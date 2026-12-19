@@ -1,0 +1,4 @@
+# Folio patch ledger. Append-only: never edit existing lines.
+# entry argument sequence patch-sha256 chain-sha256
+# chain = sha256("<previous chain> <entry> <argument> <sequence> <patch-sha256>"), starting from "genesis"
+1 1 1 c8b90c8bc66566ced98f76d049472c5af5b0f86c3bcf778a990b0c0d1991d8b9 8c0cb9da65b8ab0084e761c16aa7e89b3dfa14ecfebe607cce6bf46078b471d6
