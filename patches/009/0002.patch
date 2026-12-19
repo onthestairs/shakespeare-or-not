@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 9
+Sequence: 2
+Date: 2026-12-19T01:33:06Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:78435c165f3396d831dfde7f26c0717d16d7f8f657506f38d14002563efce4b4
+
+--- a/arguments/009.txt
++++ b/arguments/009.txt
+@@ -2,6 +2,7 @@
+ Title: No record explains how a glover's son acquired his learning during the "lost years" of 1585–1592
+ Category: The Documentary Record
+ Status: standing
++Strength: weak
+ Related: 12
+ Advanced-By: twain1909, greenwood1908
+ 
