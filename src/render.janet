@@ -288,7 +288,7 @@
   (page corpus state (or (h :title) (st :id)) (string out) dev))
 
 (defn research-page [corpus state dev]
-  (def out @"<h1>Research</h1>\n<p>Our own studies, mostly of base rates: how unusual is the fact an argument relies on, for a writer of the period? Each study states its question, its prediction and its method before any data is examined, and is committed to the repository in that form, so the registration date can be compared with the result. Predictions are not changed after registration; results are reported whichever way they fall.</p>\n<table class=\"changes\">\n<tr><th>Study</th><th>Status</th><th>Registered</th><th>Arguments</th></tr>\n")
+  (def out @"<h1>Research</h1>\n<p>Our own studies, mostly of base rates: how unusual is the fact an argument relies on, for a writer of the period? Each study states its question, its prediction and its method before any data is examined, and is committed to the repository in that form, so the registration date can be compared with the result. Predictions are not changed after registration; results are reported whichever way they fall. From the elegies study on, the rules for interpreting a result are written so that every possible result falls under exactly one of them.</p>\n<table class=\"changes\">\n<tr><th>Study</th><th>Status</th><th>Registered</th><th>Arguments</th></tr>\n")
   (eachp [id st] (corpus :studies)
     (def h (st :header))
     (push out "<tr><td><a href=\"study-" id ".html\">" (inline corpus (or (h :title) id)) "</a></td><td>"
