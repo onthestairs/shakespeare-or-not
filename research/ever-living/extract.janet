@@ -57,19 +57,19 @@
 
 # Context windows are cut by bytes, so the outermost word may be a fragment
 # of a multi-byte character; it is always dropped.
-(defn- words-before [s i n]
+(defn words-before [s i n]
   (def from (max 0 (- i (* 12 n))))
   (def ws (string/split " " (string/trim (string/slice s from i))))
   (when (> from 0) (array/remove ws 0))
   (string/join (array/slice ws (max 0 (- (length ws) n))) " "))
 
-(defn- words-after [s i n]
+(defn words-after [s i n]
   (def to (min (length s) (+ i (* 12 n))))
   (def ws (string/split " " (string/trim (string/slice s i to))))
   (when (< to (length s)) (array/pop ws))
   (string/join (array/slice ws 0 (min n (length ws))) " "))
 
-(defn- short-title [t]
+(defn short-title [t]
   (if (<= (length t) 120) t
     (string/slice t 0 (or (last (string/find-all " " (string/slice t 0 120))) 0))))
 
