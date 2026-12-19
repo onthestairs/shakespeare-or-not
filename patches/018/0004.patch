@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 18
+Sequence: 4
+Date: 2026-12-19T01:44:28Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:9ac5bae42b9eb5802fb197ead8151c850739d5bca039a4956d6579e2c21d7217
+
+--- a/arguments/018.txt
++++ b/arguments/018.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-Lord Campbell, Lord Chief Justice, collected the legal passages in 1859, but concluded only that the author might have worked in an attorney's office, and declined to find proof even of that [campbell1859]. Later legal scholars have noted errors and theatrical liberties, such as the trial in _The Merchant of Venice_, which follows no English procedure [mccrea2005].
++Lord Campbell, Lord Chief Justice, collected the legal passages in 1859, but he did not conclude that the author must have been a lawyer. He considered the theory that Shakespeare had been an attorney's clerk and allowed that his legal knowledge "may be accounted for otherwise" [campbell1859]. Later legal scholars have noted errors and theatrical liberties, such as the trial in _The Merchant of Venice_, which follows no English procedure [mccrea2005].
+ 
+ Legal language was common in the drama of the period. Jonson, Middleton, Webster and others use it as freely, for an audience that included many members of the Inns of Court, and Elizabethans of all classes were highly litigious. The Shakespeare family was involved in many suits, including John Shakespeare's long dispute over the Arden property of Asbies, in which William was named in 1588 [schoenbaum1977; shapiro2010].
