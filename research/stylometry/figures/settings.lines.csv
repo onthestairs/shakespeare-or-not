@@ -1,0 +1,19 @@
+Most frequent words,Series,Percent
+100,M1: plays nearest their own author,76.8
+100,M2: Shakespeare's plays nearest his own,88.9
+100,M6: sections nearest their own author,63.2
+200,M1: plays nearest their own author,83.3
+200,M2: Shakespeare's plays nearest his own,96.3
+200,M6: sections nearest their own author,68.5
+300,M1: plays nearest their own author,83.7
+300,M2: Shakespeare's plays nearest his own,96.3
+300,M6: sections nearest their own author,74.6
+500,M1: plays nearest their own author,83.7
+500,M2: Shakespeare's plays nearest his own,96.3
+500,M6: sections nearest their own author,73.6
+1000,M1: plays nearest their own author,84.7
+1000,M2: Shakespeare's plays nearest his own,100.0
+1000,M6: sections nearest their own author,74.0
+2000,M1: plays nearest their own author,84.2
+2000,M2: Shakespeare's plays nearest his own,100.0
+2000,M6: sections nearest their own author,75.4
