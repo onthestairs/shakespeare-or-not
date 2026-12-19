@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 12
+Sequence: 2
+Date: 2026-12-19T01:33:08Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:26973addec52222a039186715101c49009c730b5fa0e31c98e1845586d1432cf
+
+--- a/arguments/012.txt
++++ b/arguments/012.txt
+@@ -2,6 +2,7 @@
+ Title: There is no record that Shakespeare attended any school or university
+ Category: Education and Family
+ Status: standing
++Strength: weak
+ Related: 9, 15, 16
+ Advanced-By: twain1909, greenwood1908, sac2007
+ 
