@@ -2,6 +2,7 @@ Argument: 2
 Title: The six authenticated signatures are abbreviated, inconsistently spelled and unpractised
 Category: The Documentary Record
 Status: standing
+Strength: weak
 Related: 1, 28
 Advanced-By: twain1909, price2001, sac2007
 
