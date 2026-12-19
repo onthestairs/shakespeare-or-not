@@ -2,6 +2,7 @@ Argument: 23
 Title: Greene's "upstart Crow" depicts a player who took credit for others' work
 Category: Contemporary Testimony
 Status: standing
+Strength: negligible
 Related: 9, 24
 Advanced-By: price2001, ogburn1984
 

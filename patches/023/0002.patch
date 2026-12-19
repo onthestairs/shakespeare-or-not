@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 23
+Sequence: 2
+Date: 2026-12-19T01:33:29Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:7c8a4a02444bfd9baab1456711da37a27288430495653686eded338b03b9c079
+
+--- a/arguments/023.txt
++++ b/arguments/023.txt
+@@ -2,6 +2,7 @@
+ Title: Greene's "upstart Crow" depicts a player who took credit for others' work
+ Category: Contemporary Testimony
+ Status: standing
++Strength: negligible
+ Related: 9, 24
+ Advanced-By: price2001, ogburn1984
+ 
