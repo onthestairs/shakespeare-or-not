@@ -1,0 +1,70 @@
+Study: legal-vocabulary
+Title: Is Shakespeare's use of the terms of English law unusual among the dramatists of 1580–1642?
+Status: registered
+Registered: 2026-12-19
+Arguments: 18
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Weighted terms of law per 10,000 words, median play, by dramatist
+
+This study will be registered, and committed to the repository, before any play is searched for a term of law. The plays are those of the stylometry study's main set, which the analyst has already handled; the analyst knows these plays and knows the published view that legal language was common in the drama of the period. The analyst has not counted legal terms in them. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such.
+
+== Question ==
+
+Since Lord Campbell's letter of 1859, the plays' use of law has been offered as evidence that their author had legal training (#18). The argument rests on a premise that is seldom tested: that Shakespeare used the terms of the law more, or more technically, than other dramatists of his time. The refutation says the opposite, that Jonson, Middleton, Webster and others use legal language as freely.
+
+We ask:
+
+- how often each dramatist's plays use the terms of English law, measured against a list of terms that no one drew up for this question;
+- whether dramatists known to have trained at the Inns of Court use them more often than the rest, so that the measure can detect legal training at all;
+- where Shakespeare falls among the 30 dramatists.
+
+The study counts terms. It does not judge whether a term is used correctly. That is the stronger form of the argument, and it is not tested here.
+
+== Prediction ==
+
+- P1 (control). The median weighted rate (L2, below) of the three dramatists trained at the Inns of Court is higher than the median of the 24 other dramatists' medians.
+- P2. Shakespeare's median L2 rate ranks 11th or lower of the 30 dramatists.
+- P3. At least two of Jonson, Middleton and Webster have a higher median L2 rate than Shakespeare.
+
+P2 and P3, if borne out, support the refutation. They are included because we expect them to be true. If they fail, the argument gains.
+
+== Interpretation ==
+
+Shakespeare's rank is his place among the 30 dramatists by median L2 rate, 1 being the highest. Ties are broken in his favour, that is, in favour of the argument. The strength of #18, now _weak_, is set by this table, which covers every result:
+
+- P1 fails: the measure does not separate the dramatists trained in law from the rest, so it cannot show whether anyone's use of legal terms points to training. Shakespeare's rank is reported but not used. #18 stays _weak_.
+- P1 holds, and Shakespeare ranks 1st to 3rd and above all three Inns of Court dramatists: his use of legal terms is exceptional even against men trained in law. The premise is supported, and #18 is raised to _moderate_.
+- P1 holds, and Shakespeare ranks 1st to 10th but the case above does not apply: his use is high but not exceptional. #18 stays _weak_, and its refutation is revised to give his rank.
+- P1 holds, and Shakespeare ranks 11th or lower: his use is ordinary for a dramatist. The premise fails, and #18 is lowered to _negligible_.
+
+Whatever the outcome, #18 will be revised to report the result, with this study's chart. A result in the first or second row would not show that Shakespeare had legal training, since a playwright could learn the language of the law from litigation, from friends at the Inns, or from other plays. A result in the last row would not show that he lacked it.
+
+== Method ==
+
+Terms. The list of terms is taken from the headwords of John Rastell's _An exposition of certaine difficult and obscure words, and termes of the lawes of this realme_, in the edition of 1595 (EEBO-TCP A10426), the standard glossary of English law in Shakespeare's working life. Its table lists 427 headwords. A script extracts them mechanically from the table and writes headwords.tsv. Before any play is searched, the analyst writes for each headword a search pattern in the spelling of the prepared texts (lower case, "u" for "v" and "i" for "j"), covering its common spellings of the period and its inflections ("attaint", "attainted", "attaints"), and records the modern form. A headword that is a phrase (_quare impedit_, _fee simple_) is searched as a phrase. Duplicates and cross-references are merged. The patterns are committed, as terms.tsv, before any play is searched. They are written from the glossary and the analyst's knowledge of period spelling, without reference to the plays.
+
+Plays. The 203 plays of the stylometry study's main set, by 30 dramatists, as drawn there, in the texts prepared there: the spoken words of each play, with the same spelling rules. Shakespeare's 27 plays are those of the 1623 Folio.
+
+Groups. Three dramatists in the main set have a documented admission to an Inn of Court: John Marston (Middle Temple, by 1595), John Ford (Middle Temple, 1602) and Thomas May (Gray's Inn, 1615). Two others may have one, but the identification is uncertain: John Webster (the "John Webster, lately of the New Inn" admitted to the Middle Temple in 1598) and Thomas Middleton. These two are left out of both groups for P1, though they are counted among the 30 for Shakespeare's rank. The other 24 dramatists, Shakespeare excepted, form the comparison group.
+
+Measures. For each play:
+
+- L1: the number of matches of all the terms, per 10,000 words.
+- L2, the primary measure: the same, with each match weighted by how rare its term is in the writing of the period outside the drama, so that common words such as "action", "charge" and "debt" count for little and terms of art for much, with no threshold to choose.
+
+The weights. The reference corpus is every Phase I text whose source date falls between 1580 and 1642, except plays: a text is left out if it contains a speech marked as such in the transcription, or if it is in the stylometry study's plays.tsv. For each term, df is the number of reference texts with at least one match, and N the number of reference texts. The term's weight is ln((N + 1) / (df + 1)), the inverse document frequency. The weights depend only on the reference corpus. They are computed, and committed as weights.tsv, before any play is searched. Rarity is judged outside the plays because a rule computed over the plays would depend on their authors: a term Shakespeare used in every one of his 27 plays, and no one else used, would be found in 13% of them, and a threshold over the plays could discard it as common.
+
+For each dramatist, the median of his plays' rates. Shakespeare's rank, as defined above, on L2 and on L1. As a check on P1 and on Shakespeare's place, the share of 10,000 shuffles of the author labels among the plays (seed 1623) in which the Inns of Court group's median, and Shakespeare's median, are at least as high as observed.
+
+Precision. A random sample of 200 matches (seed 1623), each drawn with probability proportional to its weight so that the sample reflects L2, is read in its context of twenty words either side, by code, before the key is read, and each is marked as a legal use or not. The share of legal uses is reported, with a 95% Wilson interval. It is not used to adjust the rates.
+
+Blinding. The plays are given new random codes (seed 1618), different from the stylometry study's, whose key the analyst has seen. The scripts that search and count use only these codes. The key is read only by the scoring script, after the counts and the precision sample have been committed.
+
+Steps, each committed before the next: this registration; headwords.tsv and the script that extracts it; terms.tsv; the script that computes the weights; weights.tsv; the scripts that code, count and score; the counts and the precision sample; the scores; the report.
+
+The analysis is a language model's, Claude Opus 5.5. Every pattern, count and judgement is published. The glossary's headwords include terms of feudal tenure and procedure that a dramatist might use for other reasons, and its spelling and coverage are those of 1595: it does not include every legal term a play might use. A play's rate depends on its subject as well as its author, and comedies of city life and lawsuits will score high whoever wrote them.
+
+== Files ==
+
+- STUDY.txt: this registration.
