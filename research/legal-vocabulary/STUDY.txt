@@ -62,6 +62,8 @@ Precision. A random sample of 200 matches (seed 1623), each drawn with probabili
 
 Blinding. The plays are given new random codes (seed 1618), different from the stylometry study's, whose key the analyst has seen. The scripts that search and count use only these codes. The key is read only by the scoring script, after the counts and the precision sample have been committed.
 
+figure: method | How the study was run. The terms and their weights were fixed from the glossary and from books other than plays before any play was searched, and the plays were counted and the sample read under codes, before the key was read. Drawn by hand after the result.
+
 Steps, each committed before the next: this registration; headwords.tsv and the script that extracts it; terms.tsv; the script that computes the weights; weights.tsv; the scripts that code, count and score; the counts and the precision sample; the scores; the report.
 
 The analysis is a language model's, Claude Opus 5.5. Every pattern, count and judgement is published. The glossary's headwords include terms of feudal tenure and procedure that a dramatist might use for other reasons, and its spelling and coverage are those of 1595: it does not include every legal term a play might use. A play's rate depends on its subject as well as its author, and comedies of city life and lawsuits will score high whoever wrote them.
@@ -72,7 +74,27 @@ The reference corpus has 5,773 texts. Of the 25,368 texts in Phase I, 540 have n
 
 The 203 plays have 22,262 matches. The terms matched most often are _uses_, _charge_, _act_, _common_, _sac_ (that is, "sake"), _hundred_, _action_, _pound_ and _fine_, each of which is above all an ordinary word.
 
-Precision. Of the 200 matches sampled in proportion to weight, 47 are legal uses: 23.5% (95% CI 18.2–29.8%). Most of the rest are ordinary senses: "fine" as an adjective, "pound" as money, "for my sake", "to boot", a title of honour, a challenge to a duel, a shipwreck. The legal uses include "get the feoffment drawne with a letter of atturney for liuery and seisen", "if the diuell haue him not in fee simple with fine and recouery", "an alias or capias, which are writs of custome", "of capitall treason i attach you both" and "bring me backe the morgage of my mannour".
+Precision. Of the 200 matches sampled in proportion to weight, 47 are legal uses: 23.5% (95% CI 18.2–29.8%).
+
+The sample was drawn at random and read blind, so it gives a fair picture of what the count found. Now that the key has been read, the plays can be named. Some of the legal uses, quoted from the transcriptions as printed:
+
+- _The Merry Wives of Windsor_: "if the diuell haue him not in fee-simple, with fine and recouery, he will neuer (I thinke) in the way of waste, attempt vs againe";
+- Middleton, _The Phoenix_: "Then if he purchase an Alias or Capias, which are Writs of custome, onely to delay time";
+- Jonson, _The Devil is an Ass_: "And get the Feoffment drawne, with a letter of Atturney. For livery and seisen!";
+- _2 Henry IV_: "And you Lord Arch-bishop, and you Lord Mowbray, Of Capitall Treason, I attach you both";
+- _Troilus and Cressida_: "how now, a kisse in fee-farme?";
+- Shirley, _The School of Compliment_: "you shall make presently a bargaine and sale of it to a Scriuener";
+- Brome, _The Covent Garden Weeded_: "I put in bail, remove it, and carry it up into the upper Court, with habeas-";
+- _Much Ado about Nothing_, Dogberry's law: "this plaintiffe here, the offendour did call mee asse".
+
+Most of the matches, though, are ordinary words that are also terms of law:
+
+- _Much Ado about Nothing_: "I said thou hadst a fine wit: true saies she, a fine little one";
+- Dekker, _The Shoemaker's Holiday_: "am I not brisk? am I not fine?";
+- Heywood, _The Wise Woman of Hogsdon_: "three hundred pounds a yeare and a proper man to boote";
+- Ford, _Love's Sacrifice_: "pray vse him well for my sake";
+- Brome, _The New Academy_: "I would not ha' open'd it for fonrty pound";
+- Lyly, _Gallathea_: "It is called a wracke. I take no pleasure in it."
 
 The median L2 rate, per 10,000 words, of each dramatist's plays (results/authors.tsv):
 
@@ -83,7 +105,11 @@ The median L2 rate, per 10,000 words, of each dramatist's plays (results/authors
 
 Jonson (55.9), Middleton and Webster are all above him.
 
+figure: plays | Every play's L2 rate, one ring per play, with each dramatist's median marked by a bar; Shakespeare's 27 plays are the filled dots. Dramatists are in order of their median. "(Inns)" marks the three trained at the Inns of Court, and "(Inns?)" the two whose training is uncertain. Drawn after the result from counts.tsv and the key.
+
 Shuffles. In 10,000 shuffles of the author labels among the plays, the Inns of Court group's median was at least as high as observed in 55.5%, so the group is not distinguished from chance. Shakespeare's median was at least as high as observed in 97.3%, so his rate is lower than a random set of 27 plays would usually give.
+
+figure: shuffles | Shakespeare's median L2 in each of the 10,000 shuffles, in bins of 1, against the median of his own plays. Most random sets of 27 plays come out higher. Drawn after the result by figures.janet, which repeats the shuffles of score.janet with the same seed and checks that it gets the same share.
 
 Predictions:
 
@@ -95,7 +121,9 @@ Predictions:
 
 P1 fails. Under the table fixed in advance, the measure does not separate the dramatists trained in law from the rest, so it cannot show whether anyone's use of legal terms points to training. #18 stays _weak_. Shakespeare's rank is reported, but by the registration it is not used.
 
-The likely reason is the precision. Only about a quarter of the weighted matches are legal uses, and the rest are ordinary words that happen to be terms of law as well. The rates therefore measure, more than anything, how often a dramatist's plays say "charge", "act", "fine" and "sake". Weighting by rarity was meant to deal with this, and does in part: in the sample, 1 of the 77 matches of terms weighted under 1 is a legal use, against 15 of the 24 weighted 3 or more (a breakdown not registered, made after the reading). But the common words are so frequent that they still make up most of the weighted total. Ford, an Inns of Court man, is third of 30, while Marston and May are in the middle.
+The likely reason is the precision. Only about a quarter of the weighted matches are legal uses, and the rest are ordinary words that happen to be terms of law as well. The rates therefore measure, more than anything, how often a dramatist's plays say "charge", "act", "fine" and "sake". Weighting by rarity was meant to deal with this, and does in part: in the sample, 1 of the 77 matches of terms weighted under 1 is a legal use, against 15 of the 24 weighted 3 or more (a breakdown not registered, made after the reading). But the common words are so frequent that they still make up most of the weighted total.
+
+figure: precision | The share of the 200 sampled matches read as legal uses, by the weight of the term matched. Drawn after the result; the breakdown was not registered. Ford, an Inns of Court man, is third of 30, while Marston and May are in the middle.
 
 What the count does show is limited, but it runs against the argument's premise. On this list of terms, Shakespeare's plays use the vocabulary of the law less often than most of his contemporaries' do, and less often than those of Jonson, Middleton and Webster, as the refutation says. Neither this result nor a high rank could settle the stronger form of the argument, that he used the law correctly and technically, which a count does not test.
 
@@ -106,6 +134,7 @@ What the count does show is limited, but it runs against the argument's premise.
 - _The chart's format._ score.janet first wrote chart.csv with three columns, which the site cannot read. It was changed after the scores were committed to write two, with the Inns of Court dramatists marked in the label. score.janet was run again, and score.txt came out identical.
 - _Reading the sample._ The registration did not set out what counts as a legal use. The analyst used this rule, while reading: a match is legal when the word bears a sense of law that Rastell defines, literally or as a figure ("in the names of heauen ... i heere arrest thee", "a kisse in fee farme"). Criminal offences named as such (treason, felony, robbery, usury) are legal. Ordinary senses are not, even where the law has a related sense: a man's "inheritance" was counted legal, but a "claim" to a husband, a "challenge" to a duel and a "title" of honour were not. "Homicide" for the killer, not the killing, and "dower" for a bride's portion, not a widow's, were counted not legal. "Bastard" for a child born out of wedlock was counted legal, since that is Rastell's sense. The readings are in sample.tsv. Other readers would differ on some, but not enough to change the finding that most matches are ordinary words.
 - _The form "sake"._ The pattern for _sac_ is "sake", which matches "for my sake" far more often than the franchise of sac. This was seen only in the weights, after the patterns were committed, and the patterns were not changed. The weights give it little force, at 0.70.
+- _Figures._ The four figures on this page were added after the result was reported, and their form was chosen after it. figures.janet writes the data for three of them, and the method diagram is drawn by hand. The precision by weight is a breakdown that was not registered; the other figures show measures already reported. The quotations under Result are from the sample, with the plays named after the key was read, and are given in the spelling of the transcriptions.
 - _The sample was read in its own commit,_ after the counts and the unread sample and before the scores, so that the readings were on record before the key was read.
 
 == Data ==
@@ -124,3 +153,5 @@ chart.csv, written by score.janet, gives each dramatist's median L2 rate, with t
 - sample.tsv: the 200 sampled matches, with the reading of each.
 - score.janet, results/score.txt, results/authors.tsv: the measures and the predictions.
 - chart.csv: the medians, for the chart.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (plays.dots.csv, shuffles.histogram.csv, precision.bars.csv) and the method diagram (method.svg).

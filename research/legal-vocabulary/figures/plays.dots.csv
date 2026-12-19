@@ -1,0 +1,234 @@
+Dramatist,Weighted terms of law per ten thousand words (L2),Kind
+Wilson,104.38,open
+Wilson,65.16,open
+Wilson,137.80,open
+Wilson,104.38,median
+Nabbes,83.91,open
+Nabbes,77.31,open
+Nabbes,89.61,open
+Nabbes,58.10,open
+Nabbes,70.19,open
+Nabbes,77.31,median
+Ford (Inns),94.04,open
+Ford (Inns),56.86,open
+Ford (Inns),72.80,open
+Ford (Inns),102.30,open
+Ford (Inns),50.52,open
+Ford (Inns),71.68,open
+Ford (Inns),65.64,open
+Ford (Inns),71.68,median
+Webster (Inns?),65.91,open
+Webster (Inns?),70.96,open
+Webster (Inns?),83.19,open
+Webster (Inns?),70.96,median
+W. Rowley,68.99,open
+W. Rowley,48.57,open
+W. Rowley,86.93,open
+W. Rowley,68.99,median
+Massinger,67.40,open
+Massinger,70.05,open
+Massinger,76.47,open
+Massinger,72.39,open
+Massinger,45.52,open
+Massinger,118.44,open
+Massinger,59.15,open
+Massinger,66.84,open
+Massinger,73.06,open
+Massinger,64.59,open
+Massinger,56.90,open
+Massinger,94.95,open
+Massinger,68.72,median
+Davenant,79.42,open
+Davenant,59.68,open
+Davenant,68.53,open
+Davenant,89.61,open
+Davenant,51.94,open
+Davenant,64.23,open
+Davenant,66.38,median
+Day,67.09,open
+Day,65.77,open
+Day,50.20,open
+Day,65.77,median
+Brome,64.87,open
+Brome,55.36,open
+Brome,81.34,open
+Brome,65.39,open
+Brome,81.34,open
+Brome,55.42,open
+Brome,46.44,open
+Brome,90.90,open
+Brome,68.69,open
+Brome,52.89,open
+Brome,50.51,open
+Brome,77.20,open
+Brome,65.13,median
+Marlowe,130.00,open
+Marlowe,64.76,open
+Marlowe,34.07,open
+Marlowe,44.28,open
+Marlowe,78.78,open
+Marlowe,64.76,median
+Glapthorne,64.56,open
+Glapthorne,61.07,open
+Glapthorne,69.52,open
+Glapthorne,51.71,open
+Glapthorne,79.28,open
+Glapthorne,64.56,median
+Middleton (Inns?),51.45,open
+Middleton (Inns?),45.99,open
+Middleton (Inns?),45.17,open
+Middleton (Inns?),88.57,open
+Middleton (Inns?),130.34,open
+Middleton (Inns?),108.56,open
+Middleton (Inns?),48.67,open
+Middleton (Inns?),63.52,open
+Middleton (Inns?),67.38,open
+Middleton (Inns?),63.52,median
+Dekker,65.39,open
+Dekker,44.96,open
+Dekker,55.11,open
+Dekker,63.32,open
+Dekker,61.38,open
+Dekker,70.24,open
+Dekker,40.81,open
+Dekker,61.38,median
+Chapman,57.91,open
+Chapman,31.86,open
+Chapman,61.15,open
+Chapman,81.54,open
+Chapman,105.05,open
+Chapman,66.87,open
+Chapman,49.07,open
+Chapman,72.08,open
+Chapman,34.43,open
+Chapman,40.38,open
+Chapman,61.64,open
+Chapman,61.15,median
+Heywood,53.94,open
+Heywood,81.96,open
+Heywood,55.24,open
+Heywood,135.47,open
+Heywood,57.14,open
+Heywood,61.69,open
+Heywood,61.27,open
+Heywood,44.68,open
+Heywood,41.90,open
+Heywood,55.94,open
+Heywood,66.26,open
+Heywood,61.49,open
+Heywood,59.20,median
+May (Inns),65.22,open
+May (Inns),69.44,open
+May (Inns),57.50,open
+May (Inns),47.03,open
+May (Inns),52.17,open
+May (Inns),57.50,median
+Marston (Inns),41.67,open
+Marston (Inns),58.02,open
+Marston (Inns),61.54,open
+Marston (Inns),69.80,open
+Marston (Inns),55.61,open
+Marston (Inns),43.55,open
+Marston (Inns),56.81,median
+Shirley,50.38,open
+Shirley,42.46,open
+Shirley,57.66,open
+Shirley,55.96,open
+Shirley,96.98,open
+Shirley,62.70,open
+Shirley,63.10,open
+Shirley,72.01,open
+Shirley,73.15,open
+Shirley,40.94,open
+Shirley,51.47,open
+Shirley,51.44,open
+Shirley,56.81,median
+Cartwright,29.62,open
+Cartwright,56.07,open
+Cartwright,77.21,open
+Cartwright,56.07,median
+Jonson,50.19,open
+Jonson,42.46,open
+Jonson,97.92,open
+Jonson,52.10,open
+Jonson,80.01,open
+Jonson,49.69,open
+Jonson,59.66,open
+Jonson,69.25,open
+Jonson,55.88,median
+Randolph,30.46,open
+Randolph,66.52,open
+Randolph,53.60,open
+Randolph,55.40,open
+Randolph,54.50,median
+Daniel,62.56,open
+Daniel,58.75,open
+Daniel,38.27,open
+Daniel,48.56,open
+Daniel,53.66,median
+Carlell,52.35,open
+Carlell,45.16,open
+Carlell,51.82,open
+Carlell,51.82,median
+Peele,23.15,open
+Peele,52.13,open
+Peele,37.92,open
+Peele,51.47,open
+Peele,92.72,open
+Peele,51.47,median
+Shakespeare,42.55,filled
+Shakespeare,54.19,filled
+Shakespeare,37.02,filled
+Shakespeare,55.98,filled
+Shakespeare,43.15,filled
+Shakespeare,48.00,filled
+Shakespeare,66.33,filled
+Shakespeare,31.60,filled
+Shakespeare,89.64,filled
+Shakespeare,31.44,filled
+Shakespeare,46.70,filled
+Shakespeare,57.23,filled
+Shakespeare,50.87,filled
+Shakespeare,58.68,filled
+Shakespeare,59.48,filled
+Shakespeare,44.33,filled
+Shakespeare,79.71,filled
+Shakespeare,27.93,filled
+Shakespeare,69.44,filled
+Shakespeare,57.91,filled
+Shakespeare,68.87,filled
+Shakespeare,44.25,filled
+Shakespeare,50.62,filled
+Shakespeare,39.71,filled
+Shakespeare,95.97,filled
+Shakespeare,67.91,filled
+Shakespeare,42.55,filled
+Shakespeare,50.87,median
+Goffe,48.16,open
+Goffe,28.77,open
+Goffe,52.18,open
+Goffe,48.16,median
+Fletcher,24.18,open
+Fletcher,44.44,open
+Fletcher,30.94,open
+Fletcher,82.43,open
+Fletcher,45.03,open
+Fletcher,44.44,median
+Davenport,84.73,open
+Davenport,41.94,open
+Davenport,42.97,open
+Davenport,42.97,median
+Greene,42.74,open
+Greene,60.06,open
+Greene,40.64,open
+Greene,34.44,open
+Greene,41.69,median
+Lyly,41.33,open
+Lyly,37.59,open
+Lyly,19.37,open
+Lyly,34.69,open
+Lyly,21.39,open
+Lyly,33.11,open
+Lyly,35.30,open
+Lyly,50.30,open
+Lyly,35.00,median
