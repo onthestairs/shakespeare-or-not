@@ -1,0 +1,16 @@
+Argument: 16
+Title: The author read Latin sources that had not been translated into English
+Category: Learning in the Works
+Status: standing
+Related: 12, 15, 17, 21
+Advanced-By: greenwood1908, ogburn1984
+
+Several works depend on Latin texts for which no English translation was available when they were written. _The Comedy of Errors_, performed at Gray's Inn on 28 December 1594, is based on Plautus's _Menaechmi_, and borrows the doubled servants and the scene of a locked-out husband from his _Amphitruo_. The only English translation of _Menaechmi_, by "W. W.", was printed in 1595, and _Amphitruo_ was not translated at all. _The Rape of Lucrece_ (1594) follows Ovid's _Fasti_, which had not been translated. In _A Midsummer Night's Dream_ the fairy queen's name, Titania, is an epithet Ovid uses in the Latin _Metamorphoses_ but which Arthur Golding's English translation omits [bullough1957, vol. 1; bate1993].
+
+Anti-Stratfordians argue that this reading in Latin required a classical education beyond what the Stratford man is known to have had [greenwood1908; ogburn1984].
+
+== Refutation ==
+
+Plautus and Ovid were standard texts in the Elizabethan grammar school, and reading them in Latin is exactly what a grammar-school education trained a boy to do [baldwin1944]. The use of the Latin Ovid alongside Golding's translation is what one would expect of a writer with grammar-school Latin who preferred an English version when one was to hand [bate1993].
+
+The argument therefore assumes the conclusion of #12, that Shakespeare had no grammar-school education, rather than establishing it. Nothing in these sources goes beyond the Latin of the schoolroom.
