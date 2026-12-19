@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 17
+Sequence: 4
+Date: 2026-12-19T21:52:23Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:b216cce426568f26bcb548310735b7c1a3640dca5756d34bab7c9f9736532a23
+
+--- a/arguments/017.txt
++++ b/arguments/017.txt
+@@ -14,3 +14,5 @@
+ Cinthio's collection was available in a French translation by Gabriel Chappuys (1584), and Shakespeare's French was good enough to write the French scenes of _Henry V_. Close verbal comparison suggests he used the Italian original in places as well [bullough1957, vol. 7].
+ 
+ Reading knowledge of Italian was not confined to aristocrats who had travelled. Italian was fashionable in London, grammars and dialogue books were published there, and John Florio, author of the Italian–English manuals _First Fruits_ (1578) and _Second Fruits_ (1591) and later a dictionary, was tutor to the Earl of Southampton, Shakespeare's patron (#33) [mccrea2005]. A Latin-trained grammar-school boy would have found written Italian quite accessible.
++
++_Il Pecorone_ is the harder case. No English or French version of it is known, and while the bond story itself was told in English, in Anthony Munday's _Zelauto_ (1580) and in the ballad of Gernutus, the lady of Belmont and the episode of the ring are found only in Ser Giovanni [bullough1957, vol. 1]. Either the author read the tale in Italian or he knew a lost English version, such as the play "The Jew" that Stephen Gosson mentioned in 1579. This is why the argument keeps some force: the author probably read at least some Italian. It does not follow that he travelled or was a nobleman, for the reasons above.
