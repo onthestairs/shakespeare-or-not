@@ -3,6 +3,7 @@ Title: Shakespeare alone among his contemporaries leaves no personal literary pa
 Category: The Documentary Record
 Status: standing
 Strength: moderate
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 1, 5, 6, 8, 10
 Advanced-By: price2001
 
