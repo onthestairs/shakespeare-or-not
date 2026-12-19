@@ -1,0 +1,16 @@
+Argument: 63
+Title: The works contain no Warwickshire dialect
+Category: Learning in the Works
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 12, 21, 25
+Advanced-By: nir2023a, barber2016
+
+Stratfordian biographers have often said that Shakespeare's language preserves the dialect of his native Warwickshire. David Kathman lists such words as "ballow" (a cudgel), "batlet" (a washing-beetle) and "honey-stalks" (clover) [edmondson2013]. Anti-Stratfordians reply that the dialect is not there. Phoebe Nir quotes a scholar of 1900 who was surprised to find "not a single Warwickshire word among the 6,000" in _Venus and Adonis_ [nir2023a]. Rosalind Barber searched EEBO-TCP for the words claimed as Warwickshire dialect, and found that most were used in print by writers with no connection with Warwickshire, and that several were classed as Warwickshire dialect only because Shakespeare had used them. On this view, the plays show no sign of the author's supposed upbringing [barber2016].
+
+== Refutation ==
+
+Barber's study shows that the dialect claims were overstated, and that a handful of words cannot prove a Warwickshire upbringing. It does not show that the author was not from Warwickshire. A professional writer for the London stage and the London book trade wrote in the literary language of London, as did other provincial writers. Marlowe's plays do not read like Kent, and Michael Drayton, who was born in Warwickshire, wrote in the same literary English as his London contemporaries. The absence of dialect is what would be expected from any author.
+
+The plays do contain local references that are hard to explain otherwise. In the Induction to _The Taming of the Shrew_, Christopher Sly is "old Sly's son of Burton-heath", and he owes money to "Marian Hacket, the fat ale-wife of Wincot". Barton-on-the-Heath, where Shakespeare's aunt and uncle Lambert lived, and Wincot are villages near Stratford, and Hackets are recorded in the area [edmondson2013]. Allusions like these, not dialect words, are the local trace in the works, and they point to Stratford.
