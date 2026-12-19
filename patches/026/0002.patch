@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 26
+Sequence: 2
+Date: 2026-12-19T01:33:17Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:df9d468f02479576f2774ee877f8676734deccd536a92633397fa124a33df25b
+
+--- a/arguments/026.txt
++++ b/arguments/026.txt
+@@ -2,6 +2,7 @@
+ Title: Plays not by Shakespeare were published under his name, showing it was a byline anyone could use
+ Category: Contemporary Testimony
+ Status: standing
++Strength: weak
+ Related: 27
+ Advanced-By: ogburn1984, price2001
+ 

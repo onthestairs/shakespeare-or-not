@@ -2,6 +2,7 @@ Argument: 26
 Title: Plays not by Shakespeare were published under his name, showing it was a byline anyone could use
 Category: Contemporary Testimony
 Status: standing
+Strength: weak
 Related: 27
 Advanced-By: ogburn1984, price2001
 
