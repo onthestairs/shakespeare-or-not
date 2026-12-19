@@ -1,0 +1,24 @@
+Folio-Patch: 1
+Argument: 10
+Sequence: 4
+Date: 2026-12-19T09:08:55Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Report the elegies study: 5 of 16 playwrights commemorated within two years; Nashe in 1607
+Result: sha256:607dd83c2201f68a58af3764a6db50df04e497dea9ddcd04cd298f9a96cbdeea
+
+--- a/arguments/010.txt
++++ b/arguments/010.txt
+@@ -13,6 +13,12 @@
+ 
+ == Refutation ==
+ 
+-Published elegies on the death of a commoner playwright were not customary; there were none for Kyd or Thomas Nashe, for example. Shakespeare had retired to Stratford, and his death occurred away from the London literary world [shapiro2010].
++Printed elegies on the death of a commoner playwright were not customary. Shakespeare had retired to Stratford, and his death occurred away from the London literary world [shapiro2010].
+ 
++Our own pre-registered count bears this out. We took every English writer named by Francis Meres in his "Comparative discourse of our English Poets" (1598) who died between 1586 and 1641, and searched the books of EEBO-TCP Phase I for a printed commemoration of each. Of the sixteen professional playwrights other than Shakespeare, five were commemorated in print within two years of their death: Tarlton, Greene, Drayton, Munday and Jonson. The other eleven were not, among them Kyd, Peele, Lyly, Daniel, Lodge and Dekker. Three more were commemorated within seven years: Marlowe in 1598, Nashe in 1607 and Chapman in 1640. Shakespeare, first commemorated in the First Folio, falls with them. Across all 47 writers, fewer than one in five had a printed commemoration within two years. Francis Beaumont had none within seven. The full method and every decision are given with the study.
++
++chart: elegies
++
++Silence at a playwright's death was therefore common, though not universal, and Shakespeare's case was not exceptional. The argument keeps some force because Shakespeare was more celebrated than most of the writers who went unmarked.
++
+ Tributes did follow within a few years. William Basse's elegy, which survives in many manuscript copies and was written before 1623, invites Chaucer, Spenser and Beaumont to make room in Westminster Abbey for Shakespeare [chambers1930, vol. 2]. A funerary monument naming him as a writer was erected in Holy Trinity Church by 1623, when Leonard Digges refers to "thy Stratford Moniment" [folio1623] (#30).
