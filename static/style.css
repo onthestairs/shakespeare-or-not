@@ -1,0 +1,56 @@
+/* Black and white, as a departmental web page circa 1998. */
+
+body {
+  background: #fff;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.45;
+  max-width: 42em;
+  margin: 1.5em auto 3em;
+  padding: 0 16px;
+}
+
+a { color: #000; }
+a:visited { color: #444; }
+a.cite { text-decoration: none; border-bottom: 1px dotted #000; }
+
+h1 { font-size: 1.6em; font-weight: bold; margin: 0.6em 0 0.4em; }
+h2 { font-size: 1.2em; font-weight: bold; margin: 1.6em 0 0.4em; }
+h3 { font-size: 1.05em; font-weight: bold; font-style: italic; margin: 1.4em 0 0.3em; }
+
+hr { border: 0; border-top: 1px solid #000; margin: 1.2em 0; }
+
+p { margin: 0 0 0.9em; text-align: justify; hyphens: auto; }
+
+.nav, .crumbs, .meta, address { font-size: 0.85em; text-align: left; }
+address { font-style: normal; color: #333; }
+.subtitle { font-style: italic; text-align: left; }
+
+blockquote { margin: 0.8em 2em; font-size: 0.95em; }
+
+.banner { border: 2px solid #000; padding: 0.6em 0.9em 0; margin: 1em 0; }
+.retracted { font-variant: small-caps; }
+
+table { border-collapse: collapse; }
+table.toc td { padding: 0.1em 0.4em 0.1em 0; vertical-align: top; }
+table.toc td.num { text-align: right; white-space: nowrap; width: 3em; }
+table.rev th { text-align: left; font-weight: normal; font-style: italic; padding-right: 1em; vertical-align: top; }
+table.changes { width: 100%; font-size: 0.9em; }
+table.changes th, table.changes td { border-bottom: 1px solid #000; padding: 0.2em 0.5em 0.2em 0; text-align: left; vertical-align: top; }
+
+dl.bib dt { font-weight: bold; margin-top: 0.7em; }
+dl.bib dd { margin-left: 2em; }
+ul.refs li { margin-bottom: 0.3em; }
+
+pre, code { font-family: "Courier New", Courier, monospace; font-size: 0.8em; }
+pre.diff { border: 1px solid #000; padding: 0.5em; overflow-x: auto; white-space: pre-wrap; }
+pre.diff ins { text-decoration: none; font-weight: bold; }
+pre.diff del { text-decoration: line-through; color: #555; }
+pre.diff .hunk { font-style: italic; }
+
+@media print {
+  .nav { display: none; }
+  body { font-size: 11pt; max-width: none; }
+}
+.missing { border-bottom: 1px dashed #000; color: #555; }
