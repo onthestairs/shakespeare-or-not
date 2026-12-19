@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 22
+Sequence: 2
+Date: 2026-12-19T01:33:14Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:138f90c8f0276c37c60b2a7f9db56b1f0c3bda3fe997c6a21fa946fa5340c9a0
+
+--- a/arguments/022.txt
++++ b/arguments/022.txt
+@@ -2,6 +2,7 @@
+ Title: Hamlet shows knowledge of the Danish court that points to Oxford's circle
+ Category: Learning in the Works
+ Status: standing
++Strength: weak
+ Related: 19, 37
+ Advanced-By: anderson2005, ogburn1984
+ 

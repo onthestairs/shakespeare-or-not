@@ -2,6 +2,7 @@ Argument: 22
 Title: Hamlet shows knowledge of the Danish court that points to Oxford's circle
 Category: Learning in the Works
 Status: standing
+Strength: weak
 Related: 19, 37
 Advanced-By: anderson2005, ogburn1984
 
