@@ -3,6 +3,7 @@ Title: Jonson's epigram "On Poet-Ape" mocks Shakespeare as a thief of other men'
 Category: Contemporary Testimony
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 23, 25
 Advanced-By: price2001, ogburn1984
 

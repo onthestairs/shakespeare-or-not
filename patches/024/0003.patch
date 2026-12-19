@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 24
+Sequence: 3
+Date: 2026-12-19T01:34:28Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:b0a50cf9cfdeec811e79e7bd032261b28221dac684a62702d852a498c1b071a4
+
+--- a/arguments/024.txt
++++ b/arguments/024.txt
+@@ -3,6 +3,7 @@
+ Category: Contemporary Testimony
+ Status: standing
+ Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 23, 25
+ Advanced-By: price2001, ogburn1984
+ 
