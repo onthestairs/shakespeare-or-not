@@ -1,0 +1,74 @@
+Study: promus
+Title: Were the entries in Bacon's Promus in print before he made his notes?
+Status: registered
+Registered: 2026-12-19
+Arguments: 45
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Promus entries with a Shakespeare parallel, found in print by other writers before 1595 (%)
+
+This study was registered, and committed to the repository, before the corpus was searched for any entry of the _Promus_. The corpus has been searched before, for the earlier studies, and some passages may have been seen then. The analyst has read Constance Pott's edition (1883) in part: the table of contents, her introduction on the salutations of folio 111, the entries of that folio (1189–1203), the first entries of folio 83, and her Appendix J. The analyst also knows the published discussion: that most of the entries are proverbs, tags and formulas, and that critics have said so. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Bacon's private notebook, the _Promus of Formularies and Elegancies_ (British Library, Harley MS 7017), was compiled about 1594–1596. Pott printed its 1,655 entries with parallels from Shakespeare and argued that the plays drew on it (#45). She held that the entries were rare elsewhere. "None of the texts from the Bible, none of the proverbs from Erasmus, and only three or four of the large number of Latin quotations ... have been traced" in other writers. Of the forms of speech, "it may be safely affirmed that they will be but few and far between." She said the morning and evening salutations of folio 111, such as "good morrow" and "good night", were unknown in England before Bacon's notes, apart from the titles of two poems by Gascoigne and one dialogue of 1548.
+
+We ask how many of the entries that Pott illustrates from Shakespeare were in print, in the same words, in books by other writers before 1595, before Bacon made his notes. A saying already in print was common stock, and its use in the plays is no evidence that their author saw the notebook.
+
+== Prediction ==
+
+- P1. At least half the sampled entries are found in print by another writer before 1595.
+- P2. "Good morrow" or "good night", used as a greeting or farewell, is found in at least ten texts by other writers before 1595.
+- P3. At least half the sampled entries that are English proverbs or sayings are found.
+
+These predictions, if borne out, support the refutation. They are included because we expect them to be true. If they fail, the argument gains.
+
+== Interpretation ==
+
+Write _F_ for the share of sampled entries found in print by another writer before 1595. The strength of §45 is then set by this table, which covers every result:
+
+- Fewer than 40 eligible entries could be sampled: the study is inconclusive, and §45 stays at _weak_.
+- Otherwise, _F_ of 50% or more: the notebook is chiefly a record of common stock. §45 is lowered to _negligible_.
+- Otherwise, _F_ from 20% up to, but not including, 50%: many entries were common, but not most. §45 stays at _weak_.
+- Otherwise, _F_ below 20%: the entries were mostly not in print before Bacon's notes, as Pott claimed. §45 is raised to _moderate_.
+
+Whatever the outcome, §45 will be revised to report the result, with this study's chart. A low _F_ would not by itself show that the plays drew on the notebook. Phase I holds only part of what was printed, and sayings in speech need not reach print. But it would mean the refutation's claim, that the entries were in general circulation, could not be shown from this corpus.
+
+== Method ==
+
+The edition. Entries are taken from Pott's edition: _The Promus of Formularies and Elegancies_, Boston, 1883, in the Internet Archive's transcription (promusofformular00pott). The transcription is machine-read and has errors. Where an entry cannot be read with confidence, it is not eligible.
+
+Sampling:
+
+- Put the entry numbers 1–1,655 in a random order, drawn with seed 1883.
+- The analyst reads the entries in that order. An entry is eligible if Pott gives under it at least one parallel from Shakespeare's plays or poems, and if it can be read. Ineligible entries are recorded with the reason.
+- Reading stops when 80 eligible entries have been recorded, or the entries run out.
+
+Before any search, each eligible entry is given a class and one or two search patterns. These are committed to the repository before the corpus is searched for any of them.
+
+- The class is one of three:
+  - _quotation_: a Latin or other foreign tag, quotation or proverb, including Bible verses;
+  - _saying_: an English proverb, saying or metaphor;
+  - _form_: a form of speech of three words or fewer, such as a greeting, a transition or an exclamation.
+- The first search pattern is taken from the entry's own words, in its own language.
+- A second pattern may be taken from the words of a Shakespeare parallel that Pott cites under the entry, where those words express the same saying. Where the entry is in a foreign language, the second pattern is its English form, as it stands in Shakespeare.
+- A pattern is a sequence of two to six words. A word may be given alternatives separated by "|", and "*" stands for any one word.
+- The text and the pattern are both normalised before matching: lower case, u for v, i for j and y, a final e dropped, and punctuation removed.
+
+Searching:
+
+- The texts searched are those whose source date is 1594 or earlier.
+- Excluded are any by Shakespeare or Bacon, by author or title. These are _Venus and Adonis_, _Lucrece_, _Titus Andronicus_, _The First Part of the Contention_, _The Taming of a Shrew_ and _Arden of Faversham_. The last two are excluded because attributions to Shakespeare have been proposed.
+- Every match is recorded with forty words of context either side. The analyst reads the matches for each pattern in date order and decides whether each is the _same_ saying, tag or form, used in the same sense, or _different_.
+- An entry is _found_ if any match for either pattern is judged the same.
+- Reading may stop at the first match judged the same. Otherwise at least the first 50 matches are read. Matches left unread are marked _not reviewed_.
+
+Salutations. Separately, the texts dated 1594 or earlier, not by Shakespeare, are searched for "good morrow" and "good night", in any spelling, and with "god" for "good". Each match is judged a greeting or farewell, or not: a title, or a phrase such as "a good night's rest", is not. The measure is the number of distinct texts with at least one greeting or farewell.
+
+Measures:
+
+- The primary measure is _F_, the share of eligible entries found, with a 95% Wilson interval.
+- _F_ is also reported by class.
+- For the salutations, the number of texts is reported, with examples.
+
+The judgements of sameness are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every match is published with its decision and context. An entry is found only if its words, as normalised, stand in sequence in a text; a saying in other words is missed. Phase I holds only part of what was printed, and less before 1595 than after. Both limitations make _F_ lower than it would be if all printed books could be read, so they work against the predictions.
