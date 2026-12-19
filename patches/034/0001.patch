@@ -1,0 +1,29 @@
+Folio-Patch: 1
+Argument: 34
+Sequence: 1
+Date: 2026-12-19T01:19:29Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:9df4c2b3735c9a4e5566cbdce53748c03a002bdebed36bf17327802d8f1aa07f
+
+--- /dev/null
++++ b/arguments/034.txt
+@@ -0,0 +1,18 @@
++Argument: 34
++Title: The Sonnets' dedication to "our ever-living poet" implies the author was dead in 1609
++Category: The Poems and Sonnets
++Status: standing
++Related: 35, 40
++Advanced-By: looney1920, ogburn1984, anderson2005
++
++The 1609 edition of the Sonnets was published by Thomas Thorpe with a dedication signed "T.T.":
++
++> TO. THE. ONLIE. BEGETTER. OF. THESE. INSVING. SONNETS. Mr. W. H. ALL. HAPPINESSE. AND. THAT. ETERNITIE. PROMISED. BY. OVR. EVER-LIVING. POET. WISHETH. THE. WELL-WISHING. ADVENTVRER. IN. SETTING. FORTH. T. T.
++
++Oxfordians argue that "ever-living" was used of the dead, who live on in fame or in heaven, and so the author was dead by 1609. The Earl of Oxford died in 1604, whereas the Stratford man lived until 1616. They add that the publication's apparent lack of authorial supervision fits an author who was already dead [shakespeare1609; looney1920; anderson2005].
++
++== Refutation ==
++
++The phrase can be read in more than one way. Donald Foster's study of the usage of "ever-living" in the period found that it most often referred to God. On his reading the "eternitie promised by our ever-living poet" is the eternity promised by the Creator, not the poet of the Sonnets [foster1987]. Even read as a reference to the author, "ever-living" is natural praise for a living poet whose verse will make him immortal, a theme of the Sonnets themselves.
++
++Publishers often printed works without the author's involvement, so the dedication by the publisher is no evidence of death. The argument also depends on placing all the plays before 1604, which the evidence does not allow (#40).
