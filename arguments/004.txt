@@ -3,6 +3,7 @@ Title: The will's only mention of his wife is the bequest of the "second best be
 Category: The Documentary Record
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 3
 Advanced-By: ogburn1984, price2001
 
