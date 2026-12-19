@@ -3,6 +3,7 @@ Title: Hamlet shows knowledge of the Danish court that points to Oxford's circle
 Category: Learning in the Works
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 19, 37
 Advanced-By: anderson2005, ogburn1984
 
