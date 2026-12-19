@@ -1,0 +1,16 @@
+Argument: 12
+Title: There is no record that Shakespeare attended any school or university
+Category: Education and Family
+Status: standing
+Related: 9, 15, 16
+Advanced-By: twain1909, greenwood1908, sac2007
+
+No document records that William Shakespeare attended the grammar school at Stratford-upon-Avon or any other school, and he did not attend Oxford, Cambridge or the Inns of Court. Anti-Stratfordians contrast this with the erudition of the plays, which draw on Latin, French and Italian sources and use the vocabulary of law, medicine, music and the court, and argue that the author must have had a formal education that the Stratford man is not known to have received [twain1909; greenwood1908; sac2007].
+
+== Refutation ==
+
+The admission registers of the Stratford grammar school (the King's New School) for the period do not survive, so there is no list of pupils for any Stratford boy of Shakespeare's generation. As the son of a man who served as alderman and bailiff, he was entitled to free tuition there [schoenbaum1977; honan1998].
+
+The curriculum of an Elizabethan grammar school was intensive and Latin-based. It included Lily's grammar, Terence, Plautus, Ovid, Virgil, Cicero, Seneca and the rhetorical manuals, and its traces in the plays have been documented in detail [baldwin1944]. The Stratford masters in the 1570s, Simon Hunt and Thomas Jenkins, were Oxford graduates [honan1998].
+
+Several leading dramatists of the period did not attend university either, among them Ben Jonson (Westminster School), Thomas Kyd (Merchant Taylors' School) and Thomas Dekker. Jonson became the most learned writer of the age [mccrea2005].
