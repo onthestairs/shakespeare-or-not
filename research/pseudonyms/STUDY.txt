@@ -1,0 +1,89 @@
+Study: pseudonyms
+Title: How often were books published under a name that was not the writer's own?
+Status: registered
+Registered: 2026-12-19
+Arguments: 72
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Books of 1580–1639, by the name under which the writer appeared
+
+This study was registered, and committed to the repository, before the sample was drawn. The corpus has been searched for earlier studies, and some books in it have been read. The analyst knows, from general reading:
+
+- that anonymous publication was common in the period, especially for plays and pamphlets;
+- some invented names of the period, such as "Martin Marprelate", "Cuthbert Cony-catcher" and Marston's "W. Kinsayder";
+- that some books were sold under the names of dead celebrities, such as _Tarltons Newes out of Purgatorie_ (1590) and _Greenes Newes both from Heaven and Hell_ (1593), and that stationers sometimes put a popular writer's name on work that was not his (#26).
+
+The analyst does not know how often each of these happened. In a quick check of the corpus headers before registration, the analyst found that the catalogue marks only one text in 1570–1639 as pseudonymous (Marprelate), so the headers alone cannot answer the question. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Anti-Stratfordians argue that concealing one's name was common in Shakespeare's time, so that it is unremarkable that the greatest writer of the age should have written as "William Shakespeare" (#72). We ask how often books of 1580–1639 appeared:
+
+- under the writer's own name;
+- under initials only, or under no name at all;
+- under an invented name;
+- under the name of another real person.
+
+The case for Oxford, or any other candidate, needs more than anonymity. It needs an allonym: the name of a real, living person, used as a cover for someone else's work. We count those separately.
+
+== Prediction ==
+
+- P1. Books that do not give the writer's name (initials only, or no name) are at least 20% of the books coded, other than official ones.
+- P2. Books under an invented name or an allonym are fewer than 5% of the books coded, other than official ones.
+- P3. No book in the sample is found to be published under an allonym.
+
+P1, if borne out, supports the premise of the argument, that books often concealed their writers. P2 and P3, if borne out, support the refutation, that concealment under another man's name was rare. They are included because we expect them to be true.
+
+== Interpretation ==
+
+Write _H_ for the share of books coded, other than official ones, that appeared under an invented name or an allonym. The strength of #72 is then set by this table, which covers every result:
+
+- _H_ of 10% or more: writing under a name not one's own was common. #72 is raised to _moderate_.
+- _H_ from 2% to under 10%: it happened, but was uncommon. #72 stays at _weak_.
+- _H_ under 2%, and no allonym found: it was rare, and the specific practice the argument needs was not found. #72 is lowered to _negligible_.
+- _H_ under 2%, with an allonym found: #72 stays at _weak_.
+
+Whatever the outcome, #72 will be revised to report the result, with this study's chart. Any allonym found is reported with its evidence, whatever its genre. A low _H_ would not show that "Shakespeare" was not an allonym; a successful allonym leaves no trace, and this study can only count those that were exposed. It would show how ordinary the practice was in the books we can check.
+
+== Method ==
+
+Population. The texts in EEBO-TCP Phase I whose source date (the first four-digit year in the date of the printed book) is 1580–1639 and whose language is English, as given in the header.
+
+Sample. The population is put in a random order, drawn with seed 1609, and the first 400 texts in that order are coded.
+
+What is read. For each text, the coder reads:
+
+- the title page, as transcribed;
+- every signature (TEI SIGNED element) in the text, such as those ending a dedication or a preface;
+- the catalogue author and notes in the header, and the catalogue title.
+
+The title page and signatures show what name the book gave a reader. The catalogue, and the coder's general knowledge, are used only to establish who the writer was, and whether a printed name is invented or belongs to another person. Where the coder's knowledge is used, it is noted.
+
+The writer. The writer is the person who wrote the text. For a translation, it is the translator. For a compilation, or an edition of a work by someone else, it is the compiler or editor. For a reprint of a work whose author died before 1550, it is that author. When the writer is unknown, a name printed as the author's is taken to be the writer's own, unless the catalogue or standard scholarship says otherwise.
+
+Codes. Each text is given the first of these codes that applies:
+
+- _official_: issued in the name of an office or institution, such as the Crown, Parliament, the Privy Council, a bishop's visitation, the Church, a city or a company: for example proclamations, statutes, articles and injunctions, and service books. Official texts are left out of every share.
+- _named_: the writer's own name, with surname, appears on the title page or in a signature. A Latin form of the name counts.
+- _invented_: the book appears under a name that is not the name of any real person: an allegorical or descriptive name, or one established as fictitious (such as "Martin Marprelate" or "W. Kinsayder").
+- _allonym_: the book appears under the name of another real person, living when it was printed, who did not write it and who lent his name to it, as far as can be established.
+- _misattributed_: the book appears under the name of another real, living person who did not write it and is not known to have agreed, for example by a stationer's choice.
+- _dead name_: the book appears under the name of a real person who was dead when it was printed and did not write it.
+- _initials_: the writer appears only by initials.
+- _none_: neither the writer's name nor initials appear. A description in place of a name ("a Gentleman", "a learned Divine") counts as none.
+
+Each text is also given a genre: _literary_ (verse, plays, prose fiction and jest-books), _controversy_ (polemic in religion or politics, including satire on persons or parties), or _other_. Texts whose transcription has no title page are coded from what remains and flagged.
+
+Measures:
+
+- _H_, the primary measure: the share coded _invented_ or _allonym_, among texts not coded _official_, with a Wilson 95% interval.
+- The share of each code, overall and by genre.
+- Each text coded _invented_, _allonym_, _misattributed_ or _dead name_, listed with its evidence.
+
+The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every text coded is published with its code and the evidence for it. Phase I holds only part of what was printed, chosen for scholarly use. A sample of 400 gives intervals of a few percentage points either side. Allonyms are found only where they were exposed, so their count is a lower bound.
+
+== Files ==
+
+- sample.janet: finds the population, draws the sample with the registered seed, and writes sample.tsv with each text's title page, signatures and catalogue details.
+- codes.tsv: the code and genre for every text in the sample, with the evidence.
+- summarise.janet: computes the shares and writes chart.csv.
