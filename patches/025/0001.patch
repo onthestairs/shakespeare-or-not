@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 25
+Sequence: 1
+Date: 2026-12-19T01:17:39Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:41296e55ace389082ecf12d8f7100b49f4c682275529af9810d4379061eea853
+
+--- /dev/null
++++ b/arguments/025.txt
+@@ -0,0 +1,16 @@
++Argument: 25
++Title: No document before 1623 identifies the author with the man from Stratford
++Category: Contemporary Testimony
++Status: standing
++Related: 3, 10, 11, 24, 30
++Advanced-By: price2001, ogburn1984, sac2007
++
++During William Shakespeare's lifetime, the printed works and the literary allusions to them name the author "William Shakespeare" but never connect him with Stratford-upon-Avon. The Stratford records never describe their William Shakespeare as a writer. The first explicit links appear in the First Folio, seven years after his death, in Ben Jonson's "Sweet Swan of Avon!" and Leonard Digges's "thy Stratford Moniment" [folio1623].
++
++Anti-Stratfordians argue that the identification was made posthumously, possibly as part of a deliberate concealment. Some Oxfordians point out that the Earl of Oxford had himself owned property on the Avon, the manor of Bilton in Warwickshire [price2001; ogburn1984; sac2007].
++
++== Refutation ==
++
++The connection is established by a chain of documents. The Stratford man's will leaves money for memorial rings to "my ffellowes John Hemynges Richard Burbage & Henry Cundell", actor-sharers of the King's Men [chambers1930, vol. 2]. This identifies him as the London actor named in the royal patent of 1603 and the Folio's list of "Principall Actors". Heminge and Condell then published the Folio and declared in it that its author was their "Friend, & Fellow" [folio1623]. So the actor is the man of Stratford, and the actor is the author.
++
++There is lifetime evidence too. In about 1602 Ralph Brooke, York Herald, objected to the arms granted to John Shakespeare of Stratford, and his complaint refers to them as the arms of "Shakespear ye Player" [schoenbaum1977]. _Venus and Adonis_ and _Lucrece_ were printed by Richard Field, a Stratford man of Shakespeare's generation (#32). Oxford sold Bilton in 1581, long before any of the works appeared [nelson2003].
