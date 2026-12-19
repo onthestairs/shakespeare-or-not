@@ -2,6 +2,7 @@ Argument: 31
 Title: The doggerel epitaph on the grave is unworthy of the poet
 Category: Portraits and Monuments
 Status: standing
+Strength: negligible
 Related: 30
 Advanced-By: twain1909, ogburn1984
 
