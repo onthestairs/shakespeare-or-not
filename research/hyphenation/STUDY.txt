@@ -1,0 +1,66 @@
+Study: hyphenation
+Title: Were real surnames printed with hyphens?
+Status: registered
+Registered: 2026-12-19
+Arguments: 27
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256), texts dated 1588–1640
+Chart-Title: Share of occurrences printed with a hyphen, 1588–1640 (%)
+
+This study was registered, and committed to the repository, before the corpus was searched for any of the names below. The corpus had already been downloaded for the ever-living study, which searched only for "ever-living". The analyst knows the published discussion of the question: for example, that the 1609 _Sonnets_ read "Shake-speares" and the 1608 _King Lear_ "Shak-speare". The question, predictions, method and interpretation rules below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+The name is often printed "Shake-speare". Anti-Stratfordians argue that the hyphen marked an invented, descriptive name, like "Martin Mar-prelate" or "Tom Tell-troth", and so a pseudonym (#27). The argument assumes that printers did not ordinarily hyphenate the surnames of real people. We test that assumption. In English books printed between 1588 and 1640, we ask how often each of three groups of names is printed with a hyphen:
+
+- _Shakespeare_: the name itself.
+- _Real surnames_: surnames of real, documented people that are made of two English words, as "Shakespeare" is. Three are verb plus noun, like "shake" plus "spear": Breakspeare (Nicholas Breakspear, Pope Adrian IV), Wagstaffe and Turnbull. Five are other compounds: Whitgift (Archbishop John Whitgift), Fairfax, Lovelace, Littleton and Wingfield.
+- _Pseudonyms_: invented descriptive names of the period, namely Marprelate, Marmartin, Telltroth and Curryknave.
+
+The names were chosen before any search. Two criteria decided the choice: each name must be made of two English words, and its written form must be unlikely to match ordinary words.
+
+== Prediction ==
+
+- P1. Between 20% and 50% of occurrences of "Shakespeare" are hyphenated.
+- P2. The real surnames, pooled, are hyphenated less often than "Shakespeare".
+- P3. The pseudonyms, pooled, are hyphenated in more than half of their occurrences.
+- P4. At least one real surname is hyphenated in at least 10% of its occurrences, among names with at least 20 occurrences.
+
+P2 and P3, if borne out, are what the pseudonym argument needs. They are included because we expect them to be true. P4 is what the refutation needs.
+
+== Interpretation ==
+
+Write _H_ for the share of occurrences that are hyphenated. Let H(S) be the share for "Shakespeare", H(R) for the pooled real surnames and H(P) for the pooled pseudonyms. These rules are fixed in advance:
+
+- If H(R) is at least half of H(S), hyphenation does not distinguish "Shakespeare" from real surnames. The premise of #27 fails, and its strength stays at _negligible_.
+- If H(R) is less than half of H(S) but at least 5%, printers did hyphenate real surnames, though less often than this one. The strength stays at _negligible_, and §27 will be revised to say that "Shakespeare" was hyphenated unusually often.
+- If H(R) is below 5% and H(S) is at least 20%, hyphenation of a real surname was rare, and frequent for this one. The premise of #27 is supported, and §27 will be raised to _weak_.
+- If any of the three groups has fewer than 30 occurrences, its estimate is reported but treated as inconclusive. A rule that depends on it is not applied.
+- Whatever the outcome, §27 will be revised to report the result, with this study's chart.
+
+== Method ==
+
+- Use the EEBO-TCP Phase I texts whose source date (the date of the printed book) falls between 1588 and 1640 inclusive. Search the body of each text, excluding the TCP header.
+- For each name, search case-insensitively for the two elements written either solid or with a single hyphen between them, beginning with a capital letter. They may be followed by a possessive "s" or "'s", but not by another letter. The spelling variants are these:
+  - Shakespeare: "Shak" with optional "e", then "sp", "e", optional "a", "r", optional "e" (Shakespeare, Shakspere, Shake-speare, Shak-speare and so on).
+  - Breakspeare: "Brea" or "Bre", "k", optional "e", then the same second element as Shakespeare.
+  - Wagstaffe: "Wag", then "staf", "f" optional, "e" optional.
+  - Turnbull: "Turn", optional "e", then "bul", optional "l".
+  - Whitgift: "Whit", optional "e", then "gift" or "gifte".
+  - Fairfax: "Fa", optional "i" or "y", "r", optional "e", then "fax".
+  - Lovelace: "Lo", "u" or "v", "e", then "lace".
+  - Littleton: "Litt" or "Lit", "le" or "el", then "ton".
+  - Wingfield: "Wing", then "feild" or "field", with optional "e".
+  - Marprelate: "Mar", then "prelate".
+  - Marmartin: "Mar", then "martin".
+  - Telltroth: "Tel", optional "l", then "troth".
+  - Curryknave: "Curr", "y" or "ie" or "i", then "kna", "u" or "v", "e".
+- Exclude a match broken at a line end in the original, which the transcription marks with "∣". The hyphen there was not a choice. Count and report these matches, but leave them out of the proportions. A match written with a space between the elements is likewise counted and excluded, because a space cannot be told apart from two separate words.
+- The analyst checks each match from about twelve words of context on either side. A match is kept only if it is the name of the person, or of the pseudonymous author, and not an ordinary word or phrase. If a name has more than 300 matches, a random sample of 300 is checked instead, drawn with seed 1623. The name's hyphenated share is then estimated from the sample. When groups are pooled, the name is weighted by its estimated number of kept occurrences: its total matches multiplied by the proportion of the sample kept. All decisions are published with their context.
+- Report, for each name and each group: the occurrences, the number hyphenated, the share hyphenated with a 95% Wilson confidence interval, and the number of distinct texts. Pool each group by occurrences. As a check on the pooled rates, also report the share of texts that use a hyphenated form at least once, among texts containing the name.
+
+The checking is done by a language model, Claude Opus 5.5. This is a limitation, and is the reason every judgement is published with its context.
+
+== Result ==
+
+Not yet run.
