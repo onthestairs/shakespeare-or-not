@@ -7,7 +7,8 @@
 #                      the registered table
 #   results/authors.tsv  each dramatist's plays and median L1 and L2 rates,
 #                      highest L2 first
-#   chart.csv          dramatist, group and median L2, for the chart
+#   chart.csv          each dramatist's median L2, with the Inns of Court
+#                      groups marked, for the chart
 #
 #   janet research/legal-vocabulary/score.janet   (from the project root)
 
@@ -100,10 +101,10 @@
         (string "author\tplays\tL1\tL2\n"
                 (string/join (seq [a :in authors] (string/format "%s\t%d\t%.2f\t%.2f" a (plays a) (m1 a) (m2 a))) "\n") "\n"))
   (spit (string dir "/chart.csv")
-        (string "Dramatist,Group,Median L2\n"
+        (string "label,median L2\n"
                 (string/join (seq [a :in authors]
-                               (string/format "%s,%s,%.2f" a
-                                              (cond (= a sh) "Shakespeare" (index-of a inns) "Inns of Court" (index-of a uncertain) "Uncertain" "Other")
+                               (string/format "%s%s,%.2f" a
+                                              (cond (index-of a inns) " (Inns of Court)" (index-of a uncertain) " (Inns uncertain)" "")
                                               (m2 a))) "\n") "\n"))
   (def out @[])
   (defn line [& xs] (array/push out (string ;xs)))
