@@ -3,6 +3,7 @@ Title: Sonnet 76 says "every word doth almost tell my name", hiding the name E. 
 Category: The Poems and Sonnets
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 35
 Advanced-By: ogburn1984, anderson2005
 
