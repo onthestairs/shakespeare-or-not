@@ -1,0 +1,14 @@
+Argument: 35
+Title: The poet of the Sonnets describes himself as old and lame, as Oxford was
+Category: The Poems and Sonnets
+Status: standing
+Related: 34, 36
+Advanced-By: looney1920, ogburn1984
+
+The speaker of the Sonnets presents himself as an older man. "That time of year thou mayst in me behold" (Sonnet 73), and "my days are past the best" (Sonnet 138). He also calls himself lame: "So I, made lame by Fortune's dearest spite" (Sonnet 37), and "Speak of my lameness, and I straight will halt" (Sonnet 89). Oxford, born in 1550, was fourteen years older than the Stratford man, and in his letters of the 1590s he refers to himself as lame. Looney and later Oxfordians argue that the Sonnets describe Oxford's own age and disability [looney1920; ogburn1984; nelson2003].
+
+== Refutation ==
+
+The lameness is figurative. In Sonnet 37 the speaker is "made lame by Fortune's dearest spite", a metaphor for misfortune, and in Sonnet 89 he offers to feign lameness if the friend should allege it ("Say that thou didst forsake me for some fault ... Speak of my lameness, and I straight will halt"). Self-description as old is a conventional pose of love poetry. Sonnet 138 is in any case about the lovers' mutual pretences [mccrea2005].
+
+The Sonnets name their author. Sonnets 135 and 136 pun repeatedly on "Will", and Sonnet 136 ends "And then thou lov'st me for my name is Will" [shakespeare1609]. Oxford's name was Edward.
