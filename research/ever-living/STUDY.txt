@@ -55,9 +55,7 @@ The classifications are made by a language model, Claude Opus 5.5. This is a lim
 
 The corpus, extraction and classification are described below as they were carried out. Points where we departed from the method above, or had to decide something it did not cover, are listed under the next heading.
 
-The registered pattern found 785 matches in 9,880 texts dated 1550–1650. They were put in a random order with seed 1609, and classified in that order until 400 adjectival occurrences had been classified. That took 417 matches: 13 were adverbial and 4 were false matches. The 400 occurrences come from 308 distinct texts.
-
-chart: ever-living
+The registered pattern found 785 matches in 9,880 texts dated 1550–1650. They were put in a random order with seed 1609, and classified in that order until 400 adjectival occurrences had been classified. That took 417 matches: 13 were adverbial and 4 were false matches. The 400 occurrences come from 308 distinct texts. The counts are plotted under Data, below.
 
 - _divine_: 289 (72.2%; 95% CI 67.7–76.4%).
 - _abstract_: 95 (23.8%; 19.8–28.2%). Fame, glory, memory, name, works, death (as in "ever-living death"), the soul, and the word of God.
@@ -96,4 +94,4 @@ Under the interpretation fixed in advance, P1 holds, so §34 stays _weak_. The t
 - matches.tsv: every match, with forty words of context either side.
 - sample-order.txt: the seeded order of classification.
 - classifications.tsv: the class of each of the 417 matches classified, with a note where the decision needed one.
-- chart.csv: the counts plotted above, produced by summarise.janet.
+- chart.csv: the counts plotted under Data, produced by summarise.janet.
