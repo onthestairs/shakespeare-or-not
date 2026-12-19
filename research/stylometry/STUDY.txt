@@ -1,0 +1,92 @@
+Study: stylometry
+Title: Do the most common words sort the plays of 1580–1642 by author, and do Shakespeare's plays form one group?
+Status: registered
+Registered: 2026-12-19
+Arguments: 40, 52, 53
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Plays whose nearest neighbour is by the same author, by dramatist
+
+This study will be registered, and committed to the repository, before any text is counted. The list of plays (plays.tsv) was drawn up from the corpus catalogue and the analyst's knowledge of the scholarship on authorship, before any counting. The analyst knows these plays well, and knows the published results of earlier stylometric work: that Shakespeare's plays are usually told apart from his contemporaries' by common-word methods, and which plays are thought to be collaborations. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Stylometry is often offered as evidence on the authorship question, and much of it is poor: settings are tuned until a picture looks right, labels are visible while clusters are read, and a method that must name one of its candidates is taken to have found the author. Before any such method can be used on the authorship question, it has to be shown to work on plays whose authors are known.
+
+We ask:
+
+- whether, counting only the most common words, each play's nearest neighbour is a play by the same author more often than chance would give;
+- whether Shakespeare's plays group together, apart from his contemporaries', and in particular apart from Marlowe's (#52, #53);
+- whether the method finds the collaborators that scholars have found in plays such as _Henry VIII_ and _The Two Noble Kinsmen_, which bear on the date of the late plays (#40);
+- whether the printing of a text (the 1623 Folio against the quartos) moves it more than its author does.
+
+The study does not test any candidate for whom no play survives, Oxford and Bacon among them.
+
+== Prediction ==
+
+On the main set (plays of agreed sole authorship), with the primary settings:
+
+- P1. The nearest neighbour of at least 80% of the plays is by the same author.
+- P2. The nearest neighbour of at least 90% of Shakespeare's 27 plays is by Shakespeare.
+- P3. No play by Marlowe has a play by Shakespeare as its nearest neighbour, and no play by Shakespeare has one by Marlowe.
+- P4. Both P1's and P2's shares are higher than in every one of 10,000 random shuffles of the author labels.
+
+On the test set:
+
+- P5. At least 9 of the 11 good quartos of Shakespeare's plays are nearest to a play by Shakespeare.
+- P6. _Measure for Measure_, _All's Well that Ends Well_ and _Macbeth_, as printed in the Folio, are each nearest to Shakespeare as whole plays.
+- P7. In _Henry VIII_ and _The Two Noble Kinsmen_, at least one section is nearest to Fletcher, and in _The Two Noble Kinsmen_ at least one is nearest to Shakespeare. In _Timon of Athens_ at least one section is nearest to Middleton; in _Titus Andronicus_ (Folio) at least one is nearest to Peele.
+- P8. _The Puritan_, _A Yorkshire Tragedy_ and _The Revenger's Tragedy_ are each nearest to Middleton.
+- P9. Of the nine plays once printed as Shakespeare's, or joined to his canon, that scholars do not now give him (_The London Prodigal_, _Locrine_, _Thomas Lord Cromwell_, _The Merry Devil of Edmonton_, _Mucedorus_, _The Birth of Merlin_, _The Troublesome Reign of King John_, _Fair Em_, _The Taming of a Shrew_), at most one is nearest to Shakespeare.
+- P10. _Dido, Queen of Carthage_ is nearest to Marlowe, and _Lust's Dominion_, printed as Marlowe's, is not.
+
+No prediction is made for the reported ("bad") quartos, the three parts of _Henry VI_, _Arden of Faversham_ or _Pericles_. Their results are reported.
+
+== Interpretation ==
+
+The main-set result decides whether the method can be used on the authorship question in this register:
+
+- P1, P2 and P4 all hold: the method works on these plays. Its results on the test set may be cited in arguments, with its accuracy stated.
+- P4 holds, but P1 or P2 fails: the method finds authorship signal, but not reliably enough to settle single cases. Only results on groups of plays may be cited.
+- P4 fails: common-word stylometry, as done here, cannot be used in this register. Any argument relying on such results will say so.
+
+P3 bears on #52 and #53. If it holds, the claim that Marlowe's style is indistinguishable from Shakespeare's is contradicted by a modern method, and #53 will be revised to report it. If it fails, #53 will report that too. P5 and the bad quartos show how far printing and transmission move a text. P6 to P10 show whether the method can find collaborators and reject false attributions, which any use on the authorship question would need. Each argument named above will be revised to report the result, whatever it is.
+
+== Method ==
+
+Plays. plays.tsv lists every play used, with its set (main or test) and its author or the scholarly view of its authorship. The rules were:
+
+- Main set: plays of agreed sole authorship, by dramatists with at least three such plays in the corpus. A play is left out if a collaborator, reviser or other author has been proposed for it in the scholarship known to the analyst.
+- Shakespeare's plays are taken from the 1623 Folio, which gives all of them in one text and one printing house. Other plays are taken from the earliest edition in the corpus. A volume containing several plays is used only if each play is marked as a separate play in the transcription. A play in two parts printed as one text (_Tamburlaine_, _The Fair Maid of the West_, _The Iron Age_) counts as one play.
+- Every author but Shakespeare is limited to 12 plays in the main set. Where an author has more, 12 are drawn at random, with seed 1623. All 27 of Shakespeare's sole plays are used.
+- Test set: collaborations, adaptations and disputed plays, Shakespeare's quartos, and plays printed under a name now thought wrong.
+
+Text. Only the spoken words of each play are used: the contents of speeches, without speakers' names or stage directions. Words are lower-cased; "v" is read as "u" and "j" as "i"; the long s is read as "s"; the line-break mark "∣" is removed, joining the word; "&" is read as "and". A word is a run of letters and apostrophes; dashes and quotation marks separate words. Words that begin with a capital letter in more than half of their occurrences in the main set are left out, so that names of characters and places do not count. Occurrences at the start of a verse line, a paragraph or a sentence (after a full stop, question mark, exclamation mark or colon) are not counted for this rule, since they are capitalised anyway. The pronoun "I" and the interjection "O", which are always capitalised, are kept.
+
+Features. The n most frequent words in the main set, taken together (ties broken alphabetically). For each play, the relative frequency of each word (its count divided by the number of words in the play, names included), turned into a z-score across the plays of the main set.
+
+Distance. Cosine Delta: one minus the cosine similarity of two plays' z-score vectors.
+
+Settings. The primary setting is n = 500. Every measure is also reported for n = 100, 200, 300, 1,000 and 2,000. No other settings will be tried.
+
+Measures on the main set:
+
+- M1, the primary measure: for each play, the author of its nearest neighbour among the other plays of the main set. The share of plays whose nearest neighbour has the same author, overall and by author.
+- M2: the same, for Shakespeare's plays.
+- M3: whether any play by Marlowe and any play by Shakespeare are each other's nearest neighbours, or one is the other's.
+- M4: each share compared with 10,000 shuffles of the author labels among the main-set plays (seed 1623), with the number of shuffles that equal or beat it.
+- M5: the main set is clustered (Ward's method on the distances) and cut into as many groups as there are authors. The agreement of the groups with the authors is measured by the adjusted Rand index and compared with the same shuffles. The smallest cluster containing all of Shakespeare's plays is reported, with the number of other plays in it.
+- M6: each play is cut into consecutive sections of 5,000 words (a remainder of 2,500 or more is kept as a section; a smaller one is joined to the last). The share of sections whose nearest section from a different play is by the same author.
+
+Measures on the test set: each test play, whole and in sections of 5,000 words, is placed by its nearest neighbour among the main-set plays. Test plays are never used for the word list or the z-scores.
+
+Blinding. The scripts that count and measure use plays only by a random code, drawn with seed 1623. The key from code to play and author is written to a separate file, which is read only by the scoring script. The analyst will not read, plot or print distances, clusters or sections before the scores have been computed and committed. Since every setting is fixed in advance, the blinding guards chiefly against what the analyst might otherwise do: look at a result and choose. The analyst knows these plays and would recognise many passages; no passage will be shown to the analyst during the analysis.
+
+The analysis is a language model's, Claude Opus 5.5. Everything it does is in the scripts and files listed below and can be checked and rerun. Phase I holds only part of what was printed. The plays used are the transcriptions of single printed copies, with their errors. The view of which plays are of sole authorship is the analyst's reading of the scholarship, recorded play by play in plays.tsv, and it can be disputed.
+
+== Files ==
+
+- plays.tsv: every play used, with its set and authorship.
+- prepare.janet: extracts the spoken words of each play, applies the spelling rules, assigns the random codes and writes the key.
+- analyse.janet: computes the word list, z-scores and distances, and the nearest neighbours and clusters, by code.
+- score.janet: reads the key and computes the measures and predictions.
