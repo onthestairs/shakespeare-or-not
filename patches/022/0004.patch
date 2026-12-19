@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 22
+Sequence: 4
+Date: 2026-12-19T01:44:30Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:d95aad3fa2dfc521bdd3da2cd38a130696bff2b0ed18ee88587a0baefffcc2fd
+
+--- a/arguments/022.txt
++++ b/arguments/022.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-The knowledge was available much closer to Shakespeare. English players performed at the Danish court at Elsinore in the 1580s. Among them were William Kemp (1586), and George Bryan and Thomas Pope (1586–87), who later became Shakespeare's fellow members of the Lord Chamberlain's Men [chambers1923, vol. 2].
++The knowledge was available much closer to Shakespeare. English players performed at the Danish court at Elsinore in the 1580s. Among them were William Kemp, at Helsingør in August and September 1586, and George Bryan and Thomas Pope, there from July to September 1586 before going on to Dresden. All three later became Shakespeare's fellow members of the Lord Chamberlain's Men [chambers1923, vol. 2].
+ 
+ The Danish drinking custom was proverbial in England. Rosencrantz and Guildenstern were common names among Danish nobles and among Danish students at foreign universities, so any traveller to Denmark could have reported them.
