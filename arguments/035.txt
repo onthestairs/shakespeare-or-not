@@ -2,6 +2,7 @@ Argument: 35
 Title: The poet of the Sonnets describes himself as old and lame, as Oxford was
 Category: The Poems and Sonnets
 Status: standing
+Strength: negligible
 Related: 34, 36
 Advanced-By: looney1920, ogburn1984
 
