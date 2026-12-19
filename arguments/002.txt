@@ -3,6 +3,7 @@ Title: The six authenticated signatures are abbreviated, inconsistently spelled 
 Category: The Documentary Record
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 1, 28
 Advanced-By: twain1909, price2001, sac2007
 

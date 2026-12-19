@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 2
+Sequence: 3
+Date: 2026-12-19T01:34:01Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:e48157cb7e676b432448233d9b0173a3c93e0a4dfc80371c9c31ed3b3727dd39
+
+--- a/arguments/002.txt
++++ b/arguments/002.txt
+@@ -3,6 +3,7 @@
+ Category: The Documentary Record
+ Status: standing
+ Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 1, 28
+ Advanced-By: twain1909, price2001, sac2007
+ 
