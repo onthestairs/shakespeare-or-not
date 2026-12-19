@@ -3,6 +3,7 @@ Title: The Droeshout engraving is a mask, with a costume made of two left halves
 Category: Portraits and Monuments
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 25, 30
 Advanced-By: durninglawrence1910, ogburn1984
 
