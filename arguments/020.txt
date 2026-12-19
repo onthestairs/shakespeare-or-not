@@ -3,6 +3,7 @@ Title: The author knew the manners and pastimes of the court and aristocracy fro
 Category: Learning in the Works
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 18, 33
 Advanced-By: looney1920, ogburn1984
 
