@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 32
+Sequence: 2
+Date: 2026-12-19T01:33:18Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:8e8d5080a7d00d4a8b72535bba7a62d0a1ae04584dcbded7b82baac8eb133241
+
+--- a/arguments/032.txt
++++ b/arguments/032.txt
+@@ -2,6 +2,7 @@
+ Title: Venus and Adonis, "the first heire of my invention", appeared fully formed with no apprentice work
+ Category: The Poems and Sonnets
+ Status: standing
++Strength: weak
+ Related: 25, 33
+ Advanced-By: ogburn1984, anderson2005
+ 

@@ -2,6 +2,7 @@ Argument: 32
 Title: Venus and Adonis, "the first heire of my invention", appeared fully formed with no apprentice work
 Category: The Poems and Sonnets
 Status: standing
+Strength: weak
 Related: 25, 33
 Advanced-By: ogburn1984, anderson2005
 
