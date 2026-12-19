@@ -1,0 +1,16 @@
+Argument: 48
+Title: Oxford's close ties to the theatre made him the natural author of the plays
+Category: The Case for Oxford
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 46
+Advanced-By: looney1920, anderson2005
+
+Oxford was deeply involved in the theatre of the 1580s. He was patron of a company of adult players, Oxford's Men, and of a company of boy players. In 1583 he acquired the sublease of the Blackfriars playhouse and passed it to John Lyly, the leading court dramatist of the decade, who was his secretary. Anthony Munday, playwright and pamphleteer, described himself as Oxford's servant. Oxfordians argue that the author of the plays must have been a man of the theatre with exactly these connections, together with the learning and rank the plays seem to require [looney1920; anderson2005].
+
+== Refutation ==
+
+Many noblemen patronised acting companies, among them the Earls of Leicester, Pembroke, Sussex, Derby and Worcester and the Lord Admiral, without anyone supposing them the authors of their companies' plays. Oxford's patronage is documented, but it links him with Lyly, Munday and the players of the 1580s, not with Shakespeare's company. The Lord Chamberlain's Men, formed in 1594, had other patrons [chambers1923, vol. 2; nelson2003].
+
+The man documented as a sharer and actor of that company, named in its patents and remembered by its leading members in his will, is William Shakespeare (#25). On the argument's own terms he had closer ties to the plays' company than Oxford did.
