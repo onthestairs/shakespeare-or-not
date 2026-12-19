@@ -1,7 +1,8 @@
 Study: ever-living
 Title: What did "ever-living" refer to in print, 1550–1650?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 34
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, plain-text release of the Visualizing English Print project (original spelling), texts dated 1550–1650
@@ -52,4 +53,47 @@ The classifications are made by a language model, Claude Opus 5.5. This is a lim
 
 == Result ==
 
-Not yet run.
+The corpus, extraction and classification are described below as they were carried out. Points where we departed from the method above, or had to decide something it did not cover, are listed under the next heading.
+
+The registered pattern found 785 matches in 9,880 texts dated 1550–1650. They were put in a random order with seed 1609, and classified in that order until 400 adjectival occurrences had been classified. That took 417 matches: 13 were adverbial and 4 were false matches. The 400 occurrences come from 308 distinct texts.
+
+chart: ever-living
+
+- _divine_: 289 (72.2%; 95% CI 67.7–76.4%).
+- _abstract_: 95 (23.8%; 19.8–28.2%). Fame, glory, memory, name, works, death (as in "ever-living death"), the soul, and the word of God.
+- _unclear_: 8 (2.0%; 1.0–3.9%). Both copies of the Sonnets dedication are among them; see below.
+- _dead person_: 7 (1.8%; 0.9–3.6%). Queen Elizabeth (1611, 1646), the Earl of Essex (1613 and 1625, the same passage in two books), Homer (1620), Antony's ghost in Daniel's _Cleopatra_ (1594), and Charles I in an elegy of 1649.
+- _living person_: 1 (0.2%; 0.0–1.4%). "My euer liuing Princes", the royal family, in Stafford's _Niobe_ (1611).
+
+Predictions:
+
+- P1 holds: 72% of occurrences have a divine referent.
+- P2 holds: one occurrence in 400 has a living person as referent.
+- P3 holds: of eight human referents, seven are dead. The share that is living is 12.5% (95% CI 2.2–47.1%), short of the quarter that the third interpretation rule asks for. Eight is a small number, and the interval is wide.
+
+Occurrences describing a poet or writer, or his work, apart from the dedication itself:
+
+- Homer, "the euer-liuing Homer" (1620): dead.
+- "The euer liuing wits of Poets", Musaeus and others (1603): dead.
+- Demosthenes' "euerliuing monuments of Orations" (1570): dead.
+- Shakespeare's "everliving Workes", in Benson's edition of the _Poems_ (1640): dead.
+- George Herbert's "holy, ever-living lines", in Vaughan's _Silex Scintillans_ (1650): dead.
+- David Murray's "euer-liuing quil", in a commendatory poem by John Murray (1611): living.
+
+Only Homer is called "ever-living" himself; the others are praised through their works. The usage the Oxfordians describe exists, but in this sample it is rare, and much rarer than the usage for God.
+
+Under the interpretation fixed in advance, P1 holds, so §34 stays _weak_. The third rule is not met: the sample does not show the word as ordinary praise for living people.
+
+== Departures and decisions after registration ==
+
+- _Corpus source._ The Visualizing English Print plain-text release named above was no longer available (its address returned 404). We used the same Phase I texts as TEI XML from the Oxford University Research Archive. The SHA-256 of each archive is in research/eebo-tcp1.sha256, and research/fetch-eebo-tcp1.nu downloads and checks them. A text's date is the first year in the date of its source description, i.e. of the printed book.
+- _Words split at line ends._ The transcriptions mark a word broken at a line end with "∣" (as in "euer∣liuing"). The registered pattern does not match these. A separate search found 75 such forms in texts dated 1550–1650, about 9% of the total. They were not added to the sample.
+- _Adverbial and false matches._ Besides "for ever living", we treated as adverbial the cases where "ever" means "at any time" or "always" and qualifies the verb ("than euer liuing man did", "he euer liuing to make intercession"). False matches are fragments of "whosoever" and similar words broken across lines ("whatso- euer liuing"). Both kinds are listed in classifications.tsv.
+- _Rules made during classification._ An epithet describing something of God's (his word, his Son's virtue) was classed by the noun it describes, so "the everliving word of God" is _abstract_. Pagan gods were classed as _divine_. The two copies of the Sonnets dedication were classed _unclear_, because their referent is what the study asks about.
+
+== Files ==
+
+- matches.tsv: every match, with forty words of context either side.
+- sample-order.txt: the seeded order of classification.
+- classifications.tsv: the class of each of the 417 matches classified, with a note where the decision needed one.
+- chart.csv: the counts plotted above, produced by summarise.janet.
