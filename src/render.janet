@@ -102,6 +102,8 @@
   (push out "<h1>&sect;" (a :n) ". " (inline corpus (a :title)) "</h1>\n")
   (when (= "retracted" (a :status))
     (push out "<div class=\"banner\"><p><b>Retracted.</b> " (inline corpus (a :retracted)) "</p></div>\n"))
+  (when (a :authors)
+    (push out "<p class=\"meta\">Written by: " (esc (a :authors)) "</p>\n"))
   (when (a :strength)
     (push out "<p class=\"meta\">Strength: <a class=\"strength\" href=\"index.html#strength\">"
           (esc (a :strength)) "</a></p>\n"))

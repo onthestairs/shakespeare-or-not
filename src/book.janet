@@ -87,6 +87,8 @@
         (when (= "retracted" (a :status))
           (push out "#block(stroke: 1pt, inset: 6pt, width: 100%)[*Retracted.* "
                        (inline corpus (a :retracted)) "]\n\n"))
+        (when (a :authors)
+          (push out "#text(size: 8.5pt)[Written by: " (esc (a :authors)) "]\n\n"))
         (when (a :strength)
           (push out "#text(size: 8.5pt)[Strength: " (esc (a :strength)) "]\n\n"))
         (unless (empty? (a :advanced-by))

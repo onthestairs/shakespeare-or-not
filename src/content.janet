@@ -40,6 +40,7 @@
     :category (h :category)
     :status (h :status)
     :strength (h :strength)
+    :authors (h :authors)
     :retracted (h :retracted)
     :related (map scan-number (comma-list (h :related)))
     :advanced-by (comma-list (h :advanced-by))

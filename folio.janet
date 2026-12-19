@@ -130,6 +130,7 @@
                      "Category: \n"
                      "Status: standing\n"
                      "Strength: \n"
+                     "Authors: \n"
                      "Related: \n"
                      "Advanced-By: \n"
                      "\n"
