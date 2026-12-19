@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 37
+Sequence: 4
+Date: 2026-12-19T01:44:36Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:75d15b05c239d89a70f8a8237273c6067df09356cd5bee482d08e97fdbfd5213
+
+--- a/arguments/037.txt
++++ b/arguments/037.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-Advice from a father to a departing son was a stock literary form, from Isocrates' _To Demonicus_ to the counsel of Eubulus in John Lyly's _Euphues_ (1578). Polonius's precepts resemble the commonplace tradition at least as much as Burghley's, which were not printed until 1617 [shapiro2010].
++Advice from a father to a departing son was a stock literary form, from Isocrates' _To Demonicus_ to the counsel of Eubulus in John Lyly's _Euphues_ (1578). Polonius's precepts resemble the commonplace tradition at least as much as Burghley's, which were not printed until the 1610s (the earliest documented edition is of 1618) [shapiro2010].
+ 
+ The name Corambis is at least as plausibly derived from the proverbial _crambe repetita_ ("cabbage served up again", meaning tedious repetition), which suits the character. Parallels between a play and a life can be found for any candidate, and resemblances of this kind cannot establish authorship. That is all the more so because Burghley's household and manner were matters of common gossip [mccrea2005; nelson2003].
