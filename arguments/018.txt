@@ -3,6 +3,7 @@ Title: The plays display a trained lawyer's knowledge of English law
 Category: Learning in the Works
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 20
 Advanced-By: greenwood1908, sac2007
 
