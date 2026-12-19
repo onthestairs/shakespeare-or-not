@@ -3,6 +3,7 @@ Title: The verses marked in Oxford's Geneva Bible correspond to the biblical all
 Category: The Case for Oxford
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 37
 Advanced-By: stritmatter2001, anderson2005
 
