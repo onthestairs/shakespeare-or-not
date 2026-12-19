@@ -2,6 +2,7 @@ Argument: 25
 Title: No document before 1623 identifies the author with the man from Stratford
 Category: Contemporary Testimony
 Status: standing
+Strength: weak
 Related: 3, 10, 11, 24, 30
 Advanced-By: price2001, ogburn1984, sac2007
 
