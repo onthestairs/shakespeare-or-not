@@ -67,7 +67,7 @@ Predictions:
 
 - P1 holds: 72% of occurrences have a divine referent.
 - P2 holds: one occurrence in 400 has a living person as referent.
-- P3 holds: of eight human referents, seven are dead. The share that is living is 12.5% (95% CI 2.2–47.1%), short of the quarter that the third interpretation rule asks for. Eight is a small number, and the interval is wide.
+- P3 holds: of eight human referents, seven are dead. As registered, this favours the Oxfordian reading of the dedication. The share that is living is 12.5% (95% CI 2.2–47.1%), short of the quarter that the third interpretation rule asks for. Eight is a small number, and the interval is wide.
 
 Occurrences describing a poet or writer, or his work, apart from the dedication itself:
 
@@ -87,6 +87,10 @@ Under the interpretation fixed in advance, P1 holds, so §34 stays _weak_. The t
 - _Corpus source._ The Visualizing English Print plain-text release named above was no longer available (its address returned 404). We used the same Phase I texts as TEI XML from the Oxford University Research Archive. The SHA-256 of each archive is in research/eebo-tcp1.sha256, and research/fetch-eebo-tcp1.nu downloads and checks them. A text's date is the first year in the date of its source description, i.e. of the printed book.
 - _Words split at line ends._ The transcriptions mark a word broken at a line end with "∣" (as in "euer∣liuing"). The registered pattern does not match these. A separate search found 75 such forms in texts dated 1550–1650, about 9% of the total. They were not added to the sample.
 - _Adverbial and false matches._ Besides "for ever living", we treated as adverbial the cases where "ever" means "at any time" or "always" and qualifies the verb ("than euer liuing man did", "he euer liuing to make intercession"). False matches are fragments of "whosoever" and similar words broken across lines ("whatso- euer liuing"). Both kinds are listed in classifications.tsv.
+- _After review._ On 19 December 2026, after the report, a review by another model (Claude Fable 5.1) raised the points below. The earlier text is in the repository's history.
+  - Some occurrences classed _unclear_ have dead people as referents on an ordinary reading: "the land of the euer-liuing" (A06447), the "blessed Inhabitants" of heaven (A29239) and the "euerliuing sonnes of God", the resurrected faithful (A11074). Classed so, the dead would number about ten. The classifications have not been changed, and no rule's outcome depends on them.
+  - For uses with a human noun, as "poet" is, the sample favours the dead, not God. The divine share is over all head nouns. §34 has been corrected so that it no longer says a reader would most naturally have thought of God.
+  - _Order of commits._ The registered procedure commits the results before the report. Here matches.tsv, sample-order.txt and classifications.tsv were first committed together with the report. sample.janet was committed with a fix to the extractor, which had therefore already been run.
 - _Rules made during classification._ An epithet describing something of God's (his word, his Son's virtue) was classed by the noun it describes, so "the everliving word of God" is _abstract_. Pagan gods were classed as _divine_. The two copies of the Sonnets dedication were classed _unclear_, because their referent is what the study asks about.
 
 == Files ==
