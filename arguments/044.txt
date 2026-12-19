@@ -3,6 +3,7 @@ Title: The Northumberland Manuscript links Bacon's papers with Shakespeare's pla
 Category: The Case for Bacon
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 42, 43
 Advanced-By: durninglawrence1910
 
