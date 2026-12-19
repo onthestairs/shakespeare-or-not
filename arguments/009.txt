@@ -3,6 +3,7 @@ Title: No record explains how a glover's son acquired his learning during the "l
 Category: The Documentary Record
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 12
 Advanced-By: twain1909, greenwood1908
 
