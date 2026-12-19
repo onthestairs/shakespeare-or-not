@@ -2,7 +2,7 @@ Argument: 33
 Title: The dedications to Southampton are too intimate for a commoner to have written
 Category: The Poems and Sonnets
 Status: standing
-Strength: weak
+Strength: negligible
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 20, 32
 Advanced-By: ogburn1984, anderson2005
@@ -16,5 +16,15 @@ Oxfordians argue that no actor from Stratford could address a young earl with su
 == Refutation ==
 
 Dedications to noble patrons by commoner writers were normal, and their language was conventionally effusive. Thomas Nashe, the son of a clergyman, dedicated _The Unfortunate Traveller_ (1594) to the same earl. The warmth of the _Lucrece_ dedication compared with the first is just what one would expect if the first had been well received [schoenbaum1977].
+
+Our own pre-registered count bears this out. We drew, in a random order fixed in advance, dedications to peers in the books of 1585–1605 in EEBO-TCP Phase I, and read 150 by writers who were not peers. In 59 of them, two in five, the writer professes love or affection for the patron, or gives the patron himself and all he has or will write. Such professions came from poets, playwrights, musicians, clergy, soldiers and tradesmen:
+
+- Richard Barnfield, to the Earl of Derby (1595): "howsoeuer it is, yours it is; and I my selfe am yours".
+- John Farmer, a musician, to the Earl of Oxford (1591): "all that is in me is dedicated to your Lordships seruice".
+- Michael Drayton, to the Countess of Bedford (1596): "the least part of my loue ... I liue onely dedicated to your seruice".
+
+chart: dedications
+
+Many of these professions rest on a subscription such as "your Honours most affectionate" or "most humbly devoted". Counting only those that use the word love itself, or that give the writer's self or all his work in so many words, the share is still nearly one in five. Southampton received such dedications from other writers too. Florio's _Worlde of Wordes_ (1598) vows him "the yeeres I haue to liue", and Nashe pleads his "deuoted minde". The _Lucrece_ dedication is among the warmest, but it is not alone, and nothing in it required its author to be a peer. The full method and every coding decision are given with the study.
 
 Tradition records a reward. Nicholas Rowe, drawing on information passed down from Sir William Davenant, reported in 1709 that Southampton once gave Shakespeare £1,000 "to enable him to go through with a purchase which he heard he had a mind to" [rowe1709]. The sum is surely exaggerated, but the story shows that the patronage was remembered.
