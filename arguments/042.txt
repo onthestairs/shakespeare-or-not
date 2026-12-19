@@ -3,6 +3,7 @@ Title: Donnelly's cipher in the First Folio reveals Bacon as the author
 Category: The Case for Bacon
 Status: standing
 Strength: negligible
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 43, 44
 Advanced-By: donnelly1888
 
