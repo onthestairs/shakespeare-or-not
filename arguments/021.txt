@@ -1,0 +1,13 @@
+Argument: 21
+Title: The size of the author's vocabulary implies an exceptional education
+Category: Learning in the Works
+Status: standing
+Related: 16
+
+It is frequently stated that Shakespeare's works use a vocabulary of some 17,000 to 29,000 different words, far more than any contemporary, and that he coined well over a thousand words recorded first in his works. In authorship debates these figures are often taken to show a breadth of learning that a provincial grammar-school boy could not have acquired [craig2011].
+
+== Refutation ==
+
+Hugh Craig's statistical study shows that, when samples of equal size are compared, Shakespeare's rate of using new words is not exceptional among the dramatists of his time. The large total vocabulary reflects mainly the large size of the surviving canon [craig2011].
+
+The number of "first uses" is inflated because the _Oxford English Dictionary_ was compiled with a heavy bias towards reading Shakespeare, so that words in general use are often first recorded in his works. In any case, a large vocabulary is evidence of a fluent and wide-reading writer, which is not in dispute. It says nothing about which person that writer was.
