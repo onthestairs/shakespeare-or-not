@@ -1,0 +1,14 @@
+Argument: 22
+Title: Hamlet shows knowledge of the Danish court that points to Oxford's circle
+Category: Learning in the Works
+Status: standing
+Related: 19, 37
+Advanced-By: anderson2005, ogburn1984
+
+_Hamlet_ shows familiarity with the Danish court at Elsinore (Helsingør, the castle of Kronborg). This includes the custom of firing cannon when the king drinks a health ("the King doth wake tonight and takes his rouse"), and the names Rosencrantz and Guildenstern, both of noble Danish families. Oxfordians point out that Peregrine Bertie, Lord Willoughby, Oxford's brother-in-law, led an embassy to Elsinore in 1582 and met members of both families. They argue that the author obtained this knowledge through Oxford's family connections [anderson2005; ogburn1984].
+
+== Refutation ==
+
+The knowledge was available much closer to Shakespeare. English players performed at the Danish court at Elsinore in the 1580s. Among them were William Kemp (1586), and George Bryan and Thomas Pope (1586–87), who later became Shakespeare's fellow members of the Lord Chamberlain's Men [chambers1923, vol. 2].
+
+The Danish drinking custom was proverbial in England. Rosencrantz and Guildenstern were common names among Danish nobles and among Danish students at foreign universities, so any traveller to Denmark could have reported them.
