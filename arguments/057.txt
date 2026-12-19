@@ -1,0 +1,16 @@
+Argument: 57
+Title: John Davies called Shakespeare "our English Terence", and Terence was said to be a front for noblemen
+Category: Contemporary Testimony
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 26, 46, 51
+Advanced-By: nir2023b, nir2023c, ogburn1984
+
+In _The Scourge of Folly_ (1610), John Davies of Hereford addressed an epigram "To our English Terence, Mr. Will. Shake-speare" [davies1610; chambers1930, vol. 2]. The Roman comic dramatist Terence was a freed slave from Africa, and in his own lifetime he was accused of passing off as his own plays written with the help of noble friends, Scipio and Laelius. His prologues answer the charge without denying it, and the story was told in Suetonius's life of Terence, which was printed with his plays in Renaissance editions. Oxfordians argue that Davies chose the comparison as a knowing hint: Shakespeare, like Terence, was the public face of a nobleman's plays [nir2023b; nir2023c; ogburn1984].
+
+== Refutation ==
+
+Terence was the model of comedy in every Elizabethan grammar school, read and acted by schoolboys, so "our English Terence" is a natural compliment to a writer of comedies (#12).
+
+The epigram itself is addressed to an actor. It begins "Some say (good Will) which I, in sport, do sing, / Had'st thou not plaid some Kingly parts in sport, / Thou hadst bin a companion for a King" [chambers1930, vol. 2]. Davies's "English Terence" is the player who acted kings on the stage, and he is praised for his "raigning Wit". If Davies meant that the player was only a front, the joke is concealed so well that it cannot be told from a straightforward tribute to a player who was also a writer, which is how the epigram has normally been read.
