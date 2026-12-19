@@ -3,6 +3,7 @@ Title: No manuscript of any play or poem survives in Shakespeare's hand
 Category: The Documentary Record
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 2, 3, 7
 Advanced-By: twain1909, greenwood1908, price2001
 
