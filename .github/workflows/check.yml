@@ -1,0 +1,27 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: hustcer/setup-nu@v3
+        with:
+          version: "0.117.0"
+      # Verify the hash chain and replay every patch with GNU patch, and
+      # require the previously published ledger to be a prefix of this one.
+      - name: Verify patch history
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = pull_request ]; then
+            against="origin/${{ github.base_ref }}"
+          elif [ -n "${{ github.event.before }}" ] && ! [[ "${{ github.event.before }}" =~ ^0+$ ]]; then
+            against="${{ github.event.before }}"
+          fi
+          nu check.nu ${against:+--against "$against"}

@@ -1,0 +1,13 @@
+# Netlify has no Janet, so build it from source (about a minute), then refuse
+# to deploy unless the patch history verifies.
+[build]
+  publish = "_site"
+  command = """
+    curl -sL https://github.com/janet-lang/janet/archive/refs/tags/v${JANET_VERSION}.tar.gz | tar xz && \
+    make -s -C janet-${JANET_VERSION} -j4 && \
+    ./janet-${JANET_VERSION}/build/janet folio.janet check && \
+    ./janet-${JANET_VERSION}/build/janet folio.janet build
+  """
+
+[build.environment]
+  JANET_VERSION = "1.41.2"
