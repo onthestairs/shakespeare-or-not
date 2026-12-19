@@ -3,7 +3,7 @@
 # and an optional research/<id>/chart.csv of "label,value" rows. Figures for
 # the study page are in research/<id>/figures/: <name>.svg, drawn by hand, or
 # <name>.<kind>.csv, drawn by figure-svg below, where kind is grid, strips,
-# histogram, tree, scatter or lines. STUDY.txt places each with a line "figure: <name> | <caption>".
+# histogram, tree or lines. STUDY.txt places each with a line "figure: <name> | <caption>".
 
 (import ./text)
 
@@ -22,7 +22,7 @@
       (array/push rows [(string/trim (string/slice line 0 j)) v])))
   rows)
 
-(def figure-kinds ["grid" "strips" "histogram" "tree" "scatter" "lines"])
+(def figure-kinds ["grid" "strips" "histogram" "tree" "lines"])
 
 (defn- parse-table
   "Header and rows of a CSV file whose fields contain no commas or quotes."
@@ -308,38 +308,6 @@
     "open" (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"4\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/>\n" x y)
     (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3\" fill=\"#aaa\"/>\n" x y)))
 
-(defn- svg-scatter
-  "Rows x,y,marker,label: points on equal scales in a plain frame, with no
-  axes, since the coordinates have no units. Marker is filled, open, square
-  or grey; a label is written beside its point. A row with empty x and y is
-  a legend entry."
-  [{:rows rows}]
-  (def legend (seq [[x y k l] :in rows :when (empty? x)] [k l]))
-  (def pts (seq [[x y k l] :in rows :unless (empty? x)] [(scan-number x) (scan-number y) k l]))
-  (def xs (map first pts))
-  (def ys (map |($ 1) pts))
-  (def span (max (- (max ;xs) (min ;xs)) (- (max ;ys) (min ;ys))))
-  (def side 520)
-  (def pad 20)
-  (def top (+ 10 (* 20 (length legend))))
-  (defn px [x] (+ pad (* side (/ (- x (min ;xs)) span))))
-  (defn py [y] (+ top pad (* side (/ (- (max ;ys) y) span))))
-  (def width (+ side (* 2 pad) 110))
-  (def height (+ top (* side (/ (- (max ;ys) (min ;ys)) span)) (* 2 pad)))
-  (def out @"")
-  (buffer/push out (svg-open width height))
-  (eachp [i [k l]] legend
-    (buffer/push out (marker k 8 (+ 10 (* 20 i))) (string/format "<text x=\"20\" y=\"%d\" font-size=\"13\">%s</text>\n" (+ 15 (* 20 i)) (esc l))))
-  (buffer/push out (string/format "<rect x=\"0.5\" y=\"%d\" width=\"%g\" height=\"%g\" fill=\"none\" stroke=\"#000\"/>\n" top (- width 1) (- height top 1)))
-  # Grey first, so the marked points are drawn on top.
-  (each [x y k _] (sort-by |(if (= "grey" ($ 2)) 0 1) (array ;pts))
-    (buffer/push out (marker k (px x) (py y))))
-  (each [x y _ l] pts
-    (unless (empty? l)
-      (buffer/push out (string/format "<text x=\"%g\" y=\"%g\" font-size=\"12\">%s</text>\n" (+ (px x) 7) (+ (py y) 4) (esc l)))))
-  (buffer/push out "</svg>\n")
-  (string out))
-
 (defn- svg-lines
   "Rows x,series,y: one line per series over the x values in order, evenly
   spaced, with a different marker and dash for each series and a legend.
@@ -398,5 +366,4 @@
     "strips" (svg-strips fig)
     "histogram" (svg-histogram fig)
     "tree" (svg-tree fig)
-    "scatter" (svg-scatter fig)
     "lines" (svg-lines fig)))

@@ -1,14 +1,12 @@
 # Recompute the distances between the main-set plays at the primary setting,
-# as analyse.janet computes them, and write the data for two figures. Added
-# after the result was reported. Before writing anything it checks that every
+# as analyse.janet computes them, and write the data for the tree of
+# dramatists. Added after the result was reported. Before writing anything it checks that every
 # play's nearest neighbour agrees with results/nn.tsv.
 #
 # Writes, in figures/:
 #   authors-tree.tree.csv  the 30 dramatists clustered by the mean distance
 #                          between their plays (average linkage), with the
 #                          mean distance among each dramatist's own plays
-#   plays-map.scatter.csv  the first two principal components of the plays'
-#                          z-score vectors
 #
 #   janet research/stylometry/distances.janet   (from the project root)
 
@@ -16,12 +14,6 @@
 
 (def dir "research/stylometry")
 (def n 500)
-(def sh "Shakespeare")
-
-# Plays labelled on the map: Marlowe's five, and Shakespeare's one miss.
-(def labelled
-  {"A07004" "Tamburlaine" "A07018" "Edward II" "A07009" "Doctor Faustus"
-   "A07003" "Massacre at Paris" "A06991" "Jew of Malta" "A11954#11" "The Shrew"})
 
 (defn- words-of
   "Lower-cased words of a coded text, as analyse.janet reads them."
@@ -36,22 +28,6 @@
   (var s 0)
   (for i 0 (length a) (+= s (* (a i) (b i))))
   s)
-
-(defn- top-eigen
-  "The largest eigenvalue and its eigenvector of the symmetric matrix m, by
-  power iteration from a fixed start."
-  [m]
-  (def k (length m))
-  (var v (seq [i :range [0 k]] (+ 1 (/ i k))))
-  (var value 0)
-  (repeat 1000
-    (def w (seq [row :in m] (dot row v)))
-    (def len (math/sqrt (dot w w)))
-    (set value len)
-    (set v (map |(/ $ len) w)))
-  # Fix the sign so that the largest entry is positive.
-  (def big (reduce (fn [a x] (if (> (math/abs x) (math/abs a)) x a)) 0 v))
-  [value (if (< big 0) (map - v) v)])
 
 (defn main [& _]
   (def key (tabseq [r :in (ev/read-tsv (string dir "/key.tsv"))] (r :code) r))
@@ -118,26 +94,4 @@
   (spit (string dir "/figures/authors-tree.tree.csv")
         (string "Node,Left,Right,Mean distance (cosine Delta)\n"
                 (string/join (map |(string/join $ ",") rows) "\n") "\n"))
-
-  # The map: principal components of the centred unit vectors, from the
-  # matrix of their inner products.
-  (def cmeans (seq [k :range [0 n]] (/ (sum (seq [v :in vecs] (v k))) m)))
-  (def centred (seq [v :in vecs] (seq [k :range [0 n]] (- (v k) (cmeans k)))))
-  (def gram (seq [a :in centred] (seq [b :in centred] (dot a b))))
-  (def trace (sum (seq [i :range [0 m]] ((gram i) i))))
-  (def [l1 v1] (top-eigen gram))
-  (def deflated (seq [i :range [0 m]] (seq [j :range [0 m]] (- ((gram i) j) (* l1 (v1 i) (v1 j))))))
-  (def [l2 v2] (top-eigen deflated))
-  (def share (* 100 (/ (+ l1 l2) trace)))
-  (def points
-    (seq [[i c] :pairs main-codes]
-      (def a (author c))
-      (def unit ((key c) :unit))
-      [(string/format "%.4f" (* (v1 i) (math/sqrt l1))) (string/format "%.4f" (* (v2 i) (math/sqrt l2)))
-       (cond (= a sh) "filled" (= a "Marlowe") "square" "grey")
-       (get labelled unit "")]))
-  (spit (string dir "/figures/plays-map.scatter.csv")
-        (string "x,y,marker,label\n"
-                ",,filled,Shakespeare\n,,square,Marlowe\n,,grey,Other dramatists\n"
-                (string/join (map |(string/join $ ",") points) "\n") "\n"))
-  (print (string/format "first two components hold %.1f%% of the variance; wrote %s/figures" share dir)))
+  (print "wrote " dir "/figures/authors-tree.tree.csv"))
