@@ -469,3 +469,127 @@ Author: L. F. Salzman, ed.
 Title: A History of the County of Warwick, vol. 6: Knightlow Hundred
 Published: Victoria County History. London, 1951
 Note: Bilton, pp. 30–35.
+
+Key: nir2023a
+Short: Nir 2023a
+Author: Phoebe Nir
+Title: How to Debate a Stratfordian! Edward de Vere vs. Will of Stratford as the True William Shakespeare [part 1]
+Published: Video, YouTube (Phoebe_DeVere), 6 January 2023
+URL: https://www.youtube.com/watch?v=XjG57lLSblU
+
+Key: nir2023b
+Short: Nir 2023b
+Author: Phoebe Nir
+Title: Shakespeare: Pseudonym?
+Published: Video, YouTube (Phoebe_DeVere), 24 January 2023
+URL: https://www.youtube.com/watch?v=bwRwio6o89U
+
+Key: nir2023c
+Short: Nir 2023c
+Author: Phoebe Nir
+Title: How to Debate a Stratfordian! Edward de Vere vs. Will of Stratford as the True William Shakespeare [part 2]
+Published: Video, YouTube (Phoebe_DeVere), 21 April 2023
+URL: https://www.youtube.com/watch?v=MbzpdeXsJ3o
+
+Key: nir2025
+Short: Nir 2025
+Author: Phoebe Nir
+Title: Shakespeare and Russia?! Stanford Lecturer Dr. Rima Greenhill on Queen Elizabeth & Ivan the Terrible
+Published: Video interview, YouTube (Phoebe_DeVere), 3 December 2025
+URL: https://www.youtube.com/watch?v=KDPZNUakYVo
+
+Key: nir2026
+Short: Nir 2026
+Author: Phoebe Nir
+Title: Edward de Vere: The Man Who Was Shakespeare (Episode 1)
+Published: Video documentary, YouTube (Phoebe_DeVere), 4 July 2026
+URL: https://www.youtube.com/watch?v=ViVQKijCCpk
+
+Key: hall1598
+Short: Hall 1597–98
+Author: Joseph Hall
+Title: Virgidemiarum, Sixe Bookes
+Published: London, 1597 (books 1–3) and 1598 (books 4–6). Quoted from the editions of 1602 and 1599 in EEBO-TCP (A71323, A71324)
+
+Key: marston1598
+Short: Marston 1598
+Author: John Marston
+Title: The Metamorphosis of Pigmalions Image. And Certaine Satyres
+Published: London: for Edmond Matts, 1598. EEBO-TCP A07075
+
+Key: davies1610
+Short: Davies 1610
+Author: John Davies of Hereford
+Title: The Scourge of Folly
+Published: London: by E. A. for Richard Redmer, [1610]
+
+Key: cardanus1573
+Short: Cardanus Comforte 1573
+Author: Girolamo Cardano, trans. Thomas Bedingfield
+Title: Cardanus Comforte Translated into Englishe. And Published by Commaundement of the Right Honourable the Earle of Oxenford
+Published: London: Thomas Marshe, 1573. EEBO-TCP A17947
+
+Key: craig1934
+Short: Craig 1934
+Author: Hardin Craig
+Title: Hamlet's Book
+In: Huntington Library Bulletin 6
+Published: 1934
+
+Key: barber2016
+Short: Barber 2016
+Author: Rosalind Barber
+Title: Shakespeare and Warwickshire Dialect
+In: Journal of Early Modern Studies 5
+Published: 2016
+URL: https://research.gold.ac.uk/id/eprint/16936
+
+Key: greenhill2023
+Short: Greenhill 2023
+Author: Rima Greenhill
+Title: Shakespeare, Elizabeth and Ivan: The Role of English-Russian Relations in Love's Labours Lost
+Published: Jefferson, NC: McFarland, 2023
+
+Key: hakluyt1598
+Short: Hakluyt 1598–1600
+Author: Richard Hakluyt
+Title: The Principal Navigations, Voyages, Traffiques and Discoveries of the English Nation
+Published: 3 vols. London: George Bishop, Ralph Newberie and Robert Barker, 1598–1600. EEBO-TCP A02495
+
+Key: woudhuysen1998
+Short: Woudhuysen 1998
+Author: H. R. Woudhuysen, ed.
+Title: Love's Labour's Lost (The Arden Shakespeare, Third Series)
+Published: Walton-on-Thames: Thomas Nelson, 1998
+
+Key: clare1990
+Short: Clare 1990
+Author: Janet Clare
+Title: 'Art Made Tongue-Tied by Authority': Elizabethan and Jacobean Dramatic Censorship
+Published: Manchester: Manchester University Press, 1990
+
+Key: dutton1991
+Short: Dutton 1991
+Author: Richard Dutton
+Title: Mastering the Revels: The Regulation and Censorship of English Renaissance Drama
+Published: Basingstoke: Macmillan, 1991
+
+Key: stritmatter2007
+Short: Stritmatter and Kositsky 2007
+Author: Roger Stritmatter and Lynne Kositsky
+Title: Shakespeare and the Voyagers Revisited
+In: Review of English Studies 58
+Published: 2007
+
+Key: reedy2010
+Short: Reedy 2010
+Author: Tom Reedy
+Title: Dating William Strachey's "A True Repertory of the Wracke and Redemption of Sir Thomas Gates": A Comparative Textual Study
+In: Review of English Studies 61
+Published: 2010
+
+Key: vasari1568
+Short: Vasari 1568
+Author: Giorgio Vasari
+Title: Le Vite de' più eccellenti pittori, scultori, e architettori
+Published: 2nd ed. Florence: Giunti, 1568
