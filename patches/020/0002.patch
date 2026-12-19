@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 20
+Sequence: 2
+Date: 2026-12-19T01:33:13Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:3d3e12a4fb40b0b09441f7f9490568886bdd2ead1643f029c393aba77715062b
+
+--- a/arguments/020.txt
++++ b/arguments/020.txt
+@@ -2,6 +2,7 @@
+ Title: The author knew the manners and pastimes of the court and aristocracy from the inside
+ Category: Learning in the Works
+ Status: standing
++Strength: weak
+ Related: 18, 33
+ Advanced-By: looney1920, ogburn1984
+ 

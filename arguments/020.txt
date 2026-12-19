@@ -2,6 +2,7 @@ Argument: 20
 Title: The author knew the manners and pastimes of the court and aristocracy from the inside
 Category: Learning in the Works
 Status: standing
+Strength: weak
 Related: 18, 33
 Advanced-By: looney1920, ogburn1984
 
