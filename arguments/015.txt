@@ -3,6 +3,7 @@ Title: Ben Jonson said Shakespeare had "small Latine, and lesse Greeke", yet the
 Category: Education and Family
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 12, 16
 Advanced-By: greenwood1908, ogburn1984
 
