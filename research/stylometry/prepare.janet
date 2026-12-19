@@ -41,9 +41,13 @@
   (if (nil? n)
     body
     (do
-      (def starts (string/find-all "<DIV1 TYPE=\"play\"" body))
-      (def i (or (get starts (- (scan-number n) 1)) (errorf "%s: no play %s in the volume" u n)))
-      (string/slice body i (or (string/find "<DIV1 " body (+ i 1)) (length body))))))
+      # Plays are numbered among the divisions marked as plays that contain
+      # speeches: a volume may begin with an empty one for its general title.
+      (def divs (seq [i :in (string/find-all "<DIV1 TYPE=\"play\"" body)
+                      :let [d (string/slice body i (or (string/find "<DIV1 " body (+ i 1)) (length body)))]
+                      :when (string/find "<SP>" d)]
+                  d))
+      (or (get divs (- (scan-number n) 1)) (errorf "%s: no play %s in the volume" u n)))))
 
 (defn- speeches
   "The contents of every <SP> element in s."
