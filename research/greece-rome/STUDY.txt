@@ -1,7 +1,8 @@
 Study: greece-rome
 Title: Was it common to praise a modern writer by setting him against Greece and Rome?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 49
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -75,3 +76,61 @@ Measures:
 - For P2, the texts with Seneca's phrase.
 
 The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every match read is published with its code and context. The search finds only Greece and Rome named within twelve words of each other. Praise in other words, such as "the Greeks and Latins", "Homer and Virgil", or "Athens and Rome", is missed. Phase I holds only part of what was printed. These limitations make _W_ lower than a full count, so they work against the predictions.
+
+== Result ==
+
+The search read 10,556 texts and found 418 matches, all in texts not identified as Jonson's. That is fewer than 1,200, so all were read. Every match is in matches.tsv, with its context, and every code is in codes.tsv.
+
+Most matches have nothing to do with praise of writers. They are histories of Greece and Rome, church controversy over the Greek and Roman churches, chronologies, and lists of empires. Five passages praise a modern writer by setting him against Greece and Rome:
+
+- Robert Dallington, _The View of France_ (1604), on the best authors of each tongue: "as Tuscaine hath a Dante and a Petrarch, Greece an Isocrates and a Demosthenes, Rome a Cicero and a Caesar, we a Sydney and a Chaucer: so, France hath a Bertas and a Romsart". This counts Sidney, Du Bartas and Ronsard. Dante, Petrarch and Chaucer were not active after 1400, as the method requires.
+- Jonson's poem in the First Folio (1623), on Shakespeare: "the comparison Of all, that insolent Greece, or haughtie Rome sent forth". It is by Jonson and of Shakespeare, so it is not counted.
+- John Ford's commendatory poem in Webster's _The Duchess of Malfi_ (1623), printed the same year as the Folio: "Crowne Hi[m] a Poet, whom no Rome, nor Greece, Transcend in all their's, for a Master peece".
+- Selvaggi's distich on Milton, in Milton's _Poems_ (1645): "Graecia Maeonidem, jactet sibi Roma Maronem, Anglia Miltonum jactat utrique parem" (Greece boasts Homer, Rome Virgil; England boasts Milton, equal to both).
+- John Hall's dedication of his _Emblems_ (1648) to Thomas Stanley: "no glory that Greece or Rome, or their Successors can boast, which his matchlesse Genius hath not made his own".
+
+_W_ is therefore 6: Sidney, Du Bartas, Ronsard, Webster, Milton and Stanley. They are plotted by decade under Data, below.
+
+Five further passages were judged _other_, and are marked borderline in codes.tsv:
+
+- Luther's pen set against "fictious Greece" (1643);
+- Ronsard, who "robs Rome and Greece" of their art (Sylvester's Du Bartas, 1611);
+- the "happy wits" of France, as a group, "as Egypt, Greece and Rome (At least) haue equall'd" (the same);
+- Camden and Speed, set beside Homer and Virgil as their country's chroniclers (Gray, 1649);
+- verses in Mercator's _Atlas_ (1635) whose subject is unclear.
+
+Rulers and noblemen praised for their languages in the same formula, such as Queen Elizabeth and Sir Horatio Palavicino, were coded _other_, as the method directs.
+
+No text by Jonson in Phase I names Greece and Rome within twelve words of each other. _Discoveries_, with the passage on Bacon, was printed in Jonson's _Workes_ of 1640–41, which are not in Phase I.
+
+Seneca's phrase. "Insolent" stands within three words of Greece in one text dated 1640 or earlier: the First Folio, in Jonson's poem.
+
+Predictions:
+
+- P1 holds: _W_ is 6.
+- P2 fails: "insolent Greece" was found only in Jonson's own poem.
+
+== Interpretation ==
+
+_W_ is 6, which is 5 or more. Under the table fixed in advance, §49 is lowered to _negligible_.
+
+The decision rests on Dallington's single sentence, which supplies three of the six writers. Without it, _W_ would be 3, and §49 would stay at _weak_. Counted by passages, rather than by writers, the praise was given four times by writers other than Jonson in 418 matches. So the formula was not frequent. What the study shows is that it was not unique. Other writers paid the same tribute to other writers, in the same terms.
+
+The nearest case to Jonson's is John Ford's. In 1623, the year of the Folio, a commendatory poem printed with a play crowned its author "a Poet, whom no Rome, nor Greece, Transcend". Selvaggi's distich on Milton is the same comparison in its plainest form. Jonson's use of the comparison for Shakespeare and for Bacon tells us that he admired both. It does not tell us that they were one man, any more than Ford's and Selvaggi's make Webster or Milton into Bacon.
+
+P2 failed. "Insolent Greece" itself, Seneca's phrase, was not found in English before Jonson in this corpus. So the particular adjective may be Jonson's own borrowing from Seneca, used twice. That is consistent with the refutation's account of _Discoveries_ as a commonplace book drawing on classical sources. It does not show that the phrase was current.
+
+== Departures and decisions after registration ==
+
+- _Test run._ Before the search, extract.janet was run on a one-file test corpus written by the analyst, to check the matching. Its output was deleted before the real run.
+- _Writers before 1400._ Dallington names Dante, Petrarch and Chaucer with Sidney. The method counts only writers active after 1400, so they were not counted. Chaucer died in 1400.
+- _Texts and their authors._ Jonson's Folio poem is in a text whose author is given as Shakespeare, so it was not flagged as Jonson's by the search. It was coded as Jonson's and not counted. Selvaggi's distich is in a book by Milton. It was counted, because the praise is Selvaggi's and the book is not Jonson's.
+- _Attribution._ The poem in _The Duchess of Malfi_ is unsigned in the context recorded. The analyst attributes it to John Ford from the printed book, in which it is signed. The attribution does not affect _W_.
+- _Chart._ The chart's decades were chosen after the result. The last bar runs from 1640 to 1650, the end of the range searched.
+
+== Files ==
+
+- extract.janet: searches the corpus and writes matches.tsv and insolent.tsv, with forty words of context either side.
+- sample.janet: writes sample-order.txt, the seeded order of the matches. Since there were fewer than 1,200 matches, all were read.
+- codes.tsv: the code on every match, with the writer praised and the praising author, or a note on borderline cases.
+- chart.csv: the writers plotted under Data, produced by summarise.janet.
