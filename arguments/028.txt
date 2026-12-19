@@ -1,0 +1,14 @@
+Argument: 28
+Title: The Stratford man spelled his name "Shakspere", unlike the author "Shakespeare"
+Category: The Name
+Status: standing
+Related: 2, 27
+Advanced-By: greenwood1908, ogburn1984
+
+The Stratford records most often spell the name in forms such as "Shakspere", "Shaxpere" or "Shackspeare", which suggest a short first vowel ("Shack-sper"). The printed works almost always use "Shakespeare". Some anti-Stratfordians, notably Ogburn, write "Shakspere" when referring to the man from Stratford and "Shakespeare" for the author, arguing that they were different persons, or that the author's name was a pseudonym that happened to resemble a real man's name [greenwood1908; ogburn1984].
+
+== Refutation ==
+
+Spelling of surnames, including in legal and parish documents, was unstable throughout the period. Dozens of variant spellings of Shakespeare's name are recorded, many of them by clerks in Stratford and London, and the same document may spell it more than one way [chambers1930, vol. 2; schoenbaum1991]. Other writers' names show similar variation, as with Marlowe, recorded as Marley, Marlin and Morley.
+
+Printed books tended towards a standard form, and the standard printed form was "Shakespeare". The London official records of the actor use a variety of forms as well. The Revels Accounts for 1604–05 call the playwright "Shaxberd", and the King's Men patent of 1603 reads "William Shakespeare" [chambers1930, vol. 2]. The spellings do not divide into two people.
