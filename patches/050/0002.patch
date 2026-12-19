@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 50
+Sequence: 2
+Date: 2026-12-19T01:44:38Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:9948e787fec5508132d1c63b3e97887577cdea986ff852cce5e66e1ce6758d58
+
+--- a/arguments/050.txt
++++ b/arguments/050.txt
+@@ -15,6 +15,6 @@
+ 
+ == Refutation ==
+ 
+-The postscript says the wit is someone Matthew "knew" abroad, "of this side of the sea", and who has Bacon's surname. It is not Bacon himself, whom Matthew would hardly describe to his face as a third person. The man has been identified as an English Jesuit on the Continent, Thomas Southwell, whose family name was Bacon. Matthew, a Catholic convert living abroad, was in a position to know him [schoenbaum1991].
++The postscript says the wit is someone Matthew "knew" abroad, "of this side of the sea", and who has Bacon's surname. It is not Bacon himself, whom Matthew would hardly describe to his face as a third person. The man has been identified as an English Jesuit on the Continent, Thomas Southwell, whose family name was Bacon. The _Dictionary of National Biography_ dates the letter after January 1621, makes this identification, and calls the Baconian reading a "tortured" one. Matthew, a Catholic convert living abroad, was in a position to know Southwell [dnb1898].
+ 
+ Read in the plain sense, the postscript is a compliment to Bacon by way of a namesake. It does not mention plays, poems or Shakespeare.
