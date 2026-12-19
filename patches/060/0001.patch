@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 60
+Sequence: 1
+Date: 2026-12-19T10:47:00Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:01078430533cd9261d7dd2ac523d7ece722a5715fad4e04d4c31d8ac525b41b0
+
+--- /dev/null
++++ b/arguments/060.txt
+@@ -0,0 +1,16 @@
++Argument: 60
++Title: The books behind the plays were Oxford's books
++Category: The Case for Oxford
++Status: standing
++Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 15, 16, 37, 46
++Advanced-By: nir2026, anderson2005, ogburn1984
++
++Several of Shakespeare's most important sources were close to the Earl of Oxford. Arthur Golding, who translated Ovid's _Metamorphoses_ (1565–67), the classical book Shakespeare used most, was Oxford's uncle, and he dedicated his translation of Justin (1564) to the fourteen-year-old earl, then a ward in Cecil's house. Oxford's tutor Laurence Nowell once owned the manuscript of _Beowulf_, which some Oxfordians hear in _Hamlet_. Above all, _Cardanus Comforte_, the English translation of Girolamo Cardano's _De Consolatione_, was "published by commaundement of the right honourable the Earle of Oxenford" in 1573, with a prefatory letter and poem by Oxford [cardanus1573]. Since Hardin Craig's study of 1934, scholars have called it "Hamlet's book", the book the prince carries when he enters to speak "To be or not to be" [craig1934]. Oxford's letter asks "VVhat doth auaile the Rose vnlesse an other toke pleasure in the smell?", which Oxfordians compare with Juliet's rose that "by any other name would smell as sweet". Oxfordians conclude that the author of the plays grew up among these books [nir2026; anderson2005; ogburn1984].
++
++== Refutation ==
++
++These books were printed, and they were best-sellers. Golding's Ovid went through at least seven editions by 1612 and was the standard English Ovid for every reader of poetry. _Cardanus Comforte_ was printed in 1573 and again in 1576, and anyone in London could buy it. That Oxford sponsored a book Shakespeare later used shows only that both read popular books. The _Beowulf_ manuscript was unknown to anyone in the period and was not printed until 1815; resemblances between it and _Hamlet_ are of the kind found between any two tales of revenge at a royal court.
++
++Craig's "Hamlet's book" is itself a conjecture: _Hamlet_ does not name the book [craig1934]. The thoughts it shares with Cardano, on death as a sleep and on the troubles of life, are commonplaces of consolation literature that go back to Seneca and Boethius. Oxford's rose makes the opposite point to Juliet's: he says that a rose is worth more than another only because of its sweeter smell, and Juliet says that the name makes no difference to it. The rose and its scent were among the most common figures of the period.
