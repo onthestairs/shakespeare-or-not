@@ -3,6 +3,7 @@ Title: Polonius is a portrait of Lord Burghley, Oxford's guardian and father-in-
 Category: The Case for Oxford
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 22, 38, 39
 Advanced-By: looney1920, ogburn1984, anderson2005
 
