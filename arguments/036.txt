@@ -2,6 +2,7 @@ Argument: 36
 Title: Sonnet 76 says "every word doth almost tell my name", hiding the name E. Vere
 Category: The Poems and Sonnets
 Status: standing
+Strength: negligible
 Related: 35
 Advanced-By: ogburn1984, anderson2005
 

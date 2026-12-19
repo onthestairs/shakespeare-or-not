@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 36
+Sequence: 2
+Date: 2026-12-19T01:33:36Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as negligible
+Result: sha256:4bc18d9930e65f20dbfea18163a6b554749ddb72f948f28ebfe6f816b550321e
+
+--- a/arguments/036.txt
++++ b/arguments/036.txt
+@@ -2,6 +2,7 @@
+ Title: Sonnet 76 says "every word doth almost tell my name", hiding the name E. Vere
+ Category: The Poems and Sonnets
+ Status: standing
++Strength: negligible
+ Related: 35
+ Advanced-By: ogburn1984, anderson2005
+ 
