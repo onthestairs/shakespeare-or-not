@@ -2,6 +2,7 @@ Argument: 43
 Title: "Honorificabilitudinitatibus" in Love's Labour's Lost is an anagram of a Latin claim of Bacon's authorship
 Category: The Case for Bacon
 Status: standing
+Strength: negligible
 Related: 42, 44
 Advanced-By: durninglawrence1910
 
