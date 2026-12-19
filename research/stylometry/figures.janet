@@ -9,6 +9,7 @@
 #                           bins, and the observed M1
 #   sections.strips.csv     the nearest author of each 5,000-word section of
 #                           every test play, in the order of plays.tsv
+#   settings.lines.csv      M1, M2 and M6 at every registered setting
 #
 #   janet research/stylometry/figures.janet   (from the project root)
 
@@ -66,7 +67,8 @@
   (def key (tabseq [r :in (ev/read-tsv (string dir "/key.tsv"))] (r :code) r))
   (def by-unit (tabseq [r :in (values key)] (r :unit) r))
   (defn author [code] ((key code) :author))
-  (def nn (filter |(= primary ($ :n)) (ev/read-tsv (string dir "/results/nn.tsv"))))
+  (def nn-all (ev/read-tsv (string dir "/results/nn.tsv")))
+  (def nn (filter |(= primary ($ :n)) nn-all))
   (def nearest (tabseq [r :in nn :when (= "play" (r :kind))] (r :item) (r :nearest)))
   (def main-codes (sorted (seq [r :in (values key) :when (= "main" (r :set))] (r :code))))
   (def authors (distinct (seq [p :in plays :when (= "main" (p :set))] (p :author))))
@@ -119,4 +121,17 @@
         (def a (author (s :nearest)))
         (array/push rows [(or (short (p :unit)) (errorf "%s: no short name" (p :unit))) (+ i 1) a (if (= a sh) 1 0)]))))
   (spit-csv "sections.strips.csv" "Play,Section,Nearest author,Shade" rows)
+
+  # The measures by setting.
+  (def main? (tabseq [c :in main-codes] c true))
+  (def lines @[])
+  (each n ["100" "200" "300" "500" "1000" "2000"]
+    (def near (tabseq [r :in nn-all :when (= n (r :n)) :when (= "play" (r :kind))] (r :item) (r :nearest)))
+    (def secs (seq [r :in nn-all :when (= n (r :n)) :when (= "section" (r :kind)) :when (main? (r :play))] r))
+    (defn share [xs ok?] (string/format "%.1f" (* 100 (/ (count ok? xs) (length xs)))))
+    (array/push lines
+      [n "M1: plays nearest their own author" (share main-codes |(= (author $) (author (near $))))]
+      [n "M2: Shakespeare's plays nearest his own" (share (filter |(= sh (author $)) main-codes) |(= sh (author (near $))))]
+      [n "M6: sections nearest their own author" (share secs |(= (author ($ :play)) (author ($ :nearest))))]))
+  (spit-csv "settings.lines.csv" "Most frequent words,Series,Percent" lines)
   (print (string/format "wrote %s/figures" dir)))
