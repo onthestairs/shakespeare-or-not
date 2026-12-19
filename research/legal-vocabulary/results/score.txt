@@ -1,0 +1,9 @@
+203 plays by 30 dramatists.
+L2 medians: Inns of Court group 57.50 (Marston 56.81, Ford 71.68, May 57.50); comparison group of 24, 58.01.
+Shakespeare: median L2 50.87, rank 25 of 30; median L1 47.16, rank 25.
+Above him on L2, of Jonson, Middleton and Webster: Jonson, Middleton, Webster.
+Shuffles (10000, seed 1623): Inns group median at least as high as observed in 55.5%; Shakespeare's median in 97.3%.
+Precision: 47 of 200 sampled matches are legal uses, 23.5% (95% CI 18.2% to 29.8%).
+
+P1 fails. P2 holds. P3 holds.
+P1 fails: the measure does not separate the dramatists trained in law. #18 stays weak.
