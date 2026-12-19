@@ -1,7 +1,8 @@
 Study: legal-vocabulary
 Title: Is Shakespeare's use of the terms of English law unusual among the dramatists of 1580–1642?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 18
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -65,6 +66,61 @@ Steps, each committed before the next: this registration; headwords.tsv and the 
 
 The analysis is a language model's, Claude Opus 5.5. Every pattern, count and judgement is published. The glossary's headwords include terms of feudal tenure and procedure that a dramatist might use for other reasons, and its spelling and coverage are those of 1595: it does not include every legal term a play might use. A play's rate depends on its subject as well as its author, and comedies of city life and lawsuits will score high whoever wrote them.
 
+== Result ==
+
+The reference corpus has 5,773 texts. Of the 25,368 texts in Phase I, 540 have no date, 18,260 fall outside 1580–1642, 196 are in the stylometry study's plays.tsv and 599 contain speeches. Every term but _team_, which has no forms, was found in at least one reference text. The commonest were _uses_ (4,143 texts), _common_ (4,135), _charge_, _action_ and _act_; their weights are about 0.3. A term found in one reference text has a weight of about 7.9.
+
+The 203 plays have 22,262 matches. The terms matched most often are _uses_, _charge_, _act_, _common_, _sac_ (that is, "sake"), _hundred_, _action_, _pound_ and _fine_, each of which is above all an ordinary word.
+
+Precision. Of the 200 matches sampled in proportion to weight, 47 are legal uses: 23.5% (95% CI 18.2–29.8%). Most of the rest are ordinary senses: "fine" as an adjective, "pound" as money, "for my sake", "to boot", a title of honour, a challenge to a duel, a shipwreck. The legal uses include "get the feoffment drawne with a letter of atturney for liuery and seisen", "if the diuell haue him not in fee simple with fine and recouery", "an alias or capias, which are writs of custome", "of capitall treason i attach you both" and "bring me backe the morgage of my mannour".
+
+The median L2 rate, per 10,000 words, of each dramatist's plays (results/authors.tsv):
+
+- the Inns of Court group: Ford 71.7, May 57.5, Marston 56.8; the group's median is 57.5;
+- the comparison group of 24 dramatists: median 58.0, ranging from Wilson (104.4) and Nabbes (77.3) to Greene (41.7) and Lyly (35.0);
+- Webster 71.0 and Middleton 63.5, whose training is uncertain;
+- Shakespeare 50.9, 25th of the 30. On L1 he is also 25th.
+
+Jonson (55.9), Middleton and Webster are all above him.
+
+Shuffles. In 10,000 shuffles of the author labels among the plays, the Inns of Court group's median was at least as high as observed in 55.5%, so the group is not distinguished from chance. Shakespeare's median was at least as high as observed in 97.3%, so his rate is lower than a random set of 27 plays would usually give.
+
+Predictions:
+
+- P1 fails: the Inns of Court median, 57.5, is not higher than the comparison group's, 58.0.
+- P2 holds: Shakespeare ranks 25th.
+- P3 holds: Jonson, Middleton and Webster are all above him.
+
+== Interpretation ==
+
+P1 fails. Under the table fixed in advance, the measure does not separate the dramatists trained in law from the rest, so it cannot show whether anyone's use of legal terms points to training. #18 stays _weak_. Shakespeare's rank is reported, but by the registration it is not used.
+
+The likely reason is the precision. Only about a quarter of the weighted matches are legal uses, and the rest are ordinary words that happen to be terms of law as well. The rates therefore measure, more than anything, how often a dramatist's plays say "charge", "act", "fine" and "sake". Weighting by rarity was meant to deal with this, and does in part: in the sample, 1 of the 77 matches of terms weighted under 1 is a legal use, against 15 of the 24 weighted 3 or more (a breakdown not registered, made after the reading). But the common words are so frequent that they still make up most of the weighted total. Ford, an Inns of Court man, is third of 30, while Marston and May are in the middle.
+
+What the count does show is limited, but it runs against the argument's premise. On this list of terms, Shakespeare's plays use the vocabulary of the law less often than most of his contemporaries' do, and less often than those of Jonson, Middleton and Webster, as the refutation says. Neither this result nor a high rank could settle the stronger form of the argument, that he used the law correctly and technically, which a count does not test.
+
+== Departures and decisions after registration ==
+
+- _Matcher test._ Before the weights script was committed, the matcher was run on one sentence written by the analyst, to check it. No corpus text was searched.
+- _A program error._ The first run of weights.janet stopped at compilation, before it read any text, because of a construct Janet does not allow. It was fixed and committed before the script was run again.
+- _The chart's format._ score.janet first wrote chart.csv with three columns, which the site cannot read. It was changed after the scores were committed to write two, with the Inns of Court dramatists marked in the label. score.janet was run again, and score.txt came out identical.
+- _Reading the sample._ The registration did not set out what counts as a legal use. The analyst used this rule, while reading: a match is legal when the word bears a sense of law that Rastell defines, literally or as a figure ("in the names of heauen ... i heere arrest thee", "a kisse in fee farme"). Criminal offences named as such (treason, felony, robbery, usury) are legal. Ordinary senses are not, even where the law has a related sense: a man's "inheritance" was counted legal, but a "claim" to a husband, a "challenge" to a duel and a "title" of honour were not. "Homicide" for the killer, not the killing, and "dower" for a bride's portion, not a widow's, were counted not legal. "Bastard" for a child born out of wedlock was counted legal, since that is Rastell's sense. The readings are in sample.tsv. Other readers would differ on some, but not enough to change the finding that most matches are ordinary words.
+- _The form "sake"._ The pattern for _sac_ is "sake", which matches "for my sake" far more often than the franchise of sac. This was seen only in the weights, after the patterns were committed, and the patterns were not changed. The weights give it little force, at 0.70.
+- _The sample was read in its own commit,_ after the counts and the unread sample and before the scores, so that the readings were on record before the key was read.
+
+== Data ==
+
+chart.csv, written by score.janet, gives each dramatist's median L2 rate, with the Inns of Court group marked.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration and report.
+- headwords.janet, headwords.tsv: the 427 headwords of Rastell's table.
+- terms.tsv: the 420 terms and their search forms, written before any play was searched.
+- terms.janet: the spelling rules and the matcher, shared by the scripts that follow.
+- weights.janet, weights.tsv, reference.tsv: the weights and the reference texts they were computed from.
+- code.janet, codes.tsv, key.tsv: the plays' new codes, and the key read only by score.janet.
+- count.janet, counts.tsv, terms-by-play.tsv: the counts for each play.
+- sample.tsv: the 200 sampled matches, with the reading of each.
+- score.janet, results/score.txt, results/authors.tsv: the measures and the predictions.
+- chart.csv: the medians, for the chart.
