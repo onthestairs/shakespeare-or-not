@@ -3,6 +3,7 @@ Title: Shakespeare's will mentions no books, manuscripts or literary property
 Category: The Documentary Record
 Status: standing
 Strength: moderate
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 1, 4
 Advanced-By: twain1909, greenwood1908, price2001, sac2007
 
