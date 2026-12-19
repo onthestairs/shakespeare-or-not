@@ -1,0 +1,23 @@
+Folio-Patch: 1
+Argument: 54
+Sequence: 2
+Date: 2026-12-19T01:44:40Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Correct citations after checking sources
+Result: sha256:7dddc248e4db93bcb71d41751ad06b30233608c7835e716c6ca8c5d71e121f97
+
+--- a/arguments/054.txt
++++ b/arguments/054.txt
+@@ -6,10 +6,10 @@
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Advanced-By: lefranc1918
+ 
+-William Stanley, sixth Earl of Derby (1561–1642), had the initials W. S. In June 1599 an intercepted letter from the Catholic agent George Fenner reported that the Earl of Derby "is busyed only in penning commodyes for the common players". This is a contemporary statement that a nobleman was writing comedies for the public stage at the height of Shakespeare's career. Abel Lefranc built on it and on Derby's travels in France, arguing that the court of Navarre depicted in _Love's Labour's Lost_ reflects Derby's experience. He concluded that Derby wrote the works of "William Shakespeare" [lefranc1918].
++William Stanley, sixth Earl of Derby (1561–1642), had the initials W. S. Letters of 30 June 1599 from George Fenner (Chambers gives "Fanner") to two correspondents abroad, now among the State Papers, report that the Earl of Derby was then "busy penning comedies for the common players" [chambers1923, vol. 2]. This is a contemporary statement that a nobleman was writing comedies for the public stage at the height of Shakespeare's career. Abel Lefranc built on it and on Derby's travels in France, arguing that the court of Navarre depicted in _Love's Labour's Lost_ reflects Derby's experience. He concluded that Derby wrote the works of "William Shakespeare" [lefranc1918].
+ 
+ == Refutation ==
+ 
+-The Fenner letter shows the opposite of what the argument needs. When a nobleman wrote plays for the common players, an observer said so by name. Derby's own company, Derby's Men, was active in London from 1599, and the natural reading is that he was writing for them. They were a different company from the Lord Chamberlain's Men, which performed Shakespeare's plays. None of Derby's comedies is known to survive [chambers1923, vol. 2; schoenbaum1991].
++The Fenner letter shows the opposite of what the argument needs. When a nobleman wrote plays for the common players, an observer said so by name. Derby's own company, Derby's Men, played at court in the winters of 1599–1600 and 1600–01. Chambers draws the natural inference that "his own company were chosen as the exponents of his art". They were a different company from the Lord Chamberlain's Men, which performed Shakespeare's plays. None of Derby's comedies is known to survive [chambers1923, vol. 2; schoenbaum1991].
+ 
+ Derby lived until 1642. If he were Shakespeare, the composition of new plays would have stopped about 1613 while the author lived for nearly thirty years more. Meanwhile the publication of the First Folio in 1623 would have been organised by the actors without any reference to him [schoenbaum1991].
