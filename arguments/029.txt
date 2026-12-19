@@ -1,0 +1,14 @@
+Argument: 29
+Title: The Droeshout engraving is a mask, with a costume made of two left halves
+Category: Portraits and Monuments
+Status: standing
+Related: 25, 30
+Advanced-By: durninglawrence1910, ogburn1984
+
+The engraved portrait by Martin Droeshout on the title page of the First Folio (1623) is one of only two images of Shakespeare with any claim to authenticity. Anti-Stratfordians note its oddities. A distinct line runs from the ear to the chin, as though the face were a mask. The head is too large for the body and looks detached from it. And the doublet appears, according to a 1911 analysis in the trade journal _The Tailor and Cutter_, to have two left fronts, so that the sitter's front is his back. Durning-Lawrence argued that the portrait was a deliberate signal that "Shakespeare" was a mask for another author [durninglawrence1910; ogburn1984].
+
+== Refutation ==
+
+Martin Droeshout was a young and inexperienced engraver. He was born in 1601 and was about twenty-two when the Folio appeared. He almost certainly never saw Shakespeare and must have worked from an earlier drawing or painting now lost. His surviving work is stiff and conventional, and the anomalies of the engraving are the sort expected of a beginner working from a model [schoenbaum1977].
+
+The portrait was endorsed by Ben Jonson, whose poem on the facing page says "This Figure, that thou here seest put, / It was for gentle _Shakespeare_ cut", and wishes only that the engraver could have drawn his wit as well as he had his face [folio1623]. The line along the jaw is consistent with ordinary shading. To call it a mask is an interpretation, not an observation.
