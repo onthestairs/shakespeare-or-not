@@ -2,8 +2,8 @@
 # header, then == Question ==, == Prediction ==, == Method ==, == Result ==)
 # and an optional research/<id>/chart.csv of "label,value" rows. Figures for
 # the study page are in research/<id>/figures/: <name>.svg, drawn by hand, or
-# <name>.<kind>.csv, drawn by figure-svg below, where kind is grid, strips or
-# histogram. STUDY.txt places each with a line "figure: <name> | <caption>".
+# <name>.<kind>.csv, drawn by figure-svg below, where kind is grid, strips,
+# histogram, tree, scatter or lines. STUDY.txt places each with a line "figure: <name> | <caption>".
 
 (import ./text)
 
@@ -22,7 +22,7 @@
       (array/push rows [(string/trim (string/slice line 0 j)) v])))
   rows)
 
-(def figure-kinds ["grid" "strips" "histogram"])
+(def figure-kinds ["grid" "strips" "histogram" "tree" "scatter" "lines"])
 
 (defn- parse-table
   "Header and rows of a CSV file whose fields contain no commas or quotes."
@@ -244,6 +244,151 @@
   (buffer/push out "</svg>\n")
   (string out))
 
+(defn- nice-floor [x] (/ (math/floor (* 10 x)) 10))
+(defn- nice-ceil [x] (/ (math/ceil (* 10 x)) 10))
+
+(defn- svg-tree
+  "Rows node,left,right,height: a dendrogram drawn sideways, leaves on the
+  left. A row with empty left and right gives a leaf's own mark, drawn as an
+  open circle on its line. The axis runs from the nearest tenth below the
+  smallest value; the header's last column names it."
+  [{:header header :rows rows}]
+  (def kids @{})
+  (def height @{})
+  (def mark @{})
+  (each [node l r h] rows
+    (if (empty? l)
+      (put mark node (scan-number h))
+      (do (put kids node [l r]) (put height node (scan-number h)))))
+  (def children (tabseq [[_ [l r]] :pairs kids x :in [l r]] x true))
+  (def root (find |(not (children $)) (keys kids)))
+  (def leaves @[])
+  (defn walk [x] (if-let [[l r] (kids x)] (do (walk l) (walk r)) (array/push leaves x)))
+  (walk root)
+  (def lo (nice-floor (min ;(values height) ;(values mark))))
+  (def hi (nice-ceil (max ;(values height))))
+  (def row-h 18)
+  (def label-w 120)
+  (def plot-w 460)
+  (def top 10)
+  (def width (+ label-w plot-w 30))
+  (def height-px (+ top (* row-h (length leaves)) 50))
+  (defn px [h] (+ label-w (* plot-w (/ (- h lo) (- hi lo)))))
+  (def ys @{})
+  (eachp [i l] leaves (put ys l (+ top (* i row-h) (/ row-h 2))))
+  (def out @"")
+  (buffer/push out (svg-open width height-px))
+  (defn y-of [x] (or (ys x) (let [[l r] (kids x) y (/ (+ (y-of l) (y-of r)) 2)] (put ys x y) y)))
+  (defn x-of [x] (if (kids x) (px (height x)) label-w))
+  (eachp [node [l r]] kids
+    (def x (px (height node)))
+    (each c [l r]
+      (buffer/push out (string/format "<line x1=\"%g\" y1=\"%g\" x2=\"%g\" y2=\"%g\" stroke=\"#000\"/>\n" (x-of c) (y-of c) x (y-of c))))
+    (buffer/push out (string/format "<line x1=\"%g\" y1=\"%g\" x2=\"%g\" y2=\"%g\" stroke=\"#000\"/>\n" x (y-of l) x (y-of r))))
+  (each l leaves
+    (buffer/push out (string/format "<text x=\"%d\" y=\"%g\" text-anchor=\"end\" font-size=\"13\">%s</text>\n" (- label-w 8) (+ (ys l) 4) (esc l)))
+    (when-let [m (mark l)]
+      (buffer/push out (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/>\n" (px m) (ys l)))))
+  (def axis-y (+ top (* row-h (length leaves)) 6))
+  (buffer/push out (string/format "<line x1=\"%d\" y1=\"%g\" x2=\"%g\" y2=\"%g\" stroke=\"#000\"/>\n" label-w axis-y (px hi) axis-y))
+  (loop [t :range-to [0 (math/round (* 10 (- hi lo)))]]
+    (def v (+ lo (/ t 10)))
+    (buffer/push out
+      (string/format "<line x1=\"%g\" y1=\"%g\" x2=\"%g\" y2=\"%g\" stroke=\"#000\"/>\n" (px v) axis-y (px v) (+ axis-y 5))
+      (string/format "<text x=\"%g\" y=\"%g\" text-anchor=\"middle\" font-size=\"12\">%.1f</text>\n" (px v) (+ axis-y 18) v)))
+  (buffer/push out (string/format "<text x=\"%g\" y=\"%g\" text-anchor=\"middle\" font-style=\"italic\">%s</text>\n"
+                                  (+ label-w (/ plot-w 2)) (+ axis-y 38) (esc (last header))))
+  (buffer/push out "</svg>\n")
+  (string out))
+
+(defn- marker [kind x y]
+  (case kind
+    "filled" (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"4\" fill=\"#000\"/>\n" x y)
+    "square" (string/format "<rect x=\"%g\" y=\"%g\" width=\"9\" height=\"9\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/>\n" (- x 4.5) (- y 4.5))
+    "open" (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"4\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/>\n" x y)
+    (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3\" fill=\"#aaa\"/>\n" x y)))
+
+(defn- svg-scatter
+  "Rows x,y,marker,label: points on equal scales in a plain frame, with no
+  axes, since the coordinates have no units. Marker is filled, open, square
+  or grey; a label is written beside its point. A row with empty x and y is
+  a legend entry."
+  [{:rows rows}]
+  (def legend (seq [[x y k l] :in rows :when (empty? x)] [k l]))
+  (def pts (seq [[x y k l] :in rows :unless (empty? x)] [(scan-number x) (scan-number y) k l]))
+  (def xs (map first pts))
+  (def ys (map |($ 1) pts))
+  (def span (max (- (max ;xs) (min ;xs)) (- (max ;ys) (min ;ys))))
+  (def side 520)
+  (def pad 20)
+  (def top (+ 10 (* 20 (length legend))))
+  (defn px [x] (+ pad (* side (/ (- x (min ;xs)) span))))
+  (defn py [y] (+ top pad (* side (/ (- (max ;ys) y) span))))
+  (def width (+ side (* 2 pad) 110))
+  (def height (+ top (* side (/ (- (max ;ys) (min ;ys)) span)) (* 2 pad)))
+  (def out @"")
+  (buffer/push out (svg-open width height))
+  (eachp [i [k l]] legend
+    (buffer/push out (marker k 8 (+ 10 (* 20 i))) (string/format "<text x=\"20\" y=\"%d\" font-size=\"13\">%s</text>\n" (+ 15 (* 20 i)) (esc l))))
+  (buffer/push out (string/format "<rect x=\"0.5\" y=\"%d\" width=\"%g\" height=\"%g\" fill=\"none\" stroke=\"#000\"/>\n" top (- width 1) (- height top 1)))
+  # Grey first, so the marked points are drawn on top.
+  (each [x y k _] (sort-by |(if (= "grey" ($ 2)) 0 1) (array ;pts))
+    (buffer/push out (marker k (px x) (py y))))
+  (each [x y _ l] pts
+    (unless (empty? l)
+      (buffer/push out (string/format "<text x=\"%g\" y=\"%g\" font-size=\"12\">%s</text>\n" (+ (px x) 7) (+ (py y) 4) (esc l)))))
+  (buffer/push out "</svg>\n")
+  (string out))
+
+(defn- svg-lines
+  "Rows x,series,y: one line per series over the x values in order, evenly
+  spaced, with a different marker and dash for each series and a legend.
+  The y axis runs from the nearest ten below the smallest value to 100. The
+  header names the axes."
+  [{:header header :rows rows}]
+  (def xs (distinct-in-order (map first rows)))
+  (def series (distinct-in-order (map |($ 1) rows)))
+  (def value (tabseq [[x s y] :in rows] [x s] (scan-number y)))
+  (def lo (* 10 (math/floor (/ (min ;(values value)) 10))))
+  (def hi 100)
+  (def left 50)
+  (def plot-w 440)
+  (def plot-h 220)
+  (def top (+ 12 (* 20 (length series))))
+  (def width (+ left plot-w 30))
+  (def height (+ top plot-h 50))
+  (defn px [i] (+ left 20 (* (- plot-w 40) (/ i (max 1 (- (length xs) 1))))))
+  (defn py [y] (+ top (* plot-h (/ (- hi y) (- hi lo)))))
+  (def markers ["filled" "open" "square"])
+  (def dashes ["" "6 3" "2 3"])
+  (def out @"")
+  (buffer/push out (svg-open width height))
+  (eachp [k s] series
+    (def y (+ 10 (* 20 k)))
+    (buffer/push out
+      (string/format "<line x1=\"0\" y1=\"%d\" x2=\"30\" y2=\"%d\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"%s\"/>\n" y y (dashes (% k 3)))
+      (marker (markers (% k 3)) 15 y)
+      (string/format "<text x=\"38\" y=\"%d\" font-size=\"13\">%s</text>\n" (+ y 4) (esc s))))
+  (loop [t :range-to [lo hi 10]]
+    (buffer/push out
+      (string/format "<line x1=\"%d\" y1=\"%g\" x2=\"%d\" y2=\"%g\" stroke=\"#ddd\"/>\n" left (py t) (+ left plot-w) (py t))
+      (string/format "<text x=\"%d\" y=\"%g\" text-anchor=\"end\" font-size=\"12\">%d</text>\n" (- left 6) (+ (py t) 4) t)))
+  (buffer/push out
+    (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" left top left (+ top plot-h))
+    (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" left (+ top plot-h) (+ left plot-w) (+ top plot-h)))
+  (eachp [i x] xs
+    (buffer/push out (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-size=\"12\">%s</text>\n" (px i) (+ top plot-h 18) (esc x))))
+  (eachp [k s] series
+    (def pts (seq [[i x] :pairs xs :let [v (value [x s])] :when v] (string/format "%g,%g" (px i) (py v))))
+    (buffer/push out (string/format "<polyline points=\"%s\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"%s\"/>\n" (string/join pts " ") (dashes (% k 3))))
+    (eachp [i x] xs
+      (when-let [v (value [x s])] (buffer/push out (marker (markers (% k 3)) (px i) (py v))))))
+  (buffer/push out
+    (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-style=\"italic\">%s</text>\n" (+ left (/ plot-w 2)) (+ top plot-h 40) (esc (header 0)))
+    (string/format "<text transform=\"translate(14 %g) rotate(-90)\" text-anchor=\"middle\" font-style=\"italic\">%s</text>\n" (+ top (/ plot-h 2)) (esc (header 2))))
+  (buffer/push out "</svg>\n")
+  (string out))
+
 (defn figure-svg
   "The SVG of a figure loaded by load-studies."
   [fig]
@@ -251,4 +396,7 @@
     "svg" (fig :svg)
     "grid" (svg-grid fig)
     "strips" (svg-strips fig)
-    "histogram" (svg-histogram fig)))
+    "histogram" (svg-histogram fig)
+    "tree" (svg-tree fig)
+    "scatter" (svg-scatter fig)
+    "lines" (svg-lines fig)))
