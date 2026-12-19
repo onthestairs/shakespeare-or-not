@@ -1,0 +1,31 @@
+Folio-Patch: 1
+Argument: 50
+Sequence: 1
+Date: 2026-12-19T01:36:43Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Initial version
+Result: sha256:85cd64ccf7512da20ee090778342043eed585a5875928416ef05413f9d614cb5
+
+--- /dev/null
++++ b/arguments/050.txt
+@@ -0,0 +1,20 @@
++Argument: 50
++Title: Tobie Matthew wrote to Bacon of a "prodigious wit" who bore Bacon's name but was known by another
++Category: The Case for Bacon
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 49, 51
++Advanced-By: donnelly1888, durninglawrence1910
++
++Sir Tobie Matthew, Bacon's close friend and correspondent, ended a letter to him written abroad in the early 1620s with a postscript:
++
++> The most prodigious wit that ever I knew of my nation, and of this side of the sea, is of your Lordship's name, though he be known by another.
++
++Baconians read this as a coded acknowledgement that Bacon himself, "of your Lordship's name", was known to the world by another name, Shakespeare [matthew1660; donnelly1888; durninglawrence1910].
++
++== Refutation ==
++
++The postscript says the wit is someone Matthew "knew" abroad, "of this side of the sea", and who has Bacon's surname. It is not Bacon himself, whom Matthew would hardly describe to his face as a third person. The man has been identified as an English Jesuit on the Continent, Thomas Southwell, whose family name was Bacon. Matthew, a Catholic convert living abroad, was in a position to know him [schoenbaum1991].
++
++Read in the plain sense, the postscript is a compliment to Bacon by way of a namesake. It does not mention plays, poems or Shakespeare.
