@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 42
+Sequence: 1
+Date: 2026-12-19T01:19:34Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:37046341465be7cc12cdc0d84e1d3efbf127d2644b49d4aa2e2027b77d4c0249
+
+--- /dev/null
++++ b/arguments/042.txt
+@@ -0,0 +1,14 @@
++Argument: 42
++Title: Donnelly's cipher in the First Folio reveals Bacon as the author
++Category: The Case for Bacon
++Status: standing
++Related: 43, 44
++Advanced-By: donnelly1888
++
++Ignatius Donnelly, an American congressman, claimed in _The Great Cryptogram_ (1888) to have found a cipher in the text of the First Folio, especially the two parts of _Henry IV_. Counting words on particular pages and columns according to numbers derived from the page numbering, and combining them with various modifiers, he extracted a hidden narrative in which Bacon revealed his authorship of the plays [donnelly1888].
++
++== Refutation ==
++
++Donnelly's method had no fixed rules. The starting points, counting directions, and treatment of hyphenated and bracketed words were all varied freely to produce the desired words, and no one else could reproduce his results from his stated method. Soon after publication the Rev. J. Nicholson applied the same method to the same pages and extracted messages stating that Shakespeare wrote the plays, showing that the procedure could produce anything [friedman1957].
++
++William and Elizebeth Friedman, cryptanalysts who had worked for the United States government, examined Donnelly's and every other alleged Shakespearean cipher. They concluded that none met the basic requirement of a valid cipher, which is that its key, applied consistently, yields a single unambiguous message [friedman1957].
