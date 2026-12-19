@@ -3,6 +3,7 @@ Title: The Italian plays show first-hand knowledge of Italian places
 Category: Learning in the Works
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 17, 22
 Advanced-By: roe2011, anderson2005
 

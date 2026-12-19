@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 19
+Sequence: 3
+Date: 2026-12-19T01:34:22Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Credit Claude Opus 5.5 as author (earlier revisions were written by Claude but recorded under Austin Platt)
+Result: sha256:678814acfc4abd5df9c81929a7e49ed793a4a3881392ab4dcd136e276140f340
+
+--- a/arguments/019.txt
++++ b/arguments/019.txt
+@@ -3,6 +3,7 @@
+ Category: Learning in the Works
+ Status: standing
+ Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 17, 22
+ Advanced-By: roe2011, anderson2005
+ 
