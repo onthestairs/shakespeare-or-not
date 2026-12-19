@@ -1,7 +1,8 @@
 Study: dedications
 Title: Did commoners profess love to the peers they dedicated books to?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 33
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -60,4 +61,97 @@ The coding is done by a language model, Claude Opus 5.5. This is a limitation, a
 
 == Result ==
 
-Not yet run.
+The registered rules found 1,875 dedications in 2,454 texts dated 1585–1615. Of these, 231 are in texts of 1585–1605 and have a peerage title in their first sixty words; they are the candidates. In the seeded order, 197 were read before 150 eligible dedications, not addressed to Southampton, had been coded. Of the other 47, 11 are addressed to Southampton and are reported separately, below, and 36 were not eligible:
+
+- 18 were repeats, mostly the same dedication in the several partbooks of one set of madrigals.
+- 14 were not addressed to a peer. They went to judges styled "Lord Chief Baron" or "Baron of the Exchequer", to knights, to an earl's brother and an earl's sister, or to mock titles (two).
+- 2 were reprinted dedications to patrons long dead.
+- 2 were French dedications, in translation, to French nobles.
+
+Every candidate read is in codes.tsv, with its codes and the words they rest on. The shares are plotted under Data, below.
+
+Of the 150:
+
+- Love or total devotion, or both (_I_): 59/150 = 39.3% (95% CI 31.9–47.3%).
+- Love (L): 41/150 = 27.3% (20.8–35.0%).
+- Total devotion (T): 34/150 = 22.7% (16.7–30.0%).
+- Both: 16/150 = 10.7% (6.7–16.6%).
+
+Writers of every kind made these professions:
+
+- poets: Drayton, Barnfield, Lodge, Fraunce and John Davies of Hereford;
+- playwrights: Kyd, Greene, Munday and Chapman;
+- the translator Florio;
+- musicians: John Farmer, John Mundy, Richard Allison and Francis Pilkington;
+- the navigator John Davis, the surgeon John Banester and the draper Roger Cotton;
+- clergy: Gervase Babington, George Abbot and John Harmar;
+- soldiers: Robert Barret and Sir Roger Williams;
+- Barrowe and Greenwood, writing from prison.
+
+Some are as warm as the _Lucrece_ dedication, or warmer:
+
+- Barnfield to the Earl of Derby, 1595: "to manifest my loue to your Lordship ... howsoeuer it is, yours it is; and I my selfe am yours."
+- Drayton to the Countess of Bedford, 1596: "the greatest part of my labour, be but the least part of my loue ... I liue onely dedicated to your seruice, and rest your Honors humblie deuoted." In _Mortimeriados_, the same year, his dedicatory sonnet to her begins "Rarest of Ladies, all, of all I haue."
+- Sir Roger Williams to Essex, 1590: "be assured of my loue ... and command my life."
+- John Farmer, to his master the Earl of Oxford, 1591: "not onelie my self am vowed to your commaundement, but all that is in me is dedicated to your Lordships seruice." In 1599 he submitted "my selfe, my labours, and what euer is or may bee in me."
+- Gervase Babington, chaplain, to the Earl of Pembroke, 1588: the book "is your Honors own, proceeded from your owne, most deeply bound for euer to be your owne ... because he is your owne."
+- Florio to the Earl of Derby, 1585: "wholy dedicating my selfe to your honour."
+- John Davies of Hereford to the Earl of Montgomery, 1605: "The most free, bounden, and vnalterable humble louer of your Honor, Name, and Family."
+
+Many codes, though, rest on a subscription, as the method directs: "your Honours most affectionate" for L, "your Lordships most humble and deuoted" for T. As a check not provided for in the registration, the analyst counted again, keeping only professions that use the word love itself, or in which the writer gives himself, his life, or all he has or does, in words beyond such a subscription. On this stricter reading, love is professed in 14/150 = 9.3% (5.6–15.1%) and total devotion in 18/150 = 12.0% (7.7–18.2%). One or both is professed in 27/150 = 18.0% (12.7–24.9%).
+
+To Southampton, 1585–1615. All 16 candidates naming him were read:
+
+- Shakespeare's _Lucrece_ (1594), reported but not counted, is L and T. _Venus and Adonis_ (1593) is in the corpus, but its dedication leaf is not in the transcription.
+- One is in Latin and so not eligible: Clapham's _Narcissus_ (1591), which would be T ("honorique tuo maxime deuoti").
+- That leaves 14 eligible dedications by other writers. Two of them, Gibson's, are addressed to the Countess.
+- 8 of the 14 profess love or total devotion:
+  - Nashe, _The Unfortunate Traveller_ (1594), T: "to plead my deuoted minde";
+  - Florio, _A Worlde of Wordes_ (1598), twice, T: "to whom I owe and vowe the yeeres I haue to liue", and "by yours-deuoted";
+  - Edward Blount (1600), L: "a most humble and affectionate duetie";
+  - I. H. (1604), T: "most firmely deuoted";
+  - R. P. (1604), T, borderline: "throwes his liues seruice at your Honors feet";
+  - Christopher Hampton (1609), L and T: "most affectionately deuoted";
+  - Richard Brathwaite (1614), T: "Your Lordships wholy".
+- 6 profess neither: I. M. (1595), W. B. (1597), Gibson twice (1599), Thomas Powell (1603) and Alfonso Ferrabosco (1609).
+
+Predictions:
+
+- P1 holds: _I_ is 39.3%, and the lower end of its interval is 31.9%. On the stricter reading it would fail.
+- P2 holds: love (27.3%) is more common than total devotion (22.7%).
+- P3 holds: five writers other than Shakespeare professed love or total devotion to Southampton in 1594–1604 (Nashe, Florio, Blount, I. H. and R. P.), and two more did so later.
+
+== Interpretation ==
+
+_I_ is 39.3%, which is above 25%. Under the table fixed in advance, such language was ordinary from a commoner to a peer, and §33 is lowered to _negligible_.
+
+The stricter count, which was not registered, gives 18.0%. Under the same table that would leave §33 at _weak_. So the decision rests on the method's own rule that subscriptions such as "most affectionate" and "devoted" count. It is reported so that readers can weigh it.
+
+On either reading, a commoner professing love for a peer, or giving him himself and all his work, was not exceptional. The strongest forms were used by men of no rank, to earls and countesses, in the same years as _Lucrece_: Barnfield's "I my selfe am yours", Farmer's "all that is in me", Babington's "he is your owne". Southampton himself received such dedications from Nashe, Florio and others. The _Lucrece_ dedication is among the warmest in this sample, but not alone, and nothing in it required its author to be a peer.
+
+== Departures and decisions after registration ==
+
+- _Southampton candidates in the sample._ The method excludes dedications to Southampton from _I_. At first the analyst counted toward the 150 the eligible ones met in the seeded order. Nine had been counted before the error was caught at the 150th. These were then set aside and nine more dedications, not to Southampton, were coded in order. All the codes stand. Only the stopping point moved, from the 184th candidate to the 197th. Counted with the 150 first coded, the nine would give _I_ = 61/150 = 40.7%.
+- _Reading of subscriptions._
+  - "Affectionate" and "affection" toward the patron, in the subscription or the body, were coded L, like "loving". "Loyally affected" (Angel Day) was coded L, as borderline.
+  - "Devoted" and "deuote" in the subscription were coded T, as the method's "devoted yours" directs. So was "deuoted in all duety".
+  - "Addicted" (Middleton) and "addict" (Barrowe and Greenwood) were read as "devoted" and coded T, as borderline.
+  - "Euer vowed seruice" (Drayton, 1597 and 1603) and "in all the nerues of my ability" (Powell) were read as formulas of service, not T.
+- _Love not counted._ The method's exclusions were applied to love for the dedicatee's virtues (Gibson to the Countess of Southampton, 1599), to love for a dead third party (Page on Sir Richard Leveson, R. P. on Essex) and to love the dedicatee bore others. Sidney's "Your louing brother" (1593, to his sister) was coded L. The method does not exclude kin.
+- _Eligibility._
+  - Peers of Scotland (the Duke of Lennox) and Ireland (the Countess of Kildare) were counted as peers.
+  - French nobles, in translated French dedications, were not.
+  - A dedication in Scots (Burel, 1596) was counted as English.
+  - Prince Henry, as Duke of Cornwall, was counted as a peer.
+  - The Lord Keeper, judges with the title "Baron", and an earl's brother and sister were not counted.
+  - Where one dedication was printed in several partbooks or editions, the first met in the seeded order was coded and the rest were marked as repeats.
+- _Incomplete transcriptions._ Two dedications (Hoby to Burghley, 1586; Whetstone to Warwick, 1587) break off in the transcription before the subscription. They were coded on what survives, and both are coded neither L nor T.
+
+Limitations, beyond those above. The coding is a single reader's judgement, and much of it turns on how formulaic words are read. That is why the stricter count is given, and why every code is published with its evidence. The sample is of dedications tagged as such in Phase I. Their first sixty words name a peer, so a dedication that names its patron only later is missed.
+
+== Files ==
+
+- extract.janet: finds the dedications and writes candidates.tsv, with the full text of each.
+- sample.janet: writes sample-order.txt, the seeded order of the candidates.
+- codes.tsv: the codes on every candidate read, with the words they rest on or the reason the candidate is not eligible.
+- chart.csv: the shares plotted under Data, produced by summarise.janet.
