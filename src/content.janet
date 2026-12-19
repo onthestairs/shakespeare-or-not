@@ -1,6 +1,7 @@
 # Loading and validating the corpus: front.txt, sources.txt, arguments/*.txt.
 
 (import ./text)
+(import ./research)
 
 (def statuses {"standing" true "retracted" true})
 
@@ -87,11 +88,16 @@
   (each n (argument-files)
     (put args n (parse-argument (or (get texts n) (slurp (arg-path n))) n)))
   (def problems @[])
+  (def studies (research/load-studies))
   (eachp [n a] args
     (each r (a :related)
       (unless (args r) (array/push problems (string/format "argument %d: Related: %d does not exist" n r))))
     (each k (a :advanced-by)
       (unless ((sources :by-key) k) (array/push problems (string/format "argument %d: Advanced-By: unknown source %s" n k))))
+    (each [_ bs] (a :sections)
+      (each [kind x] bs
+        (when (and (= kind :chart) (not (studies x)))
+          (array/push problems (string/format "argument %d: chart of unknown study %s" n x)))))
     (unless (index-of (a :strength) strengths)
       (array/push problems (string/format "argument %d: Strength: must be one of %s" n (string/join strengths ", "))))
     (unless (find |(= "Refutation" (first $)) (a :sections))
@@ -121,6 +127,7 @@
   @{:problems (sort problems)
     :front {:header fh :sections (text/parse-sections fbody "Introduction")}
     :sources sources
+    :studies studies
     :args args
     :numbers (sort (keys args))
     :categories categories})

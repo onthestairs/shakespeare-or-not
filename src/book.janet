@@ -46,6 +46,11 @@
     (case kind
       :para (push out (inline corpus x) "\n\n")
       :quote (push out "#quote(block: true)[" (inline corpus x) "]\n\n")
+      :chart (let [st (get-in corpus [:studies x])]
+               (if (get st :chart)
+                 (push out "#figure(image(\"charts/" x ".svg\", width: 100%), caption: [Original research: "
+                       (esc (get-in st [:header :title] x)) ", registered " (esc (get-in st [:header :registered] "")) ".])\n\n")
+                 (push out "#text(size: 8.5pt)[\\[Chart pending: " (esc (get-in st [:header :title] x)) "\\]]\n\n")))
       :list (do (each i x (push out "- " (inline corpus i) "\n"))
                 (push out "\n"))))
   (string out))

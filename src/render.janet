@@ -2,6 +2,7 @@
 
 (import ./text)
 (import ./content)
+(import ./research)
 
 (defn- push
   "buffer/push, but numbers are written as decimal text, not as bytes."
@@ -52,6 +53,13 @@
     (case kind
       :para (push out "<p>" (inline corpus x) "</p>\n")
       :quote (push out "<blockquote><p>" (inline corpus x) "</p></blockquote>\n")
+      :chart (let [st (get-in corpus [:studies x])
+                   h (get st :header {})
+                   link (string "<a href=\"study-" x ".html\">" (esc (or (h :title) x)) "</a>")]
+               (if (get st :chart)
+                 (push out "<figure class=\"chart\">\n" (research/svg (st :chart) (h :chart-title))
+                       "<figcaption>Original research: " link ", registered " (esc (h :registered)) ".</figcaption>\n</figure>\n")
+                 (push out "<p class=\"meta\">[Chart pending: " link " has not yet reported.]</p>\n")))
       :list (do (push out "<ul>\n")
                 (each i x (push out "<li>" (inline corpus i) "</li>\n"))
                 (push out "</ul>\n"))))
@@ -77,7 +85,7 @@
     "<title>" (esc title) "</title>\n"
     "<link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n"
     "<p class=\"nav\">[ <a href=\"index.html\">Contents</a> | <a href=\"sources.html\">Sources</a> | "
-    "<a href=\"changes.html\">Recent changes</a> ]</p>\n<hr>\n"
+    "<a href=\"research.html\">Research</a> | <a href=\"changes.html\">Recent changes</a> ]</p>\n<hr>\n"
     body
     "<hr>\n<address>"
     (esc (get-in corpus [:front :header :title] "")) ". "
@@ -260,6 +268,34 @@
   (push out "</table>\n")
   (page corpus state "Recent changes" (string out) dev))
 
+(defn study-page [corpus state st dev]
+  (def h (st :header))
+  (def out @"")
+  (push out "<p class=\"crumbs\"><a href=\"research.html\">Research</a> &rsaquo; " (esc (st :id)) "</p>\n"
+        "<h1>" (inline corpus (or (h :title) (st :id))) "</h1>\n<table class=\"rev\">\n")
+  (each [k label] [[:status "Status"] [:registered "Registered"] [:reported "Reported"] [:corpus "Corpus"] [:analyst "Analyst"]]
+    (when (h k) (push out "<tr><th>" label "</th><td>" (inline corpus (h k)) "</td></tr>\n")))
+  (when (h :arguments)
+    (push out "<tr><th>Arguments</th><td>"
+          (string/join (map |(let [n (scan-number (string/trim $))] (string "<a href=\"" n ".html\">&sect;" n "</a>"))
+                            (string/split "," (h :arguments))) ", ")
+          "</td></tr>\n"))
+  (push out "<tr><th>Files</th><td><code>research/" (esc (st :id)) "/</code></td></tr>\n</table>\n")
+  (each [name bs] (st :sections)
+    (push out "<h2>" (esc name) "</h2>\n" (blocks corpus bs)))
+  (when (st :chart)
+    (push out "<h2>Data</h2>\n<figure class=\"chart\">\n" (research/svg (st :chart) (h :chart-title)) "</figure>\n"))
+  (page corpus state (or (h :title) (st :id)) (string out) dev))
+
+(defn research-page [corpus state dev]
+  (def out @"<h1>Research</h1>\n<p>Our own studies, mostly of base rates: how unusual is the fact an argument relies on, for a writer of the period? Each study states its question, its prediction and its method before any data is examined, and is committed to the repository in that form, so the registration date can be compared with the result. Predictions are not changed after registration; results are reported whichever way they fall.</p>\n<table class=\"changes\">\n<tr><th>Study</th><th>Status</th><th>Registered</th><th>Arguments</th></tr>\n")
+  (eachp [id st] (corpus :studies)
+    (def h (st :header))
+    (push out "<tr><td><a href=\"study-" id ".html\">" (inline corpus (or (h :title) id)) "</a></td><td>"
+          (esc (or (h :status) "")) "</td><td>" (esc (or (h :registered) "")) "</td><td>" (esc (or (h :arguments) "")) "</td></tr>\n"))
+  (push out "</table>\n")
+  (page corpus state "Research" (string out) dev))
+
 (defn error-page [msg dev]
   (string "<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><title>Build error</title>"
           "<link rel=\"stylesheet\" href=\"style.css\"></head><body>\n<h1>Build error</h1>\n<pre>"
@@ -277,6 +313,9 @@
   (put pages "index.html" (index-page corpus state dev))
   (put pages "sources.html" (sources-page corpus state dev))
   (put pages "changes.html" (changes-page corpus state dev))
+  (put pages "research.html" (research-page corpus state dev))
+  (eachp [id st] (corpus :studies)
+    (put pages (string "study-" id ".html") (study-page corpus state st dev)))
   (put pages "style.css" (slurp "static/style.css"))
   (each n (corpus :numbers)
     (put pages (string n ".html") (argument-page corpus state n dev))

@@ -4,6 +4,7 @@
 (import ./src/patchlog)
 (import ./src/render)
 (import ./src/book)
+(import ./src/research)
 
 (def usage
   ``usage: folio <command>
@@ -66,7 +67,7 @@
       (array/push parts (string path ":" (st :modified) ":" (st :size)))
       (when (= :directory (st :mode))
         (each f (sort (os/dir path)) (add (string path "/" f))))))
-  (each p ["arguments" "patches" "sources.txt" "front.txt" "static"] (add p))
+  (each p ["arguments" "patches" "sources.txt" "front.txt" "static" "research"] (add p))
   (string/join parts "|"))
 
 (def- mime {"html" "text/html; charset=utf-8" "css" "text/css; charset=utf-8"})
@@ -113,6 +114,10 @@
   (def corpus (content/load-corpus))
   (unless (empty? (corpus :problems)) (die (string/join (corpus :problems) "\n")))
   (os/mkdir "_book")
+  (os/mkdir "_book/charts")
+  (eachp [id st] (corpus :studies)
+    (when (st :chart)
+      (spit (string "_book/charts/" id ".svg") (research/svg (st :chart) (get-in st [:header :chart-title])))))
   (spit "_book/book.typ" (book/typst-source corpus state))
   (print "wrote _book/book.typ")
   (def code (os/execute ["typst" "compile" "_book/book.typ" "_book/book.pdf"] :p))

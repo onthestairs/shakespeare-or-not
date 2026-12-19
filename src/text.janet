@@ -71,13 +71,16 @@
   out)
 
 (defn parse-blocks
-  "Split a section into blocks: [:para text] [:quote text] [:list items]."
+  "Split a section into blocks: [:para text] [:quote text] [:list items]
+  [:chart study-id]. A chart block is a single line \"chart: <study-id>\"."
   [text]
   (def blocks @[])
   (each chunk (string/split "\n\n" text)
     (def lines (filter |(not (empty? (string/trim $))) (string/split "\n" chunk)))
     (unless (empty? lines)
       (cond
+        (and (= 1 (length lines)) (peg/match ~(* "chart:" (any " ") (some (+ (range "az" "09") "-")) -1) (first lines)))
+        (array/push blocks [:chart (string/trim (string/slice (first lines) 6))])
         (all |(string/has-prefix? ">" $) lines)
         (array/push blocks [:quote (string/join (map |(string/trim (string/slice $ 1)) lines) " ")])
         (string/has-prefix? "- " (first lines))

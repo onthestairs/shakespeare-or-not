@@ -12,3 +12,6 @@ devenv.local.yaml
 # folio build output
 _site/
 _book/
+
+# research corpora (large, downloaded by the study scripts)
+corpora/

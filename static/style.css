@@ -56,3 +56,6 @@ pre.diff .hunk { font-style: italic; }
 .missing { border-bottom: 1px dashed #000; color: #555; }
 .strength { font-variant: small-caps; }
 table.toc td.str { font-variant: small-caps; font-size: 0.85em; text-align: right; white-space: nowrap; padding-left: 1em; color: #333; }
+figure.chart { margin: 1em 0; overflow-x: auto; }
+figure.chart svg { max-width: 100%; height: auto; }
+figure.chart figcaption, figcaption { font-size: 0.85em; font-style: italic; }
