@@ -2,6 +2,7 @@ Argument: 1
 Title: No manuscript of any play or poem survives in Shakespeare's hand
 Category: The Documentary Record
 Status: standing
+Strength: weak
 Related: 2, 3, 7
 Advanced-By: twain1909, greenwood1908, price2001
 

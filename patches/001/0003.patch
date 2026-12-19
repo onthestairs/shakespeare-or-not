@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 1
+Sequence: 3
+Date: 2026-12-19T01:33:02Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:c18c044d853329720ec3c87be82eba143e526851338caae6e36efc64d644d3f0
+
+--- a/arguments/001.txt
++++ b/arguments/001.txt
+@@ -2,6 +2,7 @@
+ Title: No manuscript of any play or poem survives in Shakespeare's hand
+ Category: The Documentary Record
+ Status: standing
++Strength: weak
+ Related: 2, 3, 7
+ Advanced-By: twain1909, greenwood1908, price2001
+ 
