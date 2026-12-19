@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 11
+Sequence: 2
+Date: 2026-12-19T01:33:07Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:9d1a3450e2fc0ff2c501f676748cc34542e97b50ebc99ae6b18c6d73ba8ad217
+
+--- a/arguments/011.txt
++++ b/arguments/011.txt
+@@ -2,6 +2,7 @@
+ Title: No one in Stratford, including his son-in-law, recorded him as a writer during his lifetime
+ Category: The Documentary Record
+ Status: standing
++Strength: weak
+ Related: 6, 25
+ Advanced-By: twain1909, price2001
+ 
