@@ -2,6 +2,7 @@ Argument: 8
 Title: Henslowe's diary, which records payments to dozens of playwrights, never names Shakespeare
 Category: The Documentary Record
 Status: standing
+Strength: weak
 Related: 7
 Advanced-By: price2001
 

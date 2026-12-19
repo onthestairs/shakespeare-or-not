@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 8
+Sequence: 2
+Date: 2026-12-19T01:33:05Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:e1dfa355a36af187b287429edf666142f8b50eaa5b103c6781e218a497b5cb03
+
+--- a/arguments/008.txt
++++ b/arguments/008.txt
+@@ -2,6 +2,7 @@
+ Title: Henslowe's diary, which records payments to dozens of playwrights, never names Shakespeare
+ Category: The Documentary Record
+ Status: standing
++Strength: weak
+ Related: 7
+ Advanced-By: price2001
+ 
