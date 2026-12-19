@@ -1,0 +1,73 @@
+Study: elegies
+Title: Were the deaths of English writers marked in print?
+Status: registered
+Registered: 2026-12-19
+Arguments: 10
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Writers named by Meres whose death was commemorated in print within two years
+
+This study was registered, and committed to the repository, before the corpus was searched for any notice of any writer's death. The corpus has been searched before, for "ever-living" and for the names in the hyphenation study, and some passages about writers were seen then. One was Holland's elegy on Shakespeare in the First Folio. The analyst also knows the published discussion: no elegy on Shakespeare was printed before 1623, and William Basse's elegy circulated in manuscript. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+No elegy on Shakespeare was printed when he died in 1616. Anti-Stratfordians argue that the death of the most celebrated English writer could not have passed unremarked unless he was not known to be that writer (#10). The refutation replies that printed elegies for commoner playwrights were not customary, naming Kyd and Nashe. We ask how often the death of an English writer of the period was commemorated in print within two years.
+
+The writers compared are chosen by a contemporary, not by us. They are every English writer named in Francis Meres's "Comparative discourse of our English Poets" in _Palladis Tamia_ (1598), whose year of death is known and falls between 1586 and 1641. Shakespeare is one of them, named by Meres in several lists. The 1598 edition is not in Phase I, so we use the same text as reissued in _Wits Common wealth. The second part_ (1634; TCP A07448).
+
+== Prediction ==
+
+- P1. Fewer than a quarter of the professional playwrights, apart from Shakespeare, have a printed commemoration within two years of their death.
+- P2. Fewer than half of all the writers, apart from Shakespeare, have one.
+- P3. Writers who were knights or peers at their death have one more often than the rest.
+- P4. As the refutation says, neither Kyd nor Nashe has one.
+
+P1, P2 and P4, if borne out, support the refutation. They are included because we expect them to be true. If any of them fails, the argument gains.
+
+== Interpretation ==
+
+Write _E_ for the share of professional playwrights, apart from Shakespeare, whose death was commemorated in print within two years. The strength of §10 is then set by this table, which covers every result:
+
+- E below 25%: Shakespeare's printed silence was typical for a professional playwright. §10 is lowered to _weak_.
+- E from 25% up to, but not including, 75%: silence was common, though not usual. §10 stays at _moderate_.
+- E of 75% or more: silence was unusual. §10 is raised to _strong_.
+
+If fewer than eight professional playwrights other than Shakespeare are in the roster, E is computed over all the writers other than Shakespeare instead, with the same thresholds.
+
+Whatever the outcome, §10 will be revised to report the result, with this study's chart. Any statement in its refutation that the study contradicts, such as the one about Kyd and Nashe, will be corrected.
+
+== Method ==
+
+The roster is fixed first, before any search for notices:
+
+- List every personal name of an English writer in the "Comparative discourse" section of A07448. Classical, Italian, French and other foreign writers are left out.
+- Give each writer a year of death, from the _Oxford Dictionary of National Biography_ as known to the analyst. Writers whose year of death is unknown, or uncertain by more than a year, are left out, as are those who died outside 1586–1641.
+- Mark each writer a _professional playwright_ if he wrote at least one play for a London commercial company, adult or boys'. Mark each a _knight or peer_ if he held that rank at his death.
+- List the spellings of each surname to search for.
+- Commit the roster, as roster.tsv, before the next step.
+
+The search:
+
+- For each writer, use the texts whose source date falls from his year of death through seven years after.
+- Find every occurrence of his surname, in any listed spelling, beginning with a capital letter. Keep those within forty words of a word about death or memory: elegy, epitaph, epicedium, obsequies, funeral, hearse, tomb, grave, monument, death, dead, died, deceased, late, memory, ghost, mourn. All spellings are allowed, with u/v and i/y interchanged.
+- If a writer has more than 400 such candidates, the analyst checks a random sample of 400, drawn with seed 1616. The writer is recorded as "not found (sampled)" if the sample contains no commemoration.
+
+What counts as a commemoration:
+
+- It is a passage on the writer's death, memory or burial: an elegy, an epitaph, a funeral poem, or a memorial tribute in prose or verse.
+- It must be at least four lines of verse or two sentences of prose. A passing mention that he is dead does not count.
+- A passage on his death that is hostile, as Gabriel Harvey's on Robert Greene, is recorded as a _notice_, not a commemoration.
+- The analyst records the earliest commemoration found for each writer, with the text, its date, and whether the date falls within two years.
+
+Measures:
+
+- The primary measure is the share of writers with a commemoration printed in the year of death or the two years after. Report it separately for the professional playwrights and for all writers, each apart from Shakespeare.
+- As secondary measures, report the share within seven years, and the share with any notice, hostile or not.
+- Report the knights and peers and the others separately, for P3.
+- Francis Beaumont is named in §10 but is not in Meres's roster. His result is reported, but not counted.
+
+Limitations: Phase I holds only part of what was printed, so a commemoration missing from it may still have been printed. This bears equally on every writer in the roster, Shakespeare included. Manuscript elegies, such as Basse's, are outside the study. The classifications are made by a language model, Claude Opus 5.5, and every candidate passage is published with the decision on it.
+
+== Result ==
+
+Not yet run.
