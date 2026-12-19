@@ -1,0 +1,18 @@
+Argument: 36
+Title: Sonnet 76 says "every word doth almost tell my name", hiding the name E. Vere
+Category: The Poems and Sonnets
+Status: standing
+Related: 35
+Advanced-By: ogburn1984, anderson2005
+
+Sonnet 76 asks:
+
+> Why write I still all one, ever the same, And keep invention in a noted weed, That every word doth almost tell my name, Showing their birth, and where they did proceed?
+
+Oxfordians read "ever the same" and "every word" as puns on "E. Ver", the name Edward de Vere, and connect "ever the same" with Oxford's motto _Vero nihil verius_ ("nothing truer than truth"). They take the sonnet as the author's confession that his true name is concealed in his words [ogburn1984; anderson2005].
+
+== Refutation ==
+
+"Ever" and "every" are among the commonest words in the language. They occur hundreds of times in the works of every writer of the period, so their presence in a poem proves nothing. The sonnet's subject is stylistic: the poet's verse is so recognisably his own, "ever the same", that each word almost announces its author. This makes sense for any poet [mccrea2005; shapiro2010].
+
+Where the Sonnets do pun on their author's name, the pun is explicit and repeated. It is "Will", in Sonnets 135, 136 and 143 [shakespeare1609] (#35).
