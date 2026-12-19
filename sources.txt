@@ -347,3 +347,105 @@ Short: Wells and Taylor 1987
 Author: Stanley Wells and Gary Taylor, with John Jowett and William Montgomery
 Title: William Shakespeare: A Textual Companion
 Published: Oxford: Clarendon Press, 1987
+
+# Sources for the alternative-candidate sections.
+
+Key: elliott1996
+Short: Elliott and Valenza 1996
+Author: Ward E. Y. Elliott and Robert J. Valenza
+Title: And Then There Were None: Winnowing the Shakespeare Claimants
+In: Computers and the Humanities
+Published: 30, no. 3 (1996): 191–245
+
+Key: hoffman1955
+Short: Hoffman 1955
+Author: Calvin Hoffman
+Title: The Murder of the Man Who Was "Shakespeare"
+Published: New York: Julian Messner, 1955
+
+Key: hotson1925
+Short: Hotson 1925
+Author: J. Leslie Hotson
+Title: The Death of Christopher Marlowe
+Published: London: Nonesuch Press, 1925
+
+Key: james2005
+Short: James and Rubinstein 2005
+Author: Brenda James and William D. Rubinstein
+Title: The Truth Will Out: Unmasking the Real Shakespeare
+Published: Harlow: Pearson Longman, 2005
+
+Key: lefranc1918
+Short: Lefranc 1918
+Author: Abel Lefranc
+Title: Sous le masque de "William Shakespeare": William Stanley, VIe comte de Derby
+Published: 2 vols. Paris: Payot, 1918–19
+
+Key: matthew1660
+Short: Matthew 1660
+Author: Sir Tobie Matthew
+Title: A Collection of Letters
+Published: London, 1660
+
+Key: may1980
+Short: May 1980
+Author: Steven W. May
+Title: The Poems of Edward DeVere, Seventeenth Earl of Oxford, and of Robert Devereux, Second Earl of Essex
+In: Studies in Philology
+Published: 77, no. 5 (1980)
+
+Key: mendenhall1901
+Short: Mendenhall 1901
+Author: T. C. Mendenhall
+Title: A Mechanical Solution of a Literary Problem
+In: Popular Science Monthly
+Published: 60 (December 1901): 97–105
+
+Key: meres1598
+Short: Meres 1598
+Author: Francis Meres
+Title: Palladis Tamia: Wits Treasury
+Published: London: P. Short for Cuthbert Burbie, 1598
+
+Key: nicholl1992
+Short: Nicholl 1992
+Author: Charles Nicholl
+Title: The Reckoning: The Murder of Christopher Marlowe
+Published: London: Jonathan Cape, 1992
+
+Key: puttenham1589
+Short: Puttenham 1589
+Author: [George Puttenham]
+Title: The Arte of English Poesie
+Published: London: Richard Field, 1589
+
+Key: spedding1861
+Short: Spedding 1861–74
+Author: James Spedding, ed.
+Title: The Letters and the Life of Francis Bacon
+Published: 7 vols. London: Longman, 1861–74
+
+Key: taylor2016
+Short: Taylor et al. 2016
+Author: Gary Taylor, John Jowett, Terri Bourus and Gabriel Egan, eds.
+Title: The New Oxford Shakespeare: The Complete Works
+Published: Oxford: Oxford University Press, 2016
+
+Key: ward1928
+Short: Ward 1928
+Author: B. M. Ward
+Title: The Seventeenth Earl of Oxford, 1550–1604, from Contemporary Documents
+Published: London: John Murray, 1928
+
+Key: williams1975
+Short: Williams 1975
+Author: C. B. Williams
+Title: Mendenhall's Studies of Word-Length Distribution in the Works of Shakespeare and Bacon
+In: Biometrika
+Published: 62, no. 1 (1975): 207–12
+
+Key: williams2006
+Short: Williams 2006
+Author: Robin P. Williams
+Title: Sweet Swan of Avon: Did a Woman Write Shakespeare?
+Published: Berkeley: Wilton Circle Press, 2006
