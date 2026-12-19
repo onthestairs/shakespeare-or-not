@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 24
+Sequence: 2
+Date: 2026-12-19T01:33:15Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:36d78bb7b7f047b869d86fcf87d2749b4be588452a4a97e75b991f9b7294a16b
+
+--- a/arguments/024.txt
++++ b/arguments/024.txt
+@@ -2,6 +2,7 @@
+ Title: Jonson's epigram "On Poet-Ape" mocks Shakespeare as a thief of other men's work
+ Category: Contemporary Testimony
+ Status: standing
++Strength: weak
+ Related: 23, 25
+ Advanced-By: price2001, ogburn1984
+ 
