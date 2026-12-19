@@ -2,6 +2,7 @@ Argument: 39
 Title: The verses marked in Oxford's Geneva Bible correspond to the biblical allusions in the plays
 Category: The Case for Oxford
 Status: standing
+Strength: weak
 Related: 37
 Advanced-By: stritmatter2001, anderson2005
 

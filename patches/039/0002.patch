@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 39
+Sequence: 2
+Date: 2026-12-19T01:33:22Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Assess strength as weak
+Result: sha256:a8484ee3499ece4cf8b00758e8d58712b29857c93a98e7c6675b24675a5ed287
+
+--- a/arguments/039.txt
++++ b/arguments/039.txt
+@@ -2,6 +2,7 @@
+ Title: The verses marked in Oxford's Geneva Bible correspond to the biblical allusions in the plays
+ Category: The Case for Oxford
+ Status: standing
++Strength: weak
+ Related: 37
+ Advanced-By: stritmatter2001, anderson2005
+ 
