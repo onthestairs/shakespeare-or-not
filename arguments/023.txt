@@ -1,0 +1,18 @@
+Argument: 23
+Title: Greene's "upstart Crow" depicts a player who took credit for others' work
+Category: Contemporary Testimony
+Status: standing
+Related: 9, 24
+Advanced-By: price2001, ogburn1984
+
+_Greenes, Groats-worth of Witte_ (1592), published after Robert Greene's death, warns three fellow playwrights against the players:
+
+> there is an upstart Crow, beautified with our feathers, that with his Tygers hart wrapt in a Players hyde, supposes he is as well able to bombast out a blanke verse as the best of you: and beeing an absolute Johannes fac totum, is in his owne conceit the onely Shake-scene in a countrey.
+
+Anti-Stratfordians read "beautified with our feathers" as a charge that the actor Shakespeare passed off other men's writing as his own. On this reading he was a broker or front man, a "Johannes fac totum" (Jack-of-all-trades), not an author. The passage would then be the earliest contemporary hint that the name concealed someone else [greene1592; price2001; ogburn1984].
+
+== Refutation ==
+
+"Tygers hart wrapt in a Players hyde" parodies a line from _3 Henry VI_ (1.4.137), "O tiger's heart wrapped in a woman's hide!" The attack makes sense only if the target was known to have written that line. The complaint is that a mere player has presumed to write blank verse in competition with university-trained playwrights. The crow "beautified with our feathers" is an actor who speaks their lines and now writes his own, a familiar image from Horace and Aesop [schoenbaum1977; shapiro2010].
+
+Henry Chettle, who prepared the pamphlet for the press, apologised in _Kind-Harts Dreame_ (December 1592) to one of the writers who had taken offence. He praised that writer's civil demeanour and "his facetious grace in writting, that aprooves his Art". This is widely, though not universally, taken to refer to Shakespeare [chettle1592; chambers1930, vol. 2].
