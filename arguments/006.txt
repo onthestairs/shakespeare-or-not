@@ -2,6 +2,7 @@ Argument: 6
 Title: The documented life is that of a grain-hoarder, moneylender and litigant
 Category: The Documentary Record
 Status: standing
+Strength: weak
 Related: 7, 11
 Advanced-By: twain1909, price2001
 
