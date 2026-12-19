@@ -2,6 +2,7 @@ Argument: 5
 Title: No letter by Shakespeare survives, and the only letter addressed to him concerns a loan
 Category: The Documentary Record
 Status: standing
+Strength: weak
 Related: 7
 Advanced-By: price2001, sac2007
 
