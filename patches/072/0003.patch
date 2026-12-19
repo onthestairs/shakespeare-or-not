@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 72
+Sequence: 3
+Date: 2026-12-19T21:53:00Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: corrections after a second independent review
+Result: sha256:9ff7fca3dbb4a00ec99d350f1f7b3db99575f1a622bcae63a944e12873f9abde
+
+--- a/arguments/072.txt
++++ b/arguments/072.txt
+@@ -11,7 +11,7 @@
+ 
+ == Refutation ==
+ 
+-Anonymous publication was common, but it does not help the argument, because Shakespeare's works were not anonymous. They bore a name, and that name belonged to a living man in the same theatre company that performed the plays. What the argument needs is not anonymity, nor an invented name such as "Martin Marprelate", but an allonym: the name of a real, living person, used with his consent as a cover for someone else's work over twenty years. The pseudonyms the argument cites are of the other kinds. "Astrophil" is a character in a poem, not a byline; "Immerito" and "Martin" are evidently invented, and were soon traced to their authors.
++Anonymous publication was common, and several of Shakespeare's plays first appeared without his name: _Titus Andronicus_ (1594), _Richard II_, _Richard III_ and _Romeo and Juliet_ (1597), and _1 Henry IV_ (1598). But anonymity does not help the argument. From 1598 the plays, like the poems from 1593, bore a name, and that name belonged to a living man in the same theatre company that performed the plays. What the argument needs is not anonymity, nor an invented name such as "Martin Marprelate", but an allonym: the name of a real, living person, used with his consent as a cover for someone else's work over twenty years. The pseudonyms the argument cites are of the other kinds. "Astrophil" is a character in a poem, not a byline; "Immerito" and "Martin" are evidently invented. Immerito was soon known to be Spenser; who Martin was is still disputed, though John Penry and Job Throckmorton were suspected at the time.
+ 
+ How common each practice was can be counted. A pre-registered study (research/pseudonyms) coded a random sample of 400 English books of 1580–1639 from EEBO-TCP, leaving out 33 official publications such as proclamations, by the name under which the writer appeared:
+ 
