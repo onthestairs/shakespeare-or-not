@@ -1,7 +1,8 @@
 Study: promus
 Title: Were the entries in Bacon's Promus in print before he made his notes?
-Status: registered
+Status: reported
 Registered: 2026-12-19
+Reported: 2026-12-19
 Arguments: 45
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -72,3 +73,94 @@ Measures:
 - For the salutations, the number of texts is reported, with examples.
 
 The judgements of sameness are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every match is published with its decision and context. An entry is found only if its words, as normalised, stand in sequence in a text; a saying in other words is missed. Phase I holds only part of what was printed, and less before 1595 than after. Both limitations make _F_ lower than it would be if all printed books could be read, so they work against the predictions.
+
+== Result ==
+
+The analyst read 91 entries in the seeded order before 80 were eligible. Of the other 11, ten have no parallel from Shakespeare under them, and one (235) could not be found in the transcription. Of the 80 eligible entries, 44 are quotations, 30 sayings and 6 forms of speech. Their classes and patterns are in patterns.tsv, which was committed before the search.
+
+The search read 2,647 texts dated 1594 or earlier, and set aside 7 as Shakespeare's or Bacon's. It found matches for 18 of the 80 entries. For the other 62 no pattern matched in any text. Every match is in matches.tsv, with its context, and every decision is in decisions.tsv.
+
+Of the 80, 17 were found in print by another writer before 1595:
+
+- All entries (_F_): 17/80 = 21.2% (95% CI 13.7–31.4%).
+- Quotations: 9/44 = 20.5% (11.2–34.5%).
+- Sayings: 5/30 = 16.7% (7.3–33.6%).
+- Forms of speech: 3/6 = 50.0% (18.8–81.2%).
+
+The entries found, with the earliest match judged the same:
+
+- Bible verses: _Credidi, propter quod locutus_ (5) and _Vos adoratis quod nescitis_ (239), in Coverdale's Latin–English New Testament of 1538 and in Hooper (1547), Jewel (1567) and Rainolds (1583); _Fidelis sermo_ (254), in George Joye (1534).
+- Latin tags: Terence's _Homo sum, humani a me nihil alienum puto_ (36), in Udall's _Floures for Latine spekynge_ (1533); Horace's _Omne tulit punctum_ (987), glossed as a proverb in Elyot's dictionary (1542) and quoted by Parker, Pettie and van der Noot; Virgil's _Sat patriae Priamoque datum_ (20), _Musa mihi causas memora_ (1005) and _Causas nequicquam nectis_ (1017), in Fraunce (1588) and Cooper's _Thesaurus_ (1578).
+- Erasmus: the Danaids' sieve (521), through Shakespeare's "water into a sieve", in Cooper (1578); "to draw off the dregs" (730), in Timothy Kendall (1577), in Erasmus's sense: those who "delight more to drawe of the dregs, than drinke of the delicate liquour".
+- English sayings: "a cat may look on a king" (489), in Heywood's proverbs (1546); "in my paternoster, but not in my creed" (270), in Perkins (1593); "no foil to set forth" (89), in Sidney's _Arcadia_ (1590); "she is bright" (134), in Ogle (1594).
+- Forms of speech: "as ... as is" (285), in Caxton's _Recuyell_ (1473); "O the ...!" (1404), in Caxton's _Jason_ (1477), "O euil doughter. O the euil fortuned child"; "I object" (288), in Dorman (1564).
+
+The most doubtful decision is entry 134. Bacon wrote "She is bright. She may be taken in play." His sense is unknown. Ogle's "heauens are dark and shine when she is bright" uses the words in their plain sense, as do Pott's parallels, and was judged the same. Judged different, it would give _F_ = 16/80 = 20.0%.
+
+Salutations. Of 355 matches for "good morrow" and "good night", 303 are greetings or farewells, in 152 distinct texts. The rest are mostly "serve God night and day", "a good night" in the sense of a night that is good, Gascoigne's titles, and Isaiah's "to morrow shall be as this day". Both greetings occur in Caxton's _Recuyell_ (1473). Later examples include:
+
+- Chaucer's Miller's Tale (1477): "hayl maister Nicholay, Gode morow";
+- Malory (1485);
+- Hall's chronicle (1548): "saȳg good morow master Charles, & thesayd Charles answered, good morow";
+- _Ralph Roister Doister_ (1566): "Good night Roger olde knaue";
+- Florio's _First Fruites_ (1578) and Eliot's _Ortho-epia Gallica_ (1593), as phrases for learners;
+- Holinshed (1577), on the Irish: "they vse also the contracted english phrase, god morrow, that is, God giue you a good morning";
+- Marlowe's _Massacre at Paris_ (1594): "Good morrow to your Maiestie."
+
+Predictions:
+
+- P1 fails: _F_ is 21.2%, not 50% or more.
+- P2 holds: 152 texts, against the ten predicted.
+- P3 fails: 5 of the 30 sayings were found (16.7%), not half.
+
+An exploratory check, not registered and not counted, suggests that the registered search misses much. Looser searches for six sayings that were not found turned up three before 1595, each in an inflection the pattern did not allow:
+
+- "Seldom comth the better" (472), in Heywood (1546) and Aesop translations (1569, 1572);
+- "the shortest follies are the best" (148, 1589);
+- "pardon his enemie" (601, 1575).
+
+A fourth saying (791) turns up in the form "betweene the cup and the lip", in Pettie (1576) and Cooper (1578).
+
+== Interpretation ==
+
+_F_ is 21.2%, from 20% up to, but not including, 50%. Under the table fixed in advance, §45 stays at _weak_. Many entries were common, but this search could not show that most were.
+
+The result sits close to the line. With entry 134 judged different, _F_ would be 20.0% and §45 would still stay at _weak_. With one more entry judged different, it would fall below 20%. The decisions on the closest cases (134, 285, 288, 1404) are given in decisions.tsv for readers to weigh.
+
+The measure is a lower bound, as the method says: a saying is found only in the exact words, as normalised. The exploratory check found three of six unfound sayings in other inflections. So the true share in Phase I is probably well above 21%. But that check was made after the result was seen, and does not change the decision.
+
+Pott's specific claims fare worse than the argument as a whole:
+
+- She said that none of the Bible texts had been traced in other writers. Three of the six sampled were found, quoted in controversy as well as printed in Bibles.
+- She said that none of Erasmus's proverbs had been traced. Two were found in English.
+- She said that only three or four of the Latin quotations had been traced. Nine of 44 sampled were found.
+- She said that "good morrow" and "good night" were unknown before Bacon's notes. Both are used in 152 texts from 1473 on, and Holinshed in 1577 calls "god morrow" the common English phrase.
+
+== Departures and decisions after registration ==
+
+- _Patterns for one-word entries._ Entry 1418 is the single word "Brazed". The method asks for at least two words, so it was searched as "brazed *". Both matches are of literal brass and were judged different.
+- _The transcription._
+  - Some entries' numbers are misread in the transcription. Entries 206, 1245, 1474 and 1506 were read between their neighbours.
+  - Three lines are numbered "20.". The entry in sequence (line 5385) was taken.
+  - Stray numbers inside two entries, "20." and "872.", first cut off the parallels of entries 10 and 520, which were recorded as not eligible. Both were corrected to eligible before the patterns were committed and before any search.
+  - Entry 61 was ruled not eligible: its parallel is printed under 62.
+- _Hyphens._ Words are split at hyphens, in the text and in the patterns, as part of removing punctuation. This is documented in extract.janet.
+- _Misdated texts._ Two texts with source dates before printing reached England, 1069 and 1461, are in fact seventeenth-century: Barnabe Rich's _Short Survey of Ireland_ (1609) and a petition of the 1640s. Their four matches (all for "as is", 285) were marked excluded. Entry 285 was found in 1473 regardless.
+- _"Ye" for "I"._ Normalisation turns "ye" into "i" (y for i, final e dropped). So "I object" (288) also matched "ye object". Those matches were judged different, and the entry was found only on "I obiect".
+- _Salutation patterns._ The spellings searched were written to salutations.tsv, and committed with the patterns before the search:
+  - "good", "god" or "godd", followed by "morrow", "morow" or "moro", or by "night" or "nite";
+  - the closed forms "goodmorrow", "goodmorow", "godmorrow", "godmorow", "goodnight" and "godnight".
+  Greetings and farewells used figuratively were counted, such as "bid his lusts goodnight" and the lark that sings "good morrow". All are marked in salutation-decisions.tsv.
+- _Reading order._ Matches in the same year were read in the order of their text numbers.
+- _Extractor._ After the pre-search commit, extract.janet failed to compile at its final summary print. The print was rewritten, and nothing that selects texts or matches was changed.
+- _Exploratory search._ The looser searches reported under Result were not registered.
+
+== Files ==
+
+- sample.janet: writes sample-order.txt, the seeded order of the entries.
+- pott.sha256: the checksum of the transcription of Pott's edition that was read.
+- patterns.tsv: each entry read, with its eligibility, class and search patterns, committed before the search.
+- salutations.tsv: the salutation patterns, committed before the search.
+- extract.janet: searches the corpus and writes matches.tsv and salutation-matches.tsv, with forty words of context either side.
+- decisions.tsv and salutation-decisions.tsv: the analyst's decision on every match.
+- chart.csv: the shares plotted under Data, produced by summarise.janet.

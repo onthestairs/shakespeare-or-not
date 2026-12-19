@@ -129,6 +129,7 @@
   (spit (string dir "/salutation-matches.tsv") sout)
   (print (length files) " files; " searched " dated " last-year " or earlier searched; "
          skipped " excluded as Shakespeare's or Bacon's")
-  (each k (sort (keys pats) |(< (scan-number (first (string/split "-" $0))) (scan-number (first (string/split "-" $1))))))
+  (defn entry-no [k] (scan-number (first (string/split "-" k))))
+  (each k (sort (keys pats) |(< (entry-no $0) (entry-no $1)))
     (print "  " k ": " (get counts k 0)))
   (each k (keys sals) (print "  " k ": " (get counts k 0))))
