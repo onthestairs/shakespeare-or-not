@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 45
+Sequence: 4
+Date: 2026-12-19T10:01:19Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Report the Promus study: 21% of sampled entries in print before 1595; salutations common from 1473
+Result: sha256:71a79a9daacf701948a08365932d1b4b6e74d76b75b7a9890c9daf23324e05d2
+
+--- a/arguments/045.txt
++++ b/arguments/045.txt
+@@ -11,6 +11,12 @@
+ 
+ == Refutation ==
+ 
+-The great majority of the _Promus_ entries are proverbs, Latin tags, Biblical phrases and formulas of greeting in general circulation. They occur widely in the literature of the period, so their appearance in Shakespeare shows only that both drew on the common stock. Many of Pott's parallels are loose, and similar lists could be made for other contemporary writers [friedman1957; schoenbaum1991].
++Most of the _Promus_ entries are proverbs, Latin tags, Bible verses and formulas of speech. If they were in general circulation, their appearance in Shakespeare shows only that both writers drew on the common stock. Many of Pott's parallels are also loose, and similar lists could be made for other writers of the time [friedman1957; schoenbaum1991].
+ 
+-A shared phrase is evidence of shared authorship only if it is distinctive and found nowhere else. Pott's parallels do not meet that test.
++We tested this with a pre-registered study. We took 80 entries that Pott illustrates from Shakespeare, drawn at random, and fixed search patterns for each before searching. We then searched the books of EEBO-TCP Phase I printed before 1595, before Bacon made his notes, leaving out Shakespeare and Bacon. Seventeen entries, 21% (95% CI 14–31%), were found in the same words in other writers. They include Bible verses, tags from Terence, Horace and Virgil, two of Erasmus's proverbs, "a cat may look on a king" in Heywood (1546), and "in my paternoster, but not in my creed" in Perkins (1593). This contradicts Pott's claims that none of the Bible texts or Erasmus's proverbs had been traced in other writers.
++
++chart: promus
++
++Her claim about the salutations fails outright. She held that "good morrow" and "good night" were unknown in England before Bacon's notes. They are used as greetings in 152 printed texts from Caxton (1473) on, including Chaucer, Malory, Hall's chronicle and Marlowe. Holinshed (1577) calls "god morrow" the common English phrase.
++
++The study counts only exact wording, so 21% is a lower bound. An exploratory search, made after the result and not counted, found three of six unfound sayings before 1595 in slightly different words. One example is Heywood's "Seldom comth the better". Even so, the search could not show that most entries were in print before Bacon wrote them down. The argument therefore keeps a little force: some of the parallels Pott collected are not yet traced elsewhere. But a shared phrase is evidence of shared authorship only if it is distinctive and found nowhere else, and the phrases most often cited fail that test. The full method and every decision are given with the study.
