@@ -3,6 +3,7 @@ Title: The dedications to Southampton are too intimate for a commoner to have wr
 Category: The Poems and Sonnets
 Status: standing
 Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 20, 32
 Advanced-By: ogburn1984, anderson2005
 
