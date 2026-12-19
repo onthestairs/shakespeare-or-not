@@ -75,6 +75,10 @@ The analysis is a language model's, Claude Opus 5.5, which also reads every matc
 
 The 346 selected terms have 1,986 matches in the 203 plays. All were read: 1,184 are legal uses (59.6%) and 802 are not. In the legal-vocabulary study, 23.5% of the sampled matches were legal uses. The terms read most often as legal are _arrest_ (135), _usury_ (110), _divorce_ (71), _mortgage_ (64), _bail_ and _homage_ (55 each). Those read most often as not legal are _bote_ ("boot", "to boot", 77), _gard_ ("guard", 75), _admiral_ (67), _idiot_ (60), _dower_ (41, mostly a bride's portion) and _Scot_ (37). The readings, with a note on 136 of the unclear ones, are in sheet.tsv.
 
+figure: reading | For the twelve terms with the most matches, the share read as legal uses. Some terms are almost always legal ("arrest", "usury", "mortgage"). Others matched only an ordinary word: _bote_ is the old spelling of "boot", _gard_ of "guard", and an admiral was a naval commander. Drawn after the result; the breakdown was not registered.
+
+figure: terms | The twelve terms with the most legal uses, in all 203 plays. Drawn after the result.
+
 Consistency. The second reading of 100 matches agrees with the first on 99. The one difference is M0373, Webster's "this paper may doe knights seruice", read first as legal and then as not legal. As the departures below explain, the two readings were not independent, so this figure overstates the agreement.
 
 Now that the key has been read, the plays can be named. Some of the legal uses, in the study's normalised spelling:
@@ -96,9 +100,29 @@ The median U, legal uses per 10,000 words, of each dramatist's plays (results/au
 
 Jonson (2.21), Middleton and Webster are all above him. The rates are close in the middle of the table: eight dramatists, from Fletcher (2.34) to Shakespeare, lie within 0.34 of one another.
 
+figure: plays | Every play's U, one ring per play, with each dramatist's median marked by a bar; Shakespeare's 27 plays are the filled dots. Dramatists are in order of their median. "(Inns)" marks the three trained at the Inns of Court, and "(Inns?)" the two whose training is uncertain. Drawn after the result.
+
+figure: shakespeare | The ten terms Shakespeare's plays use most often in a legal sense. About a fifth of his 139 legal uses are of "arrest". Drawn after the result.
+
 Wilson's lead comes from Usury, a character in two of his three plays. Of his 94 legal uses, 79 are of _usury_ and 48 of those name the character. The reading rule counts usury named as an offence as legal, and the analyst applied it to the allegorical figure as well. Wilson is in the comparison group, and his place does not move its median much.
 
+The plays with the most legal uses. Nearly all the plays at the top are comedies of money, debt and marriage, set in a city full of usurers, creditors, sergeants and lawyers. Their plots need the law. Some of their legal uses, in the study's normalised spelling:
+
+- Wilson, _The Three Ladies of London_, where Usury is a character: "usurie hath undone mee and now he hates me to the death";
+- Middleton, _The Phoenix_, whose lawyer Tangle delights in writs: "o raptures i heere a writ of demur there a procedendo heere a sui surrara there a capiendo tricks delayes money lawes";
+- Chapman, _All Fools_, which ends with a notary reading out a deed of divorce: "feoffments endowments uowchers double uowchers priuie entries actions declarations explications reioinders surreioinders";
+- Middleton, _A Trick to Catch the Old One_: "why doe you thinke ifaith hee was euer so simple to morgage his lands to his uncle";
+- Shakespeare, _The Comedy of Errors_, in which a man is arrested for a gold chain that was delivered to his twin: "tell her i am arrested in the streete and that shall baile me";
+- Massinger, _The City Madam_: "i can make my wife a iointure of such lands too as are not encombred no annuity or statue lying on'em";
+- Brome, _The Antipodes_, at a court in a topsy-turvy land: "now sir are you the plaintiffe or defendant | both as the case requires my lord".
+
+figure: top-plays | The twelve plays with the highest U, legal uses per 10,000 words. _The Comedy of Errors_ is sixth; the rest of Shakespeare's plays are well below. Drawn after the result; the ranking of plays was not registered.
+
+Shakespeare's plays vary widely. _The Comedy of Errors_ (12.5) and _Richard II_ (6.5) are high; _Julius Caesar_ has no legal use of these terms, and _As You Like It_ and _Antony and Cleopatra_ one each. As the registration warned, a play's rate depends on its subject as well as its author.
+
 Shuffles. In 10,000 shuffles of the author labels among the plays, the Inns of Court group's median was at least as high as observed in 36.4%. Shakespeare's median was at least as high as observed in 45.2%. Neither is distinguished from chance.
+
+figure: shuffles | Shakespeare's median U in each of the 10,000 shuffles, in bins of 0.1, against the median of his own plays. His median sits in the middle of what random sets of 27 plays give. Drawn after the result by figures.janet, which repeats the shuffles of score.janet with the same seed and checks that it gets the same share.
 
 Predictions:
 
@@ -126,6 +150,8 @@ Like the first study, this one counts and does not judge whether a term is used 
 - _Matcher artefacts._ The matcher splits some words: "banck route" (bankrupt) matches _rout_, and "ferme" (firm) matches _farm_. These were read as not legal.
 - _The consistency check is not independent._ The second reading was made by the same analyst, in the same working session as the first, with the first readings still in its context. The registration did not rule this out, but it makes the 99 of 100 an upper bound on the agreement rather than a measure of it. An independent re-reading, by another reader or by a fresh session of the model without the first readings, would be a fair test. Its result would be reported here without changing the counts, which by the registration use the first readings.
 
+- _Figures and the plays with the most legal uses._ The six figures on this page and the section on the plays with the most legal uses were added after the result was reported, and their form was chosen after it. figures.janet writes their data. The breakdowns by play and by term were not registered. To draw the shuffles on a narrow range, the site's histogram was changed to mark its axis in ones when the data span 12 or less; the other studies' histograms are unchanged. The site's bar charts were also widened to fit long labels, such as the plays' titles; charts with short labels are unchanged.
+
 == Data ==
 
 chart.csv, written by score.janet, gives each dramatist's median U, with the Inns of Court dramatists marked.
@@ -140,3 +166,5 @@ chart.csv, written by score.janet, gives each dramatist's median U, with the Inn
 - recheck.janet, recheck.tsv: the consistency check, with the second readings.
 - score.janet, results/score.txt, results/authors.tsv, results/plays.tsv: the measures and the predictions.
 - chart.csv: the medians, for the chart.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (plays.dots.csv, top-plays.bars.csv, terms.bars.csv, reading.bars.csv, shakespeare.bars.csv, shuffles.histogram.csv).
