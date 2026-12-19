@@ -1,0 +1,14 @@
+Argument: 38
+Title: Hamlet's capture by pirates repeats an episode from Oxford's life
+Category: The Case for Oxford
+Status: standing
+Related: 37
+Advanced-By: ogburn1984, anderson2005
+
+In 1576, returning from his travels in Italy, the Earl of Oxford's ship was attacked by pirates in the English Channel. He was robbed and stripped and, by his own account, was lucky to escape with his life [nelson2003]. In _Hamlet_ (4.6) the prince, on his way to England, is captured by pirates, and he describes the encounter in a letter to Horatio. Oxfordians present this as one of many episodes in which the plays reflect events of Oxford's life that the Stratford man could not have known [ogburn1984; anderson2005].
+
+== Refutation ==
+
+Capture by pirates was a familiar hazard of sea travel and a stock device of romance and drama. Plutarch's life of Julius Caesar, available in North's translation (1579), tells of Caesar's capture by pirates, and pirates are common in the Greek romances and in Sidney's _Arcadia_. The episode in _Hamlet_ is a plot device that returns the prince to Denmark. Its details do not resemble the attack on Oxford, in which Oxford was the victim of robbery and the pirates did not help him on his way [mccrea2005].
+
+Biographical parallels of this sort can be multiplied for any well-documented life, and they are not evidence of authorship unless they are both specific and otherwise unexplained.
