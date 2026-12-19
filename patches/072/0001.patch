@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 72
+Sequence: 1
+Date: 2026-12-19T11:04:28Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:ce7ccb99cad7c8926291e6324c132960caee4da45df6d39336bdba94457d3adf
+
+--- /dev/null
++++ b/arguments/072.txt
+@@ -0,0 +1,16 @@
++Argument: 72
++Title: Writing under pseudonyms was common, so "Shakespeare" could easily be a pen name
++Category: The Name
++Status: standing
++Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 26, 27, 46, 51, 58, 68
++Advanced-By: nir2023b, nir2023c
++
++Phoebe Nir argues that "pseudonyms have a proud tradition in the arts", from Homer to Mark Twain, Lewis Carroll and Lady Gaga, and that "even a cursory examination of Elizabethan England shows that this was a milieu in which anonymous writing abounded" [nir2023b; nir2023c]. Sidney wrote his sonnets as "Astrophil", Spenser published _The Shepheardes Calender_ (1579) as "Immerito", the Marprelate tracts appeared under the name "Martin Marprelate", and _The Arte of English Poesie_ (1589) speaks of noblemen who wrote well but whose work was not "made publicke" (#46). If concealing one's name was this ordinary, the argument goes, there is nothing strange in the greatest writer of the age writing as "William Shakespeare".
++
++== Refutation ==
++
++Anonymous publication was common, but it does not help the argument, because Shakespeare's works were not anonymous. They bore a name, and that name belonged to a living man in the same theatre company that performed the plays. What the argument needs is not anonymity, nor an invented name such as "Martin Marprelate", but an allonym: the name of a real, living person, used with his consent as a cover for someone else's work over twenty years. The pseudonyms the argument cites are of the other kinds. "Astrophil" is a character in a poem, not a byline; "Immerito" and "Martin" are evidently invented, and were soon traced to their authors.
++
++How common each practice was can be counted. We have registered a study of a random sample of books printed in 1580–1639, which will report the share published anonymously, under initials, under invented names and under the names of other living people (see research/pseudonyms). This argument will be revised to report it.
