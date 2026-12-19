@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 5
+Sequence: 1
+Date: 2026-12-19T01:06:21Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:767289c4f9d9357afa77dadeeb597bbdc01ccd26dff318255fccb8a7275235e0
+
+--- /dev/null
++++ b/arguments/005.txt
+@@ -0,0 +1,16 @@
++Argument: 5
++Title: No letter by Shakespeare survives, and the only letter addressed to him concerns a loan
++Category: The Documentary Record
++Status: standing
++Related: 7
++Advanced-By: price2001, sac2007
++
++No personal letter written by William Shakespeare is known. The only surviving letter addressed to him was written by Richard Quiney of Stratford, in London on 25 October 1598, to "my Loveinge good ffrend & contreymann Mr Wm. Shackespere", asking for help in raising £30. It was found among Quiney's own papers and so was apparently never sent [chambers1930, vol. 2; schoenbaum1977].
++
++Anti-Stratfordians contrast this with the voluminous correspondence of literary contemporaries, and argue that the one document in which a townsman addresses Shakespeare concerns money and not literature [price2001].
++
++== Refutation ==
++
++Personal letters from professional playwrights of the period are rare. None survive from Marlowe, John Webster or Thomas Dekker. Thomas Kyd's two letters survive only because they concerned a Privy Council investigation. Correspondence was kept by families and institutions with archives, chiefly the aristocracy and the state, and a commoner's letters had little chance of preservation [mccrea2005; shapiro2010].
++
++The Quiney letter shows that a Stratford townsman in London in 1598 regarded Shakespeare as a man of means and a friend, which is consistent with what is known of the London actor-sharer of the Lord Chamberlain's Men. It is not evidence about who wrote the plays.
