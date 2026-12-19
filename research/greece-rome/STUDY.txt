@@ -114,7 +114,7 @@ Predictions:
 
 _W_ is 6, which is 5 or more. Under the table fixed in advance, §49 is lowered to _negligible_.
 
-The decision rests on Dallington's single sentence, which supplies three of the six writers. Without it, _W_ would be 3, and §49 would stay at _weak_. Counted by passages, rather than by writers, the praise was given four times by writers other than Jonson in 418 matches. So the formula was not frequent. What the study shows is that it was not unique. Other writers paid the same tribute to other writers, in the same terms.
+The decision rests on Dallington's single sentence, which supplies three of the six writers. Without it, _W_ would be 3, and §49 would stay at _weak_. Counted by passages, rather than by writers, the praise was given four times by writers other than Jonson in 418 matches. So the formula was not frequent. What the study shows is that it was not unique. Other writers paid the same tribute to other writers, with the same comparison, though not in Jonson's words.
 
 The nearest case to Jonson's is John Ford's. In 1623, the year of the Folio, a commendatory poem printed with a play crowned its author "a Poet, whom no Rome, nor Greece, Transcend". Selvaggi's distich on Milton is the same comparison in its plainest form. Jonson's use of the comparison for Shakespeare and for Bacon tells us that he admired both. It does not tell us that they were one man, any more than Ford's and Selvaggi's make Webster or Milton into Bacon.
 
@@ -127,6 +127,10 @@ P2 failed. "Insolent Greece" itself, Seneca's phrase, was not found in English b
 - _Texts and their authors._ Jonson's Folio poem is in a text whose author is given as Shakespeare, so it was not flagged as Jonson's by the search. It was coded as Jonson's and not counted. Selvaggi's distich is in a book by Milton. It was counted, because the praise is Selvaggi's and the book is not Jonson's.
 - _Attribution._ The poem in _The Duchess of Malfi_ is signed "IOHN FORD" in the transcription (A14872), just beyond the forty words of context recorded. The attribution does not affect _W_.
 - _Chart._ The chart's decades were chosen after the result. The last bar runs from 1640 to 1650, the end of the range searched.
+- _After review._ On 19 December 2026, after the report, a second review by another model (Claude Fable 5.1) raised the points below. The earlier text is in the repository's history.
+  - _Order of commits._ The registered procedure commits the results before the report. Here summarise.janet, codes.tsv, matches.tsv and chart.csv were first committed in the same commit as the report. The registration and the search scripts were committed before the search.
+  - _"In the same terms."_ The Interpretation had said that other writers paid the tribute "in the same terms". P2 failed, so the terms were not the same: the comparison recurs, the words do not. It now says so.
+  - _Dallington._ Three of the six writers in _W_ come from Dallington's catalogue of the best authors in each modern language, which sets them against Greece and Rome as a list, not in a sentence of praise addressed to one writer. Coding it _praise_ is lenient, and the rating rests on it, as the Interpretation says.
 
 == Files ==
 

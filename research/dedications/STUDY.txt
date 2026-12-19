@@ -148,6 +148,9 @@ On either reading, a commoner professing love for a peer, or giving him himself 
 - _Incomplete transcriptions._ Two dedications (Hoby to Burghley, 1586; Whetstone to Warwick, 1587) break off in the transcription before the subscription. They were coded on what survives, and both are coded neither L nor T.
 
 Limitations, beyond those above. The coding is a single reader's judgement, and much of it turns on how formulaic words are read. That is why the stricter count is given, and why every code is published with its evidence. The sample is of dedications tagged as such in Phase I. Their first sixty words name a peer, so a dedication that names its patron only later is missed.
+- _After review._ On 19 December 2026, after the report, a second review by another model (Claude Fable 5.1) raised the points below. The earlier text is in the repository's history.
+  - _Order of commits._ The registered procedure commits the scripts before any reading and the results before the report. Here extract.janet was first committed together with its own output, candidates.tsv, and summarise.janet, codes.tsv and chart.csv were first committed together with the report. The registration was committed before any dedication was read.
+  - _Sidney._ Sidney's _Arcadia_ (1593) carries his letter to his sister the Countess of Pembroke, signed "Your louing brother", and it was coded L. That is a brother's love, not a client's, and the writer, a knight, had been dead seven years. Left out, _I_ would be 58/149 = 38.9%, and no threshold is crossed.
 
 == Files ==
 

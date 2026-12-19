@@ -89,7 +89,7 @@ Of the 80, 17 were found in print by another writer before 1595:
 
 The entries found, with the earliest match judged the same:
 
-- Bible verses: _Credidi, propter quod locutus_ (5) and _Vos adoratis quod nescitis_ (239), in Coverdale's Latin–English New Testament of 1538 and in Hooper (1547), Jewel (1567) and Rainolds (1583); _Fidelis sermo_ (254), in George Joye (1534).
+- Bible verses: _Credidi, propter quod locutus_ (5) and _Vos adoratis quod nescitis_ (239), in Hooper (1547), Jewel (1567) and Rainolds (1583), as well as in Coverdale's Latin–English New Testament of 1538; _Fidelis sermo_ (254), in George Joye (1534).
 - Latin tags: Terence's _Homo sum, humani a me nihil alienum puto_ (36), in Udall's _Floures for Latine spekynge_ (1533); Horace's _Omne tulit punctum_ (987), glossed as a proverb in Elyot's dictionary (1542) and quoted by Parker, Pettie and van der Noot; Virgil's _Sat patriae Priamoque datum_ (20), _Musa mihi causas memora_ (1005) and _Causas nequicquam nectis_ (1017), in Fraunce (1588) and Cooper's _Thesaurus_ (1578).
 - Erasmus: the Danaids' sieve (521), through Shakespeare's "water into a sieve", in Cooper (1578); "to draw off the dregs" (730), in Timothy Kendall (1577), in Erasmus's sense: those who "delight more to drawe of the dregs, than drinke of the delicate liquour".
 - English sayings: "a cat may look on a king" (489), in Heywood's proverbs (1546); "in my paternoster, but not in my creed" (270), in Perkins (1593); "no foil to set forth" (89), in Sidney's _Arcadia_ (1590); "she is bright" (134), in Ogle (1594).
@@ -134,7 +134,7 @@ Pott's specific claims fare worse than the argument as a whole:
 - She said that none of the Bible texts had been traced in other writers. Three of the six sampled were found, quoted in controversy as well as printed in Bibles.
 - She said that none of Erasmus's proverbs had been traced. Two were found in English.
 - She said that only three or four of the Latin quotations had been traced. Nine of 44 sampled were found.
-- She said that "good morrow" and "good night" were unknown before Bacon's notes. Both are used in 152 texts from 1473 on, and Holinshed in 1577 calls "god morrow" the common English phrase.
+- She said that "good morrow" and "good night" were unknown before Bacon's notes. Both are used in 152 texts from 1473 on, and Holinshed in 1577 says that the Irish "vse also the contracted english phrase, god morrow".
 
 == Departures and decisions after registration ==
 
@@ -154,6 +154,10 @@ Pott's specific claims fare worse than the argument as a whole:
 - _Reading order._ Matches in the same year were read in the order of their text numbers.
 - _Extractor._ After the pre-search commit, extract.janet failed to compile at its final summary print. The print was rewritten, and nothing that selects texts or matches was changed.
 - _Exploratory search._ The looser searches reported under Result were not registered.
+- _After review._ On 19 December 2026, after the report, a second review by another model (Claude Fable 5.1) raised the points below. The earlier text is in the repository's history.
+  - _Order of commits._ The registered procedure commits the scripts before the search and the results before the report. The patterns and the search script were committed before any search, but summarise.janet, decisions.tsv and matches.tsv were first committed together with the report. The extractor change in that commit is recorded above.
+  - _Holinshed._ The Interpretation had said that Holinshed "calls 'god morrow' the common English phrase". His words, on the Irish, are "they vse also the contracted english phrase, god morrow". It now quotes them.
+  - _Bible verses._ Pott's claim was about other writers, and the list of verses found had led with Coverdale's printed New Testament. It now leads with the writers who quote them. The count is unchanged.
 
 == Files ==
 

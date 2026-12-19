@@ -95,7 +95,7 @@ The 367 texts, by the name under which the writer appeared:
 - an invented name: 4 (1.1%);
 - an allonym, a misattribution or a dead person's name: none.
 
-By genre, the writer's name is missing (initials or none) from 38% of literary texts, 48% of controversy and 22% of other texts. Anonymity was commonest in religious and political controversy, where a name could be dangerous, and in ballads, plays and pamphlets.
+By genre, the writer's name is missing (initials or none) from 38% of literary texts, 48% of controversy and 22% of other texts. Of the three registered genres, anonymity was commonest in religious and political controversy, where a name could be dangerous.
 
 _H_ is 4/367 = 1.1%, with a 95% interval of 0.4% to 2.8%. The four books under invented names are:
 
@@ -116,9 +116,11 @@ Predictions:
 
 _H_ is under 2%, and no allonym was found. Under the table fixed in advance, #72 is lowered to _negligible_.
 
-This result depends on a coding decision taken after the sample was seen, and set out under Departures: books signed with initials that were not the writer's own, such as Parsons's "N. D." (for "Nicholas Doleman") or Verstegan's "D. N.", were coded _initials_, not _invented_. Nine books in the sample are of this kind, six of them Catholic controversy. Counted as invented names, they would make _H_ 13/367 = 3.5% (95% interval 2.1% to 6.0%), and #72 would stay at _weak_. The decision was taken at the first such book, the 119th coded, before the outcome was known, and was then applied to all of them. Readers who think the false initials are pen names should read the result as _weak_.
+This result depends on a coding decision taken after the sample was seen, and set out under Departures: books signed with initials that were not the writer's own, such as Parsons's "N. D." (for "Nicholas Doleman") or Verstegan's "D. N.", were coded _initials_, not _invented_. Nine books in the sample are of this kind, six of them Catholic controversy. Counted as invented names, they would make _H_ 13/367 = 3.5% (95% interval 2.1% to 6.0%), and #72 would stay at _weak_. The analyst's account is that the decision was taken at the first such book, the 119th coded, before the outcome was known, and then applied to all of them. The repository cannot confirm this, since all 400 codes were committed at once, a second after the sample. Readers who think the false initials are pen names should read the result as _weak_.
 
 Either way, the argument's premise is half right. Concealing one's name was common: nearly a third of the books give the writer only by initials or not at all. Writing under a made-up name was uncommon, and was found mostly as a joke or a mask that everyone could see through, or in controversy, where a writer had reason to fear the law. Writing under the name of another real person, which the case for Oxford requires, was not found at all. Not one of the 367 books was published under the name of a living man who had lent it to cover another's work. A successful allonym would leave no trace, so the study cannot show that "Shakespeare" was not one. It shows that nothing in the ordinary practice of the book trade made such a thing usual.
+
+One book comes close to the trade practice that #26 and #72 are about. _The Puritan_ (1607), now given to Middleton, was printed as "Written by W. S.", initials that match a famous living writer who did not write it. It was coded _initials_, as the method directs, and so it is not counted as a misattribution. Whether the stationer meant readers to think of Shakespeare is not known. If he did, it is a case of a living man's initials used without his part in the work, though not of his name lent to cover another's.
 
 == Departures and decisions after registration ==
 
@@ -131,6 +133,11 @@ Either way, the argument's premise is half right. Concealing one's name was comm
 - _Devices in titles._ A dead man's name used as a device in a title, where the writer's own name is printed, was coded _named_ (A20408, Dickenson's _Greene in Conceipt_). The method's _dead name_ code is for books presented as by the dead man.
 - _Doubted attributions._ _Tubus Historicus_ (A10378), printed in 1636 as Ralegh's, was coded _named_, following the catalogue, though the attribution has been doubted. If it is not Ralegh's, it would be _dead name_; that would not change _H_.
 - _Catalogue notes._ For Knevet's _Rhodon and Iris_ (A04896), the dedication's signature was taken from the catalogue note, since the transcription's signatures did not include it.
+- _After review._ On 19 December 2026, after the report, a second review by another model (Claude Fable 5.1) raised the points below. The earlier text is in the repository's history.
+  - _Order of commits._ The registered procedure commits the scripts before the sample is coded and the results before the report. sample.tsv was committed only a second before the codes, so the drawn sample was not on record before coding began, and summarise.janet was first committed with the codes. The registration and the sampling script were committed before the sample was drawn.
+  - _When the false-initials decision was taken._ The Interpretation had said, as a fact, that it was taken at the 119th book, before the outcome was known. The history cannot show this, and it now says so.
+  - _Genres._ The Result had said that anonymity was commonest in ballads, plays and pamphlets. That was not measured; the registered genres are literary, controversy and other. It has been removed.
+  - _The Puritan._ A paragraph on _The Puritan_'s "W. S." has been added to the Interpretation.
 
 == Data ==
 
