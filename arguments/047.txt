@@ -1,0 +1,16 @@
+Argument: 47
+Title: Oxford's unexplained £1,000 annuity from the Crown paid for the writing of the history plays
+Category: The Case for Oxford
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 46
+Advanced-By: ward1928, ogburn1984, anderson2005
+
+By a Privy Seal warrant of 26 June 1586, Elizabeth I granted Oxford an annuity of £1,000 a year, a very large sum. It was paid quarterly from the Exchequer, and the warrant expressly exempted him from accounting for how it was spent. James I continued it. B. M. Ward, followed by later Oxfordians, argued that the grant was a secret subsidy for Oxford's dramatic work, and in particular for the patriotic English history plays produced in the years of the Spanish war [ward1928; ogburn1984; anderson2005].
+
+== Refutation ==
+
+No document connects the annuity with plays or with any writing. The terms of the warrant are those of a grant to support a nobleman's estate, not of a payment for services. Oxford had by 1586 sold most of his inherited lands to meet his debts, and the Crown had a strong interest in preventing the ruin of the senior earl of the realm [nelson2003].
+
+James I's continuation of the grant after 1603 fits the same purpose. The history plays the argument depends on were the property of the Lord Chamberlain's Men and were performed for profit in the public playhouses, so they had no need of an Exchequer subsidy [shapiro2010].
