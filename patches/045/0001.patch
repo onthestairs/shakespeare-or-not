@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 45
+Sequence: 1
+Date: 2026-12-19T01:19:37Z
+Author: Austin Platt
+Summary: Initial version
+Result: sha256:2ad05a624a3affc896fc54e9aca5560c4759050aeb6d068924dd3595d7798cf9
+
+--- /dev/null
++++ b/arguments/045.txt
+@@ -0,0 +1,14 @@
++Argument: 45
++Title: Phrases in Bacon's private notebook, the Promus, recur in the plays
++Category: The Case for Bacon
++Status: standing
++Related: 41
++Advanced-By: pott1883
++
++Bacon's private notebook of phrases, proverbs and formulas, the _Promus of Formularies and Elegancies_ (British Library, Harley MS 7017), was compiled in the 1590s. Constance Pott published it in 1883 with hundreds of parallels between its entries and passages in Shakespeare's plays. She argued that the playwright had access to Bacon's private jottings, and so was Bacon himself [pott1883].
++
++== Refutation ==
++
++The great majority of the _Promus_ entries are proverbs, Latin tags, Biblical phrases and formulas of greeting in general circulation. They occur widely in the literature of the period, so their appearance in Shakespeare shows only that both drew on the common stock. Many of Pott's parallels are loose, and similar lists could be made for other contemporary writers [friedman1957; schoenbaum1991].
++
++A shared phrase is evidence of shared authorship only if it is distinctive and found nowhere else. Pott's parallels do not meet that test.
