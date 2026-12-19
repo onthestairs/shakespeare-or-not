@@ -3,6 +3,7 @@ Title: Shakespeare's death in 1616 passed without public notice or published ele
 Category: The Documentary Record
 Status: standing
 Strength: moderate
+Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 7, 25
 Advanced-By: price2001, sac2007
 
