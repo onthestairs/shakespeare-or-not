@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 68
+Sequence: 1
+Date: 2026-12-19T10:55:34Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add argument from Phoebe Nir's videos
+Result: sha256:63e51eabb03f87768a883203d80e96a7cd79fa800c82317c1a3cac1a151c66ab
+
+--- /dev/null
++++ b/arguments/068.txt
+@@ -0,0 +1,16 @@
++Argument: 68
++Title: Robert Greene and other Elizabethan writers were Oxford's pen names
++Category: The Case for Oxford
++Status: standing
++Strength: negligible
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 23, 26, 51
++Advanced-By: prechter2021, nir2024a, nir2025a
++
++Robert Prechter argues in _Oxford's Voices_ that Oxford wrote a large body of Elizabethan literature under other men's names, which Prechter calls "allonyms" because they were borrowed from real people. Among them are Robert Greene, Thomas Lodge, Anthony Munday and the authors of several pamphlets of the Marprelate controversy and the Armada years [prechter2021; nir2024a]. Phoebe Nir describes the pamphlet war of 1592 between "Greene" and Gabriel Harvey as a quarrel between Oxford and Harvey. When Harvey threatened to expose the author behind Greene, she says, Oxford "killed off" the character with pamphlets supposedly written on Greene's deathbed. On this view _Greenes Groats-worth of Wit_, with its attack on the "upstart Crow", is Oxford's work too [nir2025a].
++
++== Refutation ==
++
++Robert Greene is one of the best-documented writers of the period. He took his BA at St John's College, Cambridge in 1580 and his MA at Clare in 1583, and he signed his title pages as Master of Arts of both universities [venn1922]. His death on 3 September 1592 was described in detail by his enemy Gabriel Harvey, who visited the shoemaker's house near Dowgate where Greene died in debt, spoke to his landlady, and printed Greene's note to his abandoned wife [harvey1592]. Harvey's pamphlet is an attack on a dead man, not on a living earl.
++
++Henry Chettle, who prepared _Groats-worth_ for the press, said that he had copied it out from Greene's papers, and apologised for the offence it gave to one of the playwrights it attacked [chettle1592] (#23). Prechter's attributions rest on parallels of phrase and theme across very different writers, the method that would also make the most popular authors of the 1580s into a single man. No document links Oxford with any of these names.
