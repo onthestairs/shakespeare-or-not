@@ -84,11 +84,15 @@ So _E_ = 5/16 = 31.2% (95% CI 14.2–55.6%). Within seven years the share is 8/1
 
 Shakespeare himself (d. 1616) has no commemoration within two years. His first is the First Folio (1623), seven years after his death, the same lag as Nashe's. Francis Beaumont (d. 1616), searched in the same way but not counted, has no commemoration within seven years. His only notice is a passing one, in Jonson's First Folio poem ("bid Beaumont lye A little further").
 
+figure: lag | Every writer on the roster whose death was commemorated in print, by the years from death to the first commemoration. Playwrights are filled, others open. Shakespeare's first, the First Folio, came seven years after his death, as Nashe's did. The other 35 writers on the roster, with no commemoration found, cannot be shown. Drawn after the result.
+
 All writers, apart from Shakespeare (47):
 
 - Within two years: 9/47 = 19.1% (10.4–32.5%). Besides the five playwrights, these are Sidney (d. 1586; Churchyard, _The epitaph of Sir Phillip Sidney_, 1586), Queen Elizabeth (d. 1603; "A sorrowfull Epitaph on the death of Queene Elizabeth", 1603), Spenser (d. 1599; "An Epitaph vpon Poet Spencer", in _Melancholike humours_, 1600) and Buckhurst (d. 1608; George Abbot's sermon at his funeral, 1608).
 - Within seven years: 12/47 = 25.5% (15.3–39.5%).
 - Any notice: 17/47 = 36.2% (24.0–50.5%).
+
+figure: outcomes | How the writers' deaths were marked in print, for the 16 professional playwrights and for all 47 writers, Shakespeare apart in both. Each writer is counted once, by the earliest mark found. Drawn after the result.
 
 By rank, within two years:
 
@@ -126,6 +130,7 @@ The argument, though, is about the most celebrated writer of the age, and most o
 - _Beaumont._ He was searched with the same extractor and death words, from a one-line roster, beaumont.tsv. The extractor was given optional roster and output arguments for this.
 
 Limitations, beyond those above. A commemoration is found only if the writer's surname stands within forty words of one of the death words. A poem that names him only by forename or nickname, as "Kit" for Marlowe, or only in its title many lines away, can be missed. The search found no printed elegy for Daniel or Lodge, but this is evidence of absence only within Phase I.
+- _Figures._ The two figures under Result were added after the result was reported, and their form was chosen after it. figures.janet writes their data from the decisions; they show the measures already reported, writer by writer.
 
 == Files ==
 
@@ -134,3 +139,5 @@ Limitations, beyond those above. A commemoration is found only if the writer's s
 - decisions.tsv: the decision on each candidate, with a note where it needed one.
 - beaumont.tsv, beaumont-candidates.tsv, beaumont-decisions.tsv: the same for Beaumont.
 - chart.csv: the shares plotted under Data, produced by summarise.janet.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (lag.dots.csv, outcomes.bars.csv).
