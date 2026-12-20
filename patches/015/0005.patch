@@ -1,0 +1,22 @@
+Folio-Patch: 1
+Argument: 15
+Sequence: 5
+Date: 2026-12-20T23:57:54Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: put the traditional reading first; qualify the conclusion (review 2026-12-20, A12)
+Result: sha256:3f43f3ac1bd3a1115e4526f2da97d094f2e47e9a6056022d9ef90ed994361ea1
+
+--- a/arguments/015.txt
++++ b/arguments/015.txt
+@@ -11,8 +11,8 @@
+ 
+ == Refutation ==
+ 
+-The line may not be a statement of fact at all. In Jacobean English "though" could mean "even if", as in the King James Bible's "Though I speak with the tongues of men and of angels" (1 Corinthians 13:1, 1611), where Paul is not claiming that he does. The full sentence reads "though thou hadst small Latine, and lesse Greeke, / From thence to honour thee, I would not seeke / For names; but call forth thund'ring _Aeschilus_ ...", and the conditional "would" in the main clause suggests a hypothetical. On this reading Jonson says that even if Shakespeare had had little Latin and less Greek, Jonson would still rank him with the great classical dramatists. The line then makes no claim about Shakespeare's learning either way. The reinterpretation goes back to C. M. Ingleby [ingleby1874]. Colin Burrow points out the ambiguity of Jonson's "though" [burrow2013, 2; bate2019, 12], and Tom Moran argues the hypothetical reading at length [moran2022].
++On the traditional reading ("although you had"), the line must be weighed against its author. Jonson was among the most learned classicists of his time, and "small Latin" by his standard could still be substantial. The sentence goes on to rank Shakespeare above the classical tragedians in spite of any such lack [folio1623].
+ 
+-Even on the traditional reading ("although you had"), the line must be weighed against its author. Jonson was among the most learned classicists of his time, and "small Latin" by his standard could still be substantial. The sentence goes on to rank Shakespeare above the classical tragedians in spite of any such lack [folio1623].
++A minority of readers take the line not to be a statement of fact at all. In Jacobean English "though" could mean "even if", as in the King James Bible's "Though I speak with the tongues of men and of angels" (1 Corinthians 13:1, 1611), where Paul is not claiming that he does. The full sentence reads "though thou hadst small Latine, and lesse Greeke, / From thence to honour thee, I would not seeke / For names; but call forth thund'ring _Aeschilus_ ...", and the conditional "would" in the main clause suggests a hypothetical. On this reading Jonson says that even if Shakespeare had had little Latin and less Greek, Jonson would still rank him with the great classical dramatists. On this reading the line makes no claim about Shakespeare's learning either way. The reinterpretation goes back to C. M. Ingleby [ingleby1874]. Colin Burrow points out the ambiguity of Jonson's "though" [burrow2013, 2; bate2019, 12], and Tom Moran argues the hypothetical reading at length [moran2022].
+ 
+-The plays' classical learning is consistent with a grammar-school education [baldwin1944]. Shakespeare used translations freely, such as North's Plutarch and Golding's Ovid, alongside Latin texts that grammar schools taught (#16) [bate1993]. Read this way, Jonson's line confirms the picture of a grammar-school poet that anti-Stratfordians seek to deny.
++The plays' classical learning is consistent with a grammar-school education [baldwin1944]. Shakespeare used translations freely, such as North's Plutarch and Golding's Ovid, alongside Latin texts that grammar schools taught (#16) [bate1993]. On the traditional reading, Jonson's line is consistent with the picture of a grammar-school poet; on the hypothetical reading, it says nothing about his schooling either way.
