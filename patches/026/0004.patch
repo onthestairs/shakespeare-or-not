@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 26
+Sequence: 4
+Date: 2026-12-20T23:58:56Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: qualify the argument from the Folio's omissions (review 2026-12-20, A32)
+Result: sha256:5f34e7af1b2f40ab8563fdac48e6059ed82348ee05889ac02320695ef70b7aa1
+
+--- a/arguments/026.txt
++++ b/arguments/026.txt
+@@ -13,4 +13,4 @@
+ 
+ Misattribution shows that the name sold books. Stationers exploited the reputation of a popular author, just as works were falsely attributed to other well-known writers. A brand is valuable precisely because it is associated with a real and recognised writer [shapiro2010].
+ 
+-There is also direct evidence that the author objected. When the 1612 edition of _The Passionate Pilgrim_ added poems by Thomas Heywood under Shakespeare's name, Heywood complained in print that the author was "much offended with M. Jaggard (that altogether unknowne to him) presumed to make so bold with his name" [heywood1612]. The title page was then changed to remove Shakespeare's name. The compilers of the First Folio, his fellow actors, excluded all of these works [chambers1930, vol. 1].
++There is also direct evidence that the author objected. When the 1612 edition of _The Passionate Pilgrim_ added poems by Thomas Heywood under Shakespeare's name, Heywood complained in print that the author was "much offended with M. Jaggard (that altogether unknowne to him) presumed to make so bold with his name" [heywood1612]. The title page was then changed to remove Shakespeare's name. The compilers of the First Folio, his fellow actors, excluded all of these works [chambers1930, vol. 1], though they also left out _Pericles_ and _The Two Noble Kinsmen_, which most scholars take to be in part his (#40), so their omission alone does not show that a work was not his.
