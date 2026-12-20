@@ -1,0 +1,32 @@
+The instructions given to the independent reader, a fresh agent of Claude Opus 5.5 with no access to the paper-trail study, its codes, this study's registration or the conversation in which they were made. It was given sheet.tsv and wrote codes.tsv. The text is as given, with the scratchpad path shortened to BLIND.
+
+You are an independent reader for a small study of printed books of 1586–1616. Your job is to judge, for each of a few hundred book–playwright pairs, whether the book names that playwright as a writer. Work carefully and independently.
+
+STRICT RULES
+- Read ONLY this file: BLIND/sheet.tsv
+- Do NOT open, list or search any other file or directory, in particular nothing under /Users/austin/projects/. Do not use git. Do not search the web.
+- Write your answers to: BLIND/codes.tsv
+
+THE FILE
+Tab-separated, with a header: writer, died, text, year, author, title, id, before, match, after. Each row is one passage. "writer" is a playwright (full name) and "died" the year of his death. "text" is the id of a printed book, with its date ("year"), catalogued author and title. "match" is a word that may be the playwright's surname (in some spelling, possibly with a following word if the name was split, as "Shake" before "speare"), with about forty words before and after. The text is early modern English or Latin, as printed: u and v, i and j are interchangeable ("haue" = have, "Iohnson" = Johnson), and the transcription may have odd characters. A book has one to ten passages for a given playwright; some books appear for more than one playwright, and are judged separately for each.
+
+THE RULE
+For each (writer, text) pair, code yes if ANY of its passages names this playwright as a writer, and no otherwise.
+
+A passage names him as a writer if it refers to this man and attributes writing to him: it names him as the author or translator of a work, praises or blames his writing, sets him among poets or writers, or signs a poem or other piece of writing (a commendatory verse, a dedication, a preface, a translation) with his name.
+
+It does not count if:
+- it mentions the man for anything else, as an actor, a lodger, a defendant, a friend or a citizen;
+- it is a different person with the same surname (a prophet, a Lord Mayor, a sailor, a churchman, an earlier writer of the same surname who is not this playwright), or the surname used as an ordinary word (a green colour, a kid, a porter, a lily, Monday).
+
+CONVENTIONS
+- A poem, translation or epistle signed with the playwright's name in a book catalogued under another author counts (yes). So does his name on a title page as author or translator.
+- A verse letter merely addressed to him, which does not speak of his writing, does not count (no).
+- Praise of his art, wit or song in a poem addressed to him counts (yes).
+- A remark that he might expose someone "to the stage", without saying he wrote anything, does not count (no).
+- Verses signed with a different forename from the playwright's (for example "Ioannes" for a playwright called George) are by someone else (no).
+- A statement that he did NOT write a work does not count (no).
+- Use the date of death: a book cannot sign a new poem by a man long dead, but it can name him as the author of earlier work. Use the context to decide who is meant.
+
+WHAT TO DO
+Read every row. Write codes.tsv with header "writer\ttext\tcode\tnote" and one row per (writer, text) pair, in the order the pairs first appear in the sheet, with code = yes or no. Give a short note for every yes (what names him as a writer) and for any no you found hard. Then reply with the number of pairs coded yes and no, and the pairs you found hardest, in one short paragraph.
