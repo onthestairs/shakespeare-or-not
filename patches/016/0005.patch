@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 16
+Sequence: 5
+Date: 2026-12-20T23:57:58Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: drop the charge that the argument assumes its conclusion; date the Juvenal evidence (review 2026-12-20, A13, S7)
+Result: sha256:0ed2bd1bd6ae4304f168873cbb1f560e67c6f4e6aaa46d7cbe873b03b82ec1b3
+
+--- a/arguments/016.txt
++++ b/arguments/016.txt
+@@ -15,6 +15,6 @@
+ 
+ Plautus and Ovid were standard texts in the Elizabethan grammar school, and reading them in Latin is exactly what a grammar-school education trained a boy to do [baldwin1944]. The use of the Latin Ovid alongside Golding's translation is what one would expect of a writer with grammar-school Latin who preferred an English version when one was to hand [bate1993].
+ 
+-The argument therefore assumes the conclusion of #12, that Shakespeare had no grammar-school education, rather than establishing it. Nothing in these sources goes beyond the Latin of the schoolroom.
++Shakespeare's schooling is not documented (#12), and the argument's question is whether these particular works were schoolroom Latin. Plautus and Ovid as authors certainly were; for the works, the evidence is thinner, as the study below found.
+ 
+-This register's own study (research/latin-sources) searched the books of 1570–1650 in EEBO-TCP Phase I for seven untranslated Latin works the works use, to see which were named as grammar-school reading. The books on schooling bear out the refutation for the authors: Ovid is everywhere in them, Juvenal is a "classicall Schoole Author" by 1612, and Ascham sets Plautus for the scholar, with care. For the works, they bear it out only in part. Ovid's _Metamorphoses_ and Juvenal's _Satires_ are named as school reading, by Kempe and Brinsley; the three plays of Plautus, the _Fasti_ and the _Amores_ are not named at all. Few schools printed their curricula, and those books that name works date from 1588 or later, so the silence shows little; but it leaves the refutation's answer resting on the authors rather than the works. One of the plays was not confined to Latin readers: _Jack Juggler_ (c. 1565), "a new enterlued for chyldren to playe", had put the servant of _Amphitruo_ who meets his own double on the English stage.
++This register's own study (research/latin-sources) searched the books of 1570–1650 in EEBO-TCP Phase I for seven untranslated Latin works the works use, to see which were named as grammar-school reading. The books on schooling bear out the refutation for the authors: Ovid is everywhere in them, Juvenal is a "classicall Schoole Author" by 1612, though every mention of him as one is from 1612 or later, some thirty years after Shakespeare's schooling, and Ascham sets Plautus for the scholar, with care. For the works, they bear it out only in part. Ovid's _Metamorphoses_ and Juvenal's _Satires_ are named as school reading, by Kempe and Brinsley; the three plays of Plautus, the _Fasti_ and the _Amores_ are not named at all. Few schools printed their curricula, and those books that name works date from 1588 or later, so the silence shows little; but it leaves the refutation's answer resting on the authors rather than the works. One of the plays was not confined to Latin readers: _Jack Juggler_ (c. 1565), "a new enterlued for chyldren to playe", had put the servant of _Amphitruo_ who meets his own double on the English stage.
