@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 63
+Sequence: 3
+Date: 2026-12-20T23:58:26Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: stop drawing a conclusion from a measure whose control failed (review 2026-12-20, S8, A16)
+Result: sha256:3324b20cfebb2fc8c2a5f7b11431e9b72e95f9030de4fec9feafeb675a42be10
+
+--- a/arguments/063.txt
++++ b/arguments/063.txt
+@@ -13,6 +13,6 @@
+ 
+ Barber's study shows that the dialect claims were overstated, and that a handful of words cannot prove a Warwickshire upbringing. It does not show that the author was not from Warwickshire. A professional writer for the London stage and the London book trade wrote in the literary language of London, as did other provincial writers. Marlowe's plays do not read like Kent, and Michael Drayton, who was born in Warwickshire, wrote in the same literary English as his London contemporaries. The absence of dialect is what would be expected from any author.
+ 
+-This register's own study (research/dialect) tested this with a list made without reference to the plays: the 1,022 words of G. F. Northall's _Warwickshire Word-Book_ (1896) that are rare in the other printed books of 1580–1642, leaving out every entry Northall illustrates from Shakespeare. Counted in 203 plays by 30 dramatists, the words did not separate the five dramatists born or brought up in and around Warwickshire (Marston, Davenant, Nabbes, Cartwright and Randolph) from the rest: an exact test gave p = 0.37. Only about a quarter of the matches were the dialect words at all; the rest were names, contractions and stage accents. So the presence or absence of such words cannot show where a dramatist grew up. On the same list, Shakespeare's plays came 11th of the 30, using the words of Warwickshire a little more than most, not less.
++This register's own study (research/dialect) tested this with a list made without reference to the plays: the 1,022 words of G. F. Northall's _Warwickshire Word-Book_ (1896) that are rare in the other printed books of 1580–1642, leaving out every entry Northall illustrates from Shakespeare. Counted in 203 plays by 30 dramatists, the words did not separate the five dramatists born or brought up in and around Warwickshire (Marston, Davenant, Nabbes, Cartwright and Randolph) from the rest: an exact test gave p = 0.37. Only about a quarter of the matches were the dialect words at all; the rest were names, contractions and stage accents. So the presence or absence of such words cannot show where a dramatist grew up. Shakespeare's plays came 11th of the 30 on the same list, but since the list did not tell the Warwickshire men from the rest, that place shows nothing either way.
+ 
+ The plays do contain local references that are hard to explain otherwise. In the Induction to _The Taming of the Shrew_, Christopher Sly is "old Sly's son of Burton-heath", and he owes money to "Marian Hacket, the fat ale-wife of Wincot". Barton-on-the-Heath, where Shakespeare's aunt and uncle Lambert lived, and Wincot are villages near Stratford, and Hackets are recorded in the area [edmondson2013]. Allusions like these, not dialect words, are the local trace in the works, and they point to Stratford.
