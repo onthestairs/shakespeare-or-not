@@ -80,6 +80,8 @@ Occurrences describing a poet or writer, or his work, apart from the dedication 
 
 Only Homer is called "ever-living" himself; the others are praised through their works. The usage the Oxfordians describe exists, but in this sample it is rare, and much rarer than the usage for God.
 
+figure: decades | The share of each decade's occurrences whose referent is divine, abstract, or a person, of the 400 classified. Until the 1580s the word is almost always said of God. From the 1590s it is said more and more of fame, memory and works, but still more often of God. It is said of a person in at most one occurrence in twenty in any decade. The occurrences per decade are: 1550s 6, 1560s 14, 1570s 22, 1580s 35, 1590s 54, 1600s 62, 1610s 57, 1620s 53, 1630s 55, 1640–50 42. Drawn after the result; the breakdown by decade was not registered.
+
 Under the interpretation fixed in advance, P1 holds, so §34 stays _weak_. The third rule is not met: the sample does not show the word as ordinary praise for living people.
 
 == Departures and decisions after registration ==
@@ -92,6 +94,7 @@ Under the interpretation fixed in advance, P1 holds, so §34 stays _weak_. The t
   - For uses with a human noun, as "poet" is, the sample favours the dead, not God. The divine share is over all head nouns. §34 has been corrected so that it no longer says a reader would most naturally have thought of God.
   - _Order of commits._ The registered procedure commits the results before the report. Here matches.tsv, sample-order.txt and classifications.tsv were first committed together with the report. sample.janet was committed with a fix to the extractor, which had therefore already been run.
 - _Rules made during classification._ An epithet describing something of God's (his word, his Son's virtue) was classed by the noun it describes, so "the everliving word of God" is _abstract_. Pagan gods were classed as _divine_. The two copies of the Sonnets dedication were classed _unclear_, because their referent is what the study asks about.
+- _Figure._ The figure under Result was added after the result was reported, and its form was chosen after it. figures.janet writes its data. The breakdown by decade was not registered.
 
 == Files ==
 
@@ -99,3 +102,5 @@ Under the interpretation fixed in advance, P1 holds, so §34 stays _weak_. The t
 - sample-order.txt: the seeded order of classification.
 - classifications.tsv: the class of each of the 417 matches classified, with a note where the decision needed one.
 - chart.csv: the counts plotted under Data, produced by summarise.janet.
+- figures.janet: writes the data for the figure, after the result.
+- figures/: the figure's data (decades.lines.csv).
