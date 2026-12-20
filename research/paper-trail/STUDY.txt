@@ -1,0 +1,70 @@
+Study: paper-trail
+Title: Was Shakespeare named as a writer in print, in his lifetime, less than other playwrights?
+Status: registered
+Registered: 2026-12-20
+Arguments: 7
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+
+This study was registered, and committed to the repository, before the corpus was searched for it. The corpus has been searched before, for earlier studies, some of them for the same surnames, and some passages may have been seen then. The analyst knows, from general reading, that printed books of Shakespeare's lifetime name him as a writer, among them Willobie his Avisa (1594), William Covell's Polimanteia (1595), Francis Meres's Palladis Tamia (1598), Richard Barnfield's Poems in Divers Humors (1598), John Weever's Epigrammes (1599), England's Parnassus (1600), William Camden's Remaines (1605), John Davies's The Scourge of Folly (1610) and Thomas Heywood's An Apology for Actors (1612). The analyst does not know how often the other playwrights below are named in this way, or how Shakespeare compares with them. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Diana Price argues that Shakespeare alone among the writers of his time left no personal literary paper trail from his lifetime (#7). The refutation answers that her categories leave out the printed books that name him as a writer, which are the kind of evidence by which most of her other writers are known.
+
+We test the part of the argument that compares Shakespeare with his contemporaries, on the evidence the refutation points to. For each of a fixed roster of playwrights, we count the printed books of his lifetime, by other people, that name him as a writer, and ask where Shakespeare stands among them. The study does not test Price's ten categories. Letters, manuscripts, payments and the rest are outside it.
+
+== Prediction ==
+
+- P1. Shakespeare ranks in the top half of the roster, eighth or higher of the seventeen, by the measure _R_ below.
+- P2. At least ten texts in Phase I, not by Shakespeare and dated in his lifetime, name him as a writer.
+
+P1 and P2, if borne out, support the refutation. If they fail, the argument gains.
+
+== Interpretation ==
+
+Write _R_ for the measure defined under Method: the texts naming a playwright as a writer in his lifetime, per thousand texts in Phase I of the same years. The strength of #7 is then set by Shakespeare's rank by _R_ among the seventeen playwrights (1 the highest), by this table, which covers every result:
+
+- Rank 1 to 8: in print, Shakespeare was named as a writer as often as most of his fellows, or more. #7 is lowered to _weak_.
+- Rank 9 to 16: he was named less often than most, but not least. #7 stays _moderate_.
+- Rank 17, the lowest: he was named as a writer in print less than any other playwright. #7 is raised to _strong_.
+
+Whatever the outcome, #7 will be revised to report the result. A high rank does not touch Price's own categories, which leave out printed notice. But it answers the claim that Shakespeare is "alone among his contemporaries" on the evidence by which most of them are known, which is why the table goes no lower than _weak_.
+
+== Method ==
+
+The roster. The seventeen playwrights are those marked _professional_ in research/elegies/roster.tsv, which was drawn from the English writers named in Meres's "Comparative discourse" before the elegies study searched the corpus. They are Shakespeare, Marlowe, Kyd, Greene, Peele, Nashe, Tarlton, Porter, Lyly, Daniel, Lodge, Jonson, Drayton, Dekker, Munday, Chapman and Heywood. Their years of death and the spellings of their surnames are taken from that file. The spellings are normalised as below.
+
+Each playwright's window runs from 1586 to his year of death or 1616, whichever is earlier. The end at 1616 keeps the later years, when more was printed, from favouring the playwrights who outlived Shakespeare. The start at 1586 is the first year of the elegies roster.
+
+Texts. For each playwright, the texts searched are those in EEBO-TCP Phase I whose source date falls in his window, except those whose author, in the header, contains one of his surname spellings. A text catalogued under his own name, such as the quarto of a play of his, is not counted.
+
+Words are normalised as in the Promus study: lower case, u for v, i for j and y, letters only, a final e dropped, and words split at spaces and hyphens.
+
+Candidates. A candidate is a surname spelling that begins with a capital letter in the text, and either:
+
+- follows a forename of his directly, or its initial (a single letter), or a short form: _william_, _will_, _wil_, _w_ (Shakespeare); _christopher_, _kit_, _ch_, _c_ (Marlowe); _thomas_, _tho_, _tom_, _t_ (Kyd, Nashe, Lodge, Dekker, Heywood, Tarlton); _robert_, _robin_, _rob_, _r_ (Greene); _george_, _geo_, _g_ (Peele, Chapman); _henri_, _harri_, _h_ (Porter); _iohn_, _i_ (Lyly); _samuel_, _sam_, _s_ (Daniel); _ben_, _beniamin_, _b_ (Jonson); _michael_, _mich_, _m_ (Drayton); _anthoni_, _antoni_, _anthonie_, _a_ (Munday); or
+- has, within ten words before or after it, a writing word: a word beginning _poet_, _poes_, _poem_, _writ_, _author_, _authour_, _uers_, _rime_, _rhime_, _comed_, _comoed_, _traged_, _book_, _work_, _muse_, _translat_, _sonnet_, _epigram_, _satir_, _pamphlet_ or _stage_; or one of _wrote_, _plai_, _plais_, _plaies_, _pen_, _pens_, _penn_.
+
+Each candidate is recorded with forty words of context either side.
+
+Reading. For each playwright, the texts with at least one candidate are put in a random order, drawn with seed 1598. If there are 40 such texts or fewer, all are read; otherwise the first 40 in that order. In each text read, the candidates are read in the order they occur, up to the first ten.
+
+Each text read is coded _yes_ if any candidate read names this playwright as a writer, and _no_ otherwise. A candidate names him as a writer if it refers to this man and attributes writing to him: it names him as the author of a work, praises or blames his writing, sets him among poets or writers, or signs a poem or other piece of writing with his name. A mention of the man for anything else, as an actor, a lodger, a defendant or a friend, does not count; nor does a different person of the same surname, or the surname as an ordinary word (a green colour, a kid, a porter, a lily).
+
+Measures:
+
+- _T_, for each playwright: the estimated number of texts in his window that name him as a writer. It is the number of texts with candidates, times the share of the texts read that are coded _yes_. Where every such text is read, _T_ is a count.
+- _N_, for each playwright: the number of texts in Phase I dated in his window.
+- _R_, the primary measure: 1,000 × _T_ / _N_.
+- Shakespeare's rank by _R_ among the seventeen. Ties take the better rank.
+- For P2: the number of texts coded _yes_ for Shakespeare.
+- For each playwright, the texts coded _yes_, with their authors and dates, and the number of distinct authors naming him.
+
+The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every candidate read is published with its context, and every text with its code. The search finds only the surname spellings listed, and only near a forename or a writing word. A mention by surname alone, far from any writing word, is missed, and so is one by a nickname or initials alone. Surnames that are also common words or names (Greene, Kyd, Porter, Lyly, Daniel, Lodge, Chapman) give many candidates, so their writers are more often sampled, and their estimates are less certain; Shakespeare's surname is rare, so his candidates are more often read in full. Phase I holds only part of what was printed. These limitations bear on every playwright, but not equally, and the report will discuss them. The analyst cannot be blind to the texts' authors or dates, or to which playwright a passage names.
+
+Steps, each committed before the next: this registration; the search and sampling scripts; the candidates and the orders; the codes; the summary and the report.
+
+== Files ==
+
+- STUDY.txt: this registration.
