@@ -79,7 +79,7 @@ Of the 150:
 
 figure: kinds | The 150 counted dedications, by what they profess. Drawn after the result from the codes.
 
-figure: periods | The share of the 150 that profess love or total devotion, by period of five years. It is between three in ten and nearly half in every period. Drawn after the result; the breakdown by period was not registered.
+figure: periods | The share of the 150 that profess love or total devotion, by period of five years. It is between 31% and 44% in every period. Drawn after the result; the breakdown by period was not registered.
 
 Writers of every kind made these professions:
 
