@@ -77,6 +77,10 @@ Of the 150:
 - Total devotion (T): 34/150 = 22.7% (16.7–30.0%).
 - Both: 16/150 = 10.7% (6.7–16.6%).
 
+figure: kinds | The 150 counted dedications, by what they profess. Drawn after the result from the codes.
+
+figure: periods | The share of the 150 that profess love or total devotion, by period of five years. It is between three in ten and nearly half in every period. Drawn after the result; the breakdown by period was not registered.
+
 Writers of every kind made these professions:
 
 - poets: Drayton, Barnfield, Lodge, Fraunce and John Davies of Hereford;
@@ -115,6 +119,8 @@ To Southampton, 1585–1615. All 16 candidates naming him were read:
   - Richard Brathwaite (1614), T: "Your Lordships wholy".
 - 6 profess neither: I. M. (1595), W. B. (1597), Gibson twice (1599), Thomas Powell (1603) and Alfonso Ferrabosco (1609).
 
+figure: southampton | The share professing love or total devotion: in the 150 dedications to other peers, and in the 14 by other writers to Southampton. Shakespeare's _Lucrece_ is in neither. Drawn after the result.
+
 Predictions:
 
 - P1 holds: _I_ is 39.3%, and the lower end of its interval is 31.9%. On the stricter reading it would fail.
@@ -151,6 +157,7 @@ Limitations, beyond those above. The coding is a single reader's judgement, and 
 - _After review._ On 19 December 2026, after the report, a second review by another model (Claude Fable 5.1) raised the points below. The earlier text is in the repository's history.
   - _Order of commits._ The registered procedure commits the scripts before any reading and the results before the report. Here extract.janet was first committed together with its own output, candidates.tsv, and summarise.janet, codes.tsv and chart.csv were first committed together with the report. The registration was committed before any dedication was read.
   - _Sidney._ Sidney's _Arcadia_ (1593) carries his letter to his sister the Countess of Pembroke, signed "Your louing brother", and it was coded L. That is a brother's love, not a client's, and the writer, a knight, had been dead seven years. Left out, _I_ would be 58/149 = 38.9%, and no threshold is crossed.
+- _Figures._ The three figures under Result were added after the result was reported, and their form was chosen after it. figures.janet writes their data from the codes. The breakdown by period was not registered.
 
 == Files ==
 
@@ -158,3 +165,5 @@ Limitations, beyond those above. The coding is a single reader's judgement, and 
 - sample.janet: writes sample-order.txt, the seeded order of the candidates.
 - codes.tsv: the codes on every candidate read, with the words they rest on or the reason the candidate is not eligible.
 - chart.csv: the shares plotted under Data, produced by summarise.janet.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (kinds.bars.csv, periods.bars.csv, southampton.bars.csv).
