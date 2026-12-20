@@ -24,7 +24,7 @@
           (map |(string/join (map string $) ",")
                [["label" "count"]
                 ["Mentions of Terence (S3)" (length (ev/read-tsv (string dir "/s3.tsv")))]
-                ["Matches read (S1, S2 and S3)" (length codes)]
+                ["Matches read in the three searches" (length codes)]
                 ["Texts telling the story of Scipio and Laelius" (length tellings)]
                 ["Passages comparing a modern writer with Terence" (length comps)]
                 ["Modern writers so compared (M)" (length writers)]
