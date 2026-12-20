@@ -1,10 +1,12 @@
 Study: dialect
 Title: Do Shakespeare's plays use the words of Warwickshire, and does a dramatist's use of them show where he grew up?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 63
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Warwickshire words per 1,000 rare words, median play, by dramatist
 
 This study will be registered, and committed to the repository, before any play is searched for a dialect word.
 
@@ -81,9 +83,54 @@ Steps, each committed before the next: this registration, with birthplaces.tsv; 
 
 Limits. The list records the speech of rural Warwickshire about 1890, three centuries after the plays. Some words of 1600 had died out by then, and some of Northall's were newer; and many were shared with the neighbouring counties, so the measure is of the West Midlands more than of Warwickshire. Northall knew Shakespeare's works, and may have included words because Shakespeare used them; entries citing Shakespeare are removed, but an uncited influence cannot be. That would favour finding the words in the plays, against the argument. Dramatists gave rustic and dialect speech to their clowns, in forms that may owe more to stage convention than to their own upbringing. The Midlands group is small, and some of its members were schooled in London. The OCR loses some headwords, and the rules for forms miss some spellings; these losses should fall on all dramatists alike. A failure of P1 would mean that this list and these measures do not show where a writer grew up, not that nothing could.
 
+== Result ==
+
+The word-list. The splitter found 2,172 entries in the glossary. Correcting the OCR, the analyst marked 436 of them as not entries (quotations, sources and place-names that the rule took for headwords) and one as a prefix, and corrected 491 headwords; two could not be read and were kept as the OCR has them. Of the entries, 161 were flagged var and 93 shakespeare. The 1,022 words that remained after the rarity rule are those of words.tsv; 578 of them occur in no reference text at all.
+
+The plays. The 203 plays have 630 matches, a little over three per play. The words matched most often are "hodge" (58), "toot" (28), "chuck" (26), "gi'e" (25) and "bum" (23).
+
+Precision. Of the 200 matches sampled, 54 are the dialect word in Northall's sense: 27.0% (95% CI 21.3–33.5%). Most of the rest are other words with the same spelling. "Hodge" is the name of a shoemaker in Dekker's _The Shoemaker's Holiday_; "toot" is "to't" and "sheed" is "she'd"; "mush" and "tank" are the "much" and "thank" of stage Frenchmen and Dutchmen; "chuck" is the term of endearment, not Northall's cut of beef. Among the uses in Northall's sense are "a horson beetle headed flap ear'd knaue" (_The Taming of the Shrew_), "the collied night" (_A Midsummer Night's Dream_), "how the knaue iowles it to th' grownd" (_Hamlet_), "a prettie peart dutches", "pantle pantle pantle in my belly", "gi' me ten pieces", and "the last sizes" at Newbury.
+
+The median W1 of each dramatist's plays (results/authors.tsv):
+
+- the Midlands group: Marston 6.94, Davenant 2.56, Nabbes 2.50, Cartwright 1.84, Randolph 1.28; the group's median is 2.50;
+- the other group of 19: median 2.13, ranging from Dekker (6.81) and Middleton (6.20) to Lyly, May and Daniel, with none;
+- Shakespeare 3.09, 11th of the 30.
+
+The exact test. The Midlands median is 0.37 above the other group's, but a difference at least as large comes from 37.1% of the 42,504 ways of choosing five of the 24 dramatists. On W2 (p = 0.43) and W3 (p = 0.17) the groups are no better separated. Shakespeare is 10th of 30 on W2 and 13th on W3.
+
+Predictions:
+
+- P1 fails: the Midlands median is higher, but p = 0.37, not 0.05 or less.
+- P2 holds: Shakespeare's W1, 3.09, is above the other group's median, 2.13.
+
+chart.csv gives each dramatist's median W1, with the Midlands group marked.
+
+== Interpretation ==
+
+P1 fails. Under the table fixed in advance, the words of Northall's list do not separate the dramatists who grew up in the Midlands from the rest, so their presence or absence cannot show where any writer grew up. #63 stays _weak_, and its refutation reports the result. Shakespeare's place is reported but, by the registration, not used.
+
+Two things lie behind the failure. One is the measure: barely a quarter of the matches are dialect words at all, and the rest are names, contractions, stage accents and ordinary words that share a spelling with a word of Warwickshire. The other is the dramatists. Marston, the one member of the group brought up in Warwickshire, is second of the 30; but the other four are in the middle or near the bottom, below Londoners such as Dekker and Middleton, whose city comedy is full of low speech. What a play gets from this list depends on its clowns and its low characters more than on where its author was a boy.
+
+This is what the refutation expected: dramatists from the Midlands wrote the same literary English as everyone else, and a few words of Warwickshire, or their absence, prove nothing either way. Neither result would have shown it, since a test that cannot detect a Midlands upbringing cannot show that Shakespeare lacked one. On this list, for what it is worth, Shakespeare's plays use the words of Warwickshire a little more than most: 11th of the 30, above the median of either group. The argument's premise, that the plays contain none, is not borne out, though some of the words found ("chuck", "maul", "humble-bee", "colly") were in general use and others may be on Northall's list because Shakespeare used them.
+
+== Departures and decisions after registration ==
+
+- _The shakespeare flag._ As the registration allowed, the flag was taken as the script set it. It missed some entries that quote Shakespeare where the OCR garbled the title: the entries for "potch" (quoting _Coriolanus_), "pizzle" (Falstaff) and "nayword" (_Twelfth Night_) were kept. These were seen only in reading the sample and the list, after the list was committed. They favour finding the words in Shakespeare, against the argument; "potch" matched once, in _Coriolanus_, the very line Northall quotes; "pizzle" matched only in Dekker, and "nayword" not at all.
+- _The var flag_ likewise missed a few entries where the OCR garbled "Var. pron." ("Mo-ist"); they were kept, and matched nothing.
+- _Apostrophes._ words.janet drops a leading or trailing apostrophe from a headword, Northall's mark of stress ("Anend'"). This was written into the script before it ran, but was not in the registration.
+- _Correcting the headwords._ Most headwords were corrected from the OCR by their alphabetical place and definition. The page images of the scan (pages 22, 45, 154–157, 206, 210, 237–238) were consulted for about ten; about 40 others were corrected by judgement from the text alone, and some may be wrong. A wrong headword will mostly match nothing.
+- _Reading the sample._ The registration did not say what counts as "Northall's sense". The analyst used this rule, while reading: a match is the dialect word if its use fits a sense given in the part of Northall's entry shown in the sample, or is the form the entry records (as "gi'" for "give", "a'most" for "almost"). Names, contractions, foreign accents and other senses are not. "Sizes" for the assizes was counted, "sizes" for sizes not; "chuck" as an endearment was not, since the entry shown gives only the cut of beef. The readings are in sample.tsv.
+- _The words behind the counts_, quoted above from words-by-play.tsv and the sample with the plays named, were looked at after the scores were committed. That breakdown was not registered.
+- The sample was read in its own commit, after the counts and the unread sample and before the scores.
+
+== Data ==
+
+chart.csv, written by score.janet, gives each dramatist's median W1, with the Midlands group marked. The texts are those of the legal-vocabulary study, from EEBO-TCP Phase I; the play list and authorship are those of the stylometry study.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
 - birthplaces.tsv: the dramatists' places of birth or upbringing, and the two groups, fixed before counting.
 - northall.txt: the OCR text of Northall's Word-Book, from the Internet Archive (awarwickshirewo00nortgoog_djvu.txt; SHA-256 200d6bb4058f4b3a73c1c00c5ddb71815fe8de8010601bae3f4e9e829f75cd2f).
 - entries.janet: splits the glossary into entries and flags them.
@@ -92,3 +139,8 @@ Limits. The list records the speech of rural Warwickshire about 1890, three cent
 - words.janet: the list, its forms, and their rarity in the reference corpus.
 - words.tsv: the words, their forms, their df in the reference corpus, and whether each is kept.
 - code.janet, count.janet, score.janet: the scripts that code, count and score the plays.
+- codes.tsv, key.tsv: the plays' new codes, and the key read only by score.janet.
+- counts.tsv, words-by-play.tsv: the counts for each play.
+- sample.tsv: the 200 sampled matches, with the reading of each.
+- results/score.txt, results/authors.tsv: the measures, the test and the predictions.
+- chart.csv: the medians, for the chart.
