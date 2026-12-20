@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 32
+Sequence: 4
+Date: 2026-12-20T23:59:03Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: carry the hedges through (review 2026-12-20, A36)
+Result: sha256:748bbd7fc6b389c17a42110eb1913473b59b210c7549d9a054731b48fa8db32f
+
+--- a/arguments/032.txt
++++ b/arguments/032.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-By 1593 Shakespeare was already an established dramatist. Greene's attack of 1592 parodies a line of _3 Henry VI_ (#23), and Henslowe records "harey the vj" as a new play in March 1592 [greene1592; foakes2002]. The phrase "first heire of my invention" most naturally means his first non-dramatic work, the first he thought fit to dedicate to a noble patron. Plays were not then regarded as literature in the same sense [schoenbaum1977].
++By 1593 Shakespeare was already an established dramatist. Greene's attack of 1592 parodies a line of _3 Henry VI_, most probably as the work of the man attacked (#23), and Henslowe records "harey the vj", plausibly the first part of _Henry VI_, as a new play in March 1592 [greene1592; foakes2002]. The phrase "first heire of my invention" most naturally means his first non-dramatic work, the first he thought fit to dedicate to a noble patron. Plays were not then regarded as literature in the same sense [schoenbaum1977].
+ 
+-Early work does survive. Sonnet 145 puns on "hate away" in its last couplet ("'I hate' from hate away she threw"), probably playing on the name of Anne Hathaway, and is plausibly a youthful poem of the early 1580s [gurr1971]. The book was printed by Richard Field, a Stratford man three years Shakespeare's senior, whose father's goods John Shakespeare had helped to value in 1592. That is a natural route by which a Stratford poet could reach print [schoenbaum1977].
++Early work may survive. Sonnet 145 puns on "hate away" in its last couplet ("'I hate' from hate away she threw"), probably playing on the name of Anne Hathaway, and has been argued to be a youthful poem of the early 1580s, though its date cannot be proved [gurr1971]. The book was printed by Richard Field, a Stratford man three years Shakespeare's senior, whose father's goods John Shakespeare had helped to value in 1592. That is a natural route by which a Stratford poet could reach print [schoenbaum1977].
