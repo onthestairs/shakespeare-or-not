@@ -1,0 +1,18 @@
+Folio-Patch: 1
+Argument: 27
+Sequence: 8
+Date: 2026-12-20T23:58:59Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: soften the Breakspeare sentence (review 2026-12-20, S26)
+Result: sha256:24c2ae8c863b0a62a270f6f000d86a2cb828385e5366c4341a11bd979df5a2a8
+
+--- a/arguments/027.txt
++++ b/arguments/027.txt
+@@ -23,6 +23,6 @@
+ 
+ chart: hyphenation
+ 
+-The hyphen may follow the shape of the name: a surname that reads as an action and a weapon may have invited it, whether the bearer was real or invented. That rests on Breakspeare alone, though, and the study was not designed to test it. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. Applied consistently, the argument would make a twelfth-century pope a pseudonym. The count gives the argument some support, since "Shakespeare" was hyphenated far more often than most real surnames, and its strength is set at weak. But a hyphen alone cannot show that a name was invented.
++The hyphen may follow the shape of the name: a surname that reads as an action and a weapon may have invited it, whether the bearer was real or invented. That rests on Breakspeare alone, though, and the study was not designed to test it. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. If the shape of the name explains the hyphen, an argument from the hyphen alone would also make Breakspeare a pseudonym; but one name is too little to show this, and two other names of the same shape in the study, Wagstaffe and Turnbull, were rarely hyphenated. The count gives the argument some support, since "Shakespeare" was hyphenated far more often than most real surnames, and its strength is set at weak. But a hyphen alone cannot show that a name was invented.
+ 
+ Contemporaries who played on the name treated it as belonging to a real man called Will. Thomas Heywood wrote "Mellifluous _Shake-speare_, whose inchanting Quill / Commanded Mirth or Passion, was but _Will_" [heywood1635]. The poet himself puns on "Will" in Sonnets 135 and 136 ("my name is Will") (#35).
