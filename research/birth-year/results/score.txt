@@ -1,0 +1,13 @@
+203 plays by 30 dramatists. Fitted: 24 dramatists with known birth years, Shakespeare apart; left out for fewer than 20 negatives: Peele, Greene, Goffe.
+
+D: correlation with birth year 0.66; leave-one-out median error 11.9 years; fitted line: born = 1561.9 + 88.4 x D.
+Shakespeare: D = 28.7%; predicted birth year 1587 (95% prediction interval 1560–1614), against 1564.
+Marlowe: D = 8.6%; predicted birth year 1569, against 1564.
+
+P1 fails. P2 fails. P3 holds.
+The prediction interval is wider than twenty years.
+P1 fails: D does not date these dramatists' births reliably. #67 stays negligible.
+
+H: correlation with birth year 0.31; leave-one-out median error 13.6 years; fitted line: born = 1577.0 + 16.3 x H.
+Shakespeare: H = 17.4%; predicted birth year 1580 (95% prediction interval 1545–1615), against 1564.
+Marlowe: H = 15.3%; predicted birth year 1579, against 1564.
