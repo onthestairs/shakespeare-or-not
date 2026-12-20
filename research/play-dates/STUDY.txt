@@ -1,7 +1,8 @@
 Study: play-dates
 Title: Can the language of a play date it, and do Shakespeare's late plays read as written before Oxford's death in 1604?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 40
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -73,10 +74,52 @@ Figures, written by the script: for each training dramatist, the mean true year 
 
 Limits. The model learns how the drama's language changed over the years among the training dramatists, who are unevenly spread: there are many plays from the 1630s and few from the 1580s. The dates of the training plays are the analyst's, from memory of the reference works. Shakespeare's 27 plays are all in the Folio texts of 1623, set by its compositors from manuscripts of different kinds; the printing check and group A measure how far that moves them, but cannot remove it. A dramatist's habits may change over his career in ways not shared by others, and the main assumption, that Shakespeare's bias is no larger than nine in ten other dramatists', may be wrong. A result that the language cannot settle the question would mean that this method cannot, not that no method could.
 
+== Result ==
+
+The control. Held out by author, the primary model dates the other dramatists' plays with a median absolute error of 9.1 years, against the 6 the registration required, so P1 fails. Only 48 of the 162 plays are dated within five years. The calibrated predictions correlate with the true years at 0.68: the model has learned something of how the language of the drama changed, but not enough to date a single play.
+
+Most of the error is the dramatist's own. Taken over all his plays, a dramatist's predictions are on average out by up to 21 years: Brome's read 21.5 years earlier than they were written, Lyly's 17.5 years later, Daniel's 16.8 later, Randolph's 14.5 earlier. M, the 90th percentile of these biases, is 16.8 years. Within one dramatist the order is often wrong as well. Middleton's _Phoenix_ (1603) is dated 1627, later than his _Game at Chess_ (1624, dated 1616); Heywood's _Love's Mistress_ (1634) is dated 1597. Of the pairs of other dramatists' plays in which one was written in 1606–1613 and the other in 1595–1603, the model puts the later play later in 72%.
+
+figure: authors | For each dramatist, the mean year in which his plays in the training set were written (black) and the mean year the model gives them when he is held out (grey ring). The distance between the two is his bias. Dramatists are in order of the mean year of their plays.
+
+The check model, which adds contractions and "has", "hath", "does" and "doth", does little better: a median error of 8.5 years, and M of 15.4.
+
+Shakespeare. Fitted to all 162 plays, the primary model gives group A, the 14 plays documented by 1600, a mean of 1600.5, so s is +2.4 years. It gives the four late plays, conventionally 1608–1611, a mean of 1607.9. On the registered assumption their true mean date lies between 1607.9 − 16.8 = 1591.0 and 1607.9 − 2.4 = 1605.5. The interval includes 1604.
+
+Reported without bearing on the outcome:
+
+- _King Lear_ is dated 1604.2 and _Antony and Cleopatra_ 1606.2 (conventionally 1605 and 1606).
+- The four late plays are dated: _Coriolanus_ 1602.2, _The Tempest_ 1604.6, _Cymbeline_ 1609.0, _The Winter's Tale_ 1615.8.
+- Over all 27 plays, the rank correlation between the model's dates and the conventional dates is 0.62. The model never saw a play by Shakespeare or a date given to one, but it puts his plays in roughly the conventional order: the plays of the 1590s mostly between 1594 and 1603, the plays after 1600 mostly later.
+- The 11 Folio texts are dated on average 0.7 years later than the same plays' good quartos (from 2.2 years earlier to 3.8 later), so the Folio printing moves the primary model little.
+- The check model puts the late plays much later, at a mean of 1619.8, and _King Lear_ at 1615.2 in the Folio but 1601.2 in the quarto of 1608, a gap of 13.9 years. The Folio texts of the late plays have many more contractions such as "'em" and "i'th'" than the earlier plays. Whether these are Shakespeare's or his scribes' and compositors' is the question the check model was set apart to avoid, and its own error for a single dramatist is 15.4 years.
+
+figure: shakespeare | Each of Shakespeare's plays, with its conventional date (black) and the date the primary model gives it (grey ring), in conventional order. The model never saw these plays or their dates.
+
+== Interpretation ==
+
+Under the registered table, P1 fails, and the outcome is the third: the language of the plays cannot settle the question at this precision. #40 is unchanged, and its refutation reports the result.
+
+The reason is the dramatists' own styles. The model can place a play roughly in its period from its grammatical words, but each dramatist's habits move all his plays earlier or later by as much as twenty years, and that is more than the five years between Oxford's death and the late plays' conventional dates. Shakespeare's plays could have that error as well as any other dramatist's.
+
+Two things stand out all the same, though neither decides anything. The model's dates for the late plays average 1607.9, close to the conventional 1609.25; and it orders the 27 plays much as the conventional chronology does. Nothing in the result suggests that the late plays read like early ones. But the same numbers would be expected if Oxford had written them in the order Oxfordians propose, a few years apart, with a bias of five or more years in the model's reading of him. The test does not separate the two.
+
+== Departures and decisions after registration ==
+
+None. Before the script was committed, it was tested on synthetic plays with a planted trend, and three small faults found on reading it were mended; no real count had been made. The descriptive figures in the Result (plays within five years, the pairs of plays, the examples from Middleton and Heywood) were computed after the result, from results/heldout.tsv.
+
+== Data ==
+
+The texts are those of the stylometry study, from EEBO-TCP Phase I. The play list and authorship are those of the stylometry study.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
 - dates.tsv: the training plays' dates, fixed before counting.
 - shakespeare.tsv: Shakespeare's plays' conventional dates, groups, documented upper bounds and good quartos.
 - features.tsv: the features and their spellings.
 - model.janet: counts the features, runs the control, and dates Shakespeare's plays, in three committed steps.
+- counts.tsv: each text's words and feature counts, by the stylometry study's codes.
+- results/heldout.tsv, results/control.txt: the control: each training play's held-out predictions, and the summary.
+- results/shakespeare.tsv, results/score.txt: the predictions for Shakespeare's plays and the good quartos, and the outcome.
+- figures/: the figures' data (authors.dots.csv, shakespeare.dots.csv).
