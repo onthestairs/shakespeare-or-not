@@ -1,0 +1,134 @@
+feature	model	spellings
+a	primary	a
+all	primary	all al
+am	primary	am
+among	primary	among
+amongst	primary	amongst
+an	primary	an
+and	primary	and
+any	primary	any anie
+are	primary	are
+art	primary	art
+as	primary	as
+at	primary	at
+be	primary	be bee
+been	primary	been beene bin
+but	primary	but
+by	primary	by
+can	primary	can
+cannot	primary	cannot
+could	primary	could
+did	primary	did
+do	primary	do doe
+dost	primary	dost doest
+else	primary	else
+ere	primary	ere
+euen	primary	euen
+euer	primary	euer
+euery	primary	euery
+for	primary	for
+from	primary	from
+had	primary	had
+haue	primary	haue
+he	primary	he hee
+her	primary	her
+here	primary	here heere
+him	primary	him
+his	primary	his
+how	primary	how
+i	primary	i
+if	primary	if
+in	primary	in
+indeed	primary	indeed indeede
+into	primary	into
+is	primary	is
+it	primary	it
+let	primary	let
+like	primary	like
+may	primary	may
+me	primary	me mee
+might	primary	might
+mine	primary	mine
+more	primary	more
+most	primary	most
+much	primary	much
+must	primary	must
+my	primary	my
+neuer	primary	neuer
+no	primary	no
+nor	primary	nor
+not	primary	not
+nothing	primary	nothing
+now	primary	now
+of	primary	of
+on	primary	on
+only	primary	only onely
+or	primary	or
+other	primary	other
+our	primary	our
+self	primary	selfe self
+shall	primary	shall
+shalt	primary	shalt
+she	primary	she shee
+should	primary	should
+so	primary	so
+some	primary	some
+still	primary	still
+such	primary	such
+than/then	primary	than then
+that	primary	that
+their/there	primary	their there
+them	primary	them
+these	primary	these
+they	primary	they
+thee	primary	thee
+thine	primary	thine
+this	primary	this
+those	primary	those
+thou	primary	thou
+though	primary	though tho
+thy	primary	thy
+till	primary	till untill until
+to/too	primary	to too
+unto	primary	unto
+upon	primary	upon
+us	primary	us
+uery	primary	uery
+was	primary	was
+we	primary	we wee
+well	primary	well
+were	primary	were
+what	primary	what
+when	primary	when
+where	primary	where
+which	primary	which
+while	primary	while
+whilst	primary	whilst whilest whiles
+who	primary	who
+whom	primary	whom
+whose	primary	whose
+why	primary	why
+will	primary	will
+wilt	primary	wilt
+with	primary	with
+would	primary	would
+ye	primary	ye
+yet	primary	yet
+you	primary	you
+your	primary	your
+'tis	check	'tis tis
+'twas	check	'twas twas
+'em	check	'em em
+i'th'	check	i'th i'th' ith ith' i'the
+o'th'	check	o'th o'th' oth oth' o'the
+ne'er	check	ne're ne'er nere
+e'er	check	e're e'er
+i'll	check	i'll i'le ile
+i'm	check	i'm i'me ime
+let's	check	let's lets
+you're	check	y'are yare you're
+th'	check	th'
+has	check	has ha's
+hath	check	hath
+does	check	does do's doe's
+doth	check	doth

@@ -1,0 +1,81 @@
+Study: play-dates
+Title: Can the language of a play date it, and do Shakespeare's late plays read as written before Oxford's death in 1604?
+Status: registered
+Registered: 2026-12-20
+Arguments: 40
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+
+This study will be registered, and committed to the repository, before any word is counted for it.
+
+What the analyst already knows. The analyst knows the conventional chronology of Shakespeare's plays, and that it rests partly on documents (performances, quartos, the Stationers' Register, Francis Meres's list of 1598) and partly on style: the late plays have more lines with feminine endings, more run-on lines and more colloquial contractions such as "'em" and "i'th'". So the analyst expects the check model below, which counts contractions, to place the late plays late. From the birth-year study the analyst knows that Shakespeare's plays use "do" in negatives more than most dramatists of his age. From the stylometry study the analyst knows that the most common words sort these plays well by author. The analyst has seen corpus-wide totals of some spellings ("doe" against "do", "beene" against "been", "'tis" against "tis") to write the spelling lists, but no count for any play or dramatist. The question, data, features, model, predictions and interpretation will not be changed. Anything decided after seeing the data will be reported as such.
+
+== Question ==
+
+Argument #40 says that all the plays can be dated before the Earl of Oxford's death on 24 June 1604. On the conventional dating about a dozen are later. Oxfordians answer that the conventional dates rest on assumptions, and that the documents which tie the late plays to later years can be read otherwise.
+
+English was changing in these years, and the language of a play carries some trace of when it was written. If Oxford wrote the plays, nothing in them was written after 1604, and the plays usually dated 1608–1611 should read like plays written before 1604. We ask:
+
+- whether a model trained only on other dramatists' plays, of known date, can date a play from its language, when it has never seen anything by that play's author;
+- if it can, whether it places Shakespeare's late plays after 1604, before it, or cannot tell.
+
+The model never sees a play by Shakespeare, or any date given to one, until it has been fitted and tested. Its estimates for his plays therefore rest on other writers' plays and on documents, not on the conventional chronology.
+
+== Prediction ==
+
+- P1 (control). Held out by author, the model dates the other dramatists' plays with a median absolute error of 6 years or less.
+
+The main result is one of the three outcomes set out under Interpretation. The analyst expects it to be the third, that the model cannot tell. The late plays' conventional dates average 1609.25, only five years after 1604, and the birth-year study found dramatists' habits differing by more than that. The test is registered all the same, because it is the right test of #40, and because its margin is measured, not assumed.
+
+== Interpretation ==
+
+Terms.
+
+- _Calibrated prediction._ The year the model gives a play, after the calibration described under Method.
+- _Group A._ The 14 plays of Shakespeare that documents show were written by the end of 1600: in print, entered in the Stationers' Register, acted, or named by Meres (shakespeare.tsv, column "by"). Both sides accept these upper bounds; their mean is 1598.07.
+- _Group L._ The four plays conventionally dated 1608–1611, all of Shakespeare's sole authorship: _Coriolanus_, _The Winter's Tale_, _Cymbeline_ and _The Tempest_. Plays with collaborators (_Pericles_, _Henry VIII_, _The Two Noble Kinsmen_, _Timon of Athens_, and _Macbeth_ as adapted by Middleton) are not in it, since Oxfordians say others finished them.
+- _M, the margin._ A dramatist's plays as a whole may read earlier or later than they were written. For each other dramatist with at least three plays in the training set (26 of the 29), the mean error of his calibrated predictions is his bias. M is the 90th percentile (by nearest rank) of the absolute biases.
+- _s, the documented excess._ The mean calibrated prediction of group A, minus 1598.07. If it is positive, Shakespeare's plays read at least s years later than they were written, because group A was written by the dates given.
+
+The assumption. Shakespeare's own bias, b, is no larger than M either way, as for nine in ten other dramatists. Group A then also gives b ≥ s. So b lies between the larger of s and −M, and M. If s is greater than M, the assumption fails, and the outcome is the third below.
+
+The late plays' true mean date then lies between L − M and L − max(s, −M), where L is their mean calibrated prediction. Under Oxford's authorship all four were written by 1604, so their mean is 1604 or earlier.
+
+- If P1 holds and L − M is later than 1604: on the assumption most favourable to Oxford, at least one of the late plays was written after his death. The language of the plays contradicts #40, which stays _negligible_, and its refutation reports the result.
+- If P1 holds and L − max(s, −M) is 1604 or earlier: on the assumption least favourable to Oxford, the late plays read as plays written by 1604. This contradicts the conventional dates, and supports #40's premise. #40 is raised to _weak_, and its refutation reports that this test supports the premise, while the documentary evidence against it stands.
+- Otherwise, including if P1 fails or s is greater than M: the language of the plays cannot settle the question at this precision. #40 is unchanged, and its refutation reports the result and why it is inconclusive.
+
+Reported for every outcome, without bearing on it: the same figures for the check model; the predictions for _King Lear_ and _Antony and Cleopatra_ (conventionally 1605–06); the prediction for each of Shakespeare's 27 plays, with the rank correlation between them and the conventional dates; and, for the 11 plays printed both in a good quarto and in the 1623 Folio, the mean difference between the two texts' predictions.
+
+== Method ==
+
+Plays. The 203 plays of the stylometry study's main set, by 30 dramatists, plays of agreed sole authorship, in the texts prepared there (spoken words only). The 176 by dramatists other than Shakespeare are the training plays. The 11 good quartos of Shakespeare's plays in its test set are used only for the printing check.
+
+Dates. dates.tsv, committed with this registration, gives each training play a year of composition or first performance, with the earliest and latest years the analyst judges possible, from the standard reference works on the drama known to the analyst (licensing records, Henslowe's diary, performance records, title pages and the catalogues built from them). They were written down from the analyst's knowledge, before any counting, and some may be a year or two out. The 14 plays whose earliest and latest years are more than six years apart are left out, so the model is trained on 162 plays by 29 dramatists. shakespeare.tsv gives, for each of Shakespeare's plays, its conventional date (as in the Oxford edition of 1986), its group, and for group A the documented year by which it existed. It also pairs each good quarto with its Folio text. The model and the control do not read shakespeare.tsv.
+
+Words. Each text is split into words as in the stylometry study, lower-cased, with "v" read as "u" and "j" as "i". Speech breaks are not words.
+
+Features. features.tsv lists 117 grammatical words for the primary model and 16 contractions and verb forms for the check model, each with its spellings. A word's spellings are counted together, so that "doe" and "do", or "beene", "been" and "bin", are one feature. This matters, because spelling changed with the printing house and the year of printing, and many plays were printed long after they were written: without it, the model could learn when a play was printed. Where early printing used one spelling for two words ("then" for "than", "there" for "their", "to" for "too"), they are one feature. Content words, and words of address such as "lord", are not used. The check model's forms are those that scribes and compositors are known to have changed: contractions ("'tis", "'em", "i'th'"), and "has", "hath", "does" and "doth".
+
+For each play, each feature's count per 1,000 words is standardised (minus its mean, divided by its standard deviation, over the 162 training plays).
+
+Model. A ridge regression of the year on the features. The intercept is not penalised. The penalty is chosen from 1, 3, 10, 30, 100, 300, 1,000 and 3,000, as the one with the smallest mean squared error when each training dramatist in turn is held out.
+
+Control. Each of the 29 training dramatists is held out in turn. The penalty is chosen as above from the other 28, the model is fitted to their plays, and his plays are predicted. Each dramatist's predictions are then calibrated by the least-squares line of true year on held-out prediction, fitted to the other 28 dramatists' held-out predictions, which corrects the ridge model's pull towards the middle years. P1 and M are measured on these calibrated predictions.
+
+Shakespeare. Shakespeare is held out like any other dramatist: the penalty is chosen from all 29, the model is fitted to all 162 plays, and its predictions for his plays and the good quartos are calibrated by the line fitted to all 29 dramatists' held-out predictions.
+
+The check model is built and tested in the same way, with the 133 features of both lists.
+
+Blinding. Each step is committed before the next: this registration with the tables; the script; the counts; the control, which never reads Shakespeare's counts; then the predictions for Shakespeare. Everything is mechanical: nothing is read or judged by hand.
+
+Figures, written by the script: for each training dramatist, the mean true year of his plays and their mean calibrated prediction; and for each of Shakespeare's plays, its conventional date and its calibrated prediction.
+
+Limits. The model learns how the drama's language changed over the years among the training dramatists, who are unevenly spread: there are many plays from the 1630s and few from the 1580s. The dates of the training plays are the analyst's, from memory of the reference works. Shakespeare's 27 plays are all in the Folio texts of 1623, set by its compositors from manuscripts of different kinds; the printing check and group A measure how far that moves them, but cannot remove it. A dramatist's habits may change over his career in ways not shared by others, and the main assumption, that Shakespeare's bias is no larger than nine in ten other dramatists', may be wrong. A result that the language cannot settle the question would mean that this method cannot, not that no method could.
+
+== Files ==
+
+- STUDY.txt: this registration.
+- dates.tsv: the training plays' dates, fixed before counting.
+- shakespeare.tsv: Shakespeare's plays' conventional dates, groups, documented upper bounds and good quartos.
+- features.tsv: the features and their spellings.
