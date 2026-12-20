@@ -1,0 +1,17 @@
+Folio-Patch: 1
+Argument: 40
+Sequence: 10
+Date: 2026-12-20T10:47:37Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: the refutation reports the play-dates study
+Result: sha256:8cae31b21635ef1dcff7ede54db73b478e4bf3c1b53142d3ad84d629e81927af
+
+--- a/arguments/040.txt
++++ b/arguments/040.txt
+@@ -15,4 +15,6 @@
+ 
+ Several late plays are collaborations with younger dramatists: _Pericles_ with George Wilkins (about 1607), _Timon of Athens_ with Thomas Middleton (about 1605–06), and _Henry VIII_ and _The Two Noble Kinsmen_ with John Fletcher (1613–14). Wilkins and Fletcher began writing for the stage only after Oxford's death [vickers2002]. The Oxfordian answer, that these writers finished plays Oxford had left behind, does not fit how the work is shared. In _Henry VIII_ the two hands alternate scene by scene through the play, rather than one completing what the other began. In _The Two Noble Kinsmen_ Shakespeare is usually given the first act, most of the last, and a few scenes in the second and third, with Fletcher writing most of the middle: a frame, but one that Shakespeare began as well as ended. In both plays the scenes given to Shakespeare have the same late features of verse as the plays he wrote alone in those years [vickers2002; wells1987]. The development of the verse, including its rising proportion of feminine endings and run-on lines, continues steadily through this period [wells1987].
+ 
++A second pre-registered study (research/play-dates) asked whether the language of the plays could date them independently. A model was trained on 162 plays by 29 other dramatists, of known date, to estimate a play's year from its grammatical words, and was never shown a play by Shakespeare or a date given to one. Trained only on others, it puts Shakespeare's plays in roughly the conventional order, and gives the four late plays (_Coriolanus_, _The Winter's Tale_, _Cymbeline_ and _The Tempest_) an average date of 1608, close to the conventional 1609. But the test cannot decide the question. Dramatists' habits differ too much: tested on the other dramatists, each held out in turn, the model misdates their plays by a median of nine years, and the plays of one dramatist as a whole can read twenty years early or late. With that margin, its dates for the late plays do not rule out composition before 1604. The language of the plays neither confirms the Oxfordian dating nor refutes it.
++
+ This register's own stylometric study (research/stylometry), registered before anything was counted, tested these plays in sections of about 5,000 words, and its results on them are weak. It found Fletcher's style in the last of the five sections of _Henry VIII_, though about half of the play is usually given to him, and in the second and third of the five sections of _The Two Noble Kinsmen_, whose last two sections came out nearest to Jonson and Daniel. It did not find Middleton in _Timon of Athens_. In _Pericles_ it placed the first section with Shakespeare and the other two with Heywood and Brome, the reverse of the usual division. Its prediction about the collaborations failed, and it concludes that in sections of this size the method often misses a collaborator. It neither supports nor weakens the dating of these plays.
