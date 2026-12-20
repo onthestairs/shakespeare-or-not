@@ -1,7 +1,8 @@
 Study: birth-year
 Title: Can the grammar of a dramatist's plays date his birth, and does it make Shakespeare a decade older than Marlowe?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 67
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
@@ -67,9 +68,43 @@ Steps, each committed before the next: this registration with births.tsv; the sc
 
 Limits. These are crude measures: a fixed list of verbs, and the forms on the page. The texts are as printed, and compositors sometimes changed "hath" to "has" or the reverse, so H in particular measures printers as well as writers. Usage depends on region, schooling, class and genre as well as on age, and the plays of a dramatist who wrote over many years mix the usage of different decades. A failure of P1 would mean that these measures do not date these writers, not that no measure could.
 
+== Result ==
+
+The 203 plays have 2,101 negatives of the kind counted: 524 with "do" and 1,577 in the old form. Peele (10), Greene (16) and Goffe (11) have fewer than 20, so by the registered rule they are left out, and the line is fitted to 24 dramatists, not 27.
+
+D does rise with birth year: the correlation is 0.66. But it does not date a writer closely. Predicting each of the 24 from a line fitted to the other 23, the median error is 11.9 years, against the 8 the registration required. So P1 fails. Writers born within a few years of each other differ widely: Marston (born 1576) uses "do" in 3% of his negatives, Webster (born 1580) in 43%; Dekker and Jonson, both born in 1572, in 12% and 29%.
+
+Shakespeare's plays have 101 negatives with "do" and 251 old ones, a share of 28.7%. That is more than Jonson's, Fletcher's (21.6%) or Middleton's (20.0%), and far more than Marlowe's (8.6%). The line gives Shakespeare a birth year of 1587, with a 95% prediction interval of 1560 to 1614, which is wider than twenty years. So P2, the analyst's expectation that the plays would look older than their author, fails, and P3 holds. Marlowe's predicted birth year is 1569.
+
+The check measure H, the share of "has" and "does", is weaker: its correlation with birth year is 0.31, and its median error 13.6 years. It gives Shakespeare 1580 and Marlowe 1579.
+
+chart.csv gives each dramatist's D, in order of birth; results/authors.tsv gives the counts.
+
+== Interpretation ==
+
+Under the registered table, P1 fails: the share of negatives with "do" does not date these dramatists' births reliably, so it cannot date the author of Shakespeare's plays either. The refutation's claim that such measures cannot fix a writer's birth within a decade is supported, and #67 stays _negligible_.
+
+Had the measure been reliable, it would not have helped #67. On it the plays look younger than their author, not older: their central estimate is 23 years after Shakespeare's birth, and 37 after Oxford's, which lies outside the interval.
+
+This is not Hope's measure. Hope counted "do" in affirmative statements, questions and negatives together, comparing the regulated and unregulated uses, and over far more contexts than these twelve verbs. Our result does not show that his measures would date writers any better or worse. It shows that the simplest form of the change he studied, counted in these plays, does not fix a writer's birth within a decade, and does not make Shakespeare's plays old-fashioned for a man born in 1564.
+
+== Departures and decisions after registration ==
+
+- _Three dramatists left out._ Under the registered rule (fewer than 20 negatives), Peele, Greene and Goffe were left out, so the line was fitted to 24 dramatists, not the 27 the registration expected. The rule was registered; the number was not foreseen.
+- _One line tidied before running._ Before either script was run, a redundant line in score.janet was rewritten. It made no difference to what the script computes.
+- _The comparison with Hope._ The paragraph above on how this measure differs from Hope's was written after the result. The analyst knew Hope's method only in outline at registration, as stated there.
+
+== Data ==
+
+The texts are those of the legal-vocabulary study, from EEBO-TCP Phase I. The play list and authorship are those of the stylometry study.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
 - births.tsv: the dramatists' birth years, fixed before counting.
 - count.janet: gives the plays new codes and counts the forms, without the key.
 - score.janet: reads the key, computes D and H, fits and predicts, and judges P1–P3.
+- codes.tsv, key.tsv: the new codes, with each play's words, and the key to the legal-vocabulary codes.
+- counts.tsv: each play's counts, made blind.
+- results/score.txt, results/authors.tsv: the fits, the predictions and each dramatist's counts.
+- chart.csv: each dramatist's D, in order of birth.
