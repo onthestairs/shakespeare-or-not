@@ -97,6 +97,10 @@ The 367 texts, by the name under which the writer appeared:
 
 By genre, the writer's name is missing (initials or none) from 38% of literary texts, 48% of controversy and 22% of other texts. Of the three registered genres, anonymity was commonest in religious and political controversy, where a name could be dangerous.
 
+figure: genres | The books of each registered genre, by the name under which the writer appeared. Drawn after the result from the codes.
+
+figure: decades | The share of each decade's books under the writer's own name, initials only, or no name, with between 47 and 72 books in each decade. The share under the writer's own name stays between three in five and three in four. Drawn after the result; the breakdown by decade was not registered, and with so few books in each decade the changes from one to the next are mostly chance.
+
 _H_ is 4/367 = 1.1%, with a 95% interval of 0.4% to 2.8%. The four books under invented names are:
 
 - _The Rogue_ (1623), Mabbe's translation of Alemán, whose dedication is signed "Don Diego Puede-Ser" ("Mr. Maybe"), a pun on James Mabbe's own name;
@@ -138,6 +142,7 @@ One book comes close to the trade practice that #26 and #72 are about. _The Puri
   - _When the false-initials decision was taken._ The Interpretation had said, as a fact, that it was taken at the 119th book, before the outcome was known. The history cannot show this, and it now says so.
   - _Genres._ The Result had said that anonymity was commonest in ballads, plays and pamphlets. That was not measured; the registered genres are literary, controversy and other. It has been removed.
   - _The Puritan._ A paragraph on _The Puritan_'s "W. S." has been added to the Interpretation.
+- _Figures._ The two figures under Result were added after the result was reported, and their form was chosen after it. figures.janet writes their data from the codes. The breakdown by decade was not registered.
 
 == Data ==
 
@@ -150,3 +155,5 @@ chart.csv, written by summarise.janet, gives the 367 non-official books by code.
 - sample.tsv: the 400 texts, in the seeded order, with what the coder read.
 - summarise.janet: checks that every text in the sample is coded, computes the shares and writes chart.csv.
 - chart.csv: the books by code.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (genres.bars.csv, decades.lines.csv).
