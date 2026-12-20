@@ -97,6 +97,8 @@ The entries found, with the earliest match judged the same:
 
 The most doubtful decision is entry 134. Bacon wrote "She is bright. She may be taken in play." His sense is unknown. Ogle's "heauens are dark and shine when she is bright" uses the words in their plain sense, as do Pott's parallels, and was judged the same. Judged different, it would give _F_ = 16/80 = 20.0%.
 
+figure: found | The 17 entries found in print by another writer before 1595, with the year of the earliest match judged the same, and how long before 1595 that was. Most had been in print for decades: the two forms of speech since Caxton, the Bible verses since the 1530s, and Terence and Horace since the 1530s and 1540s. Drawn after the result from the decisions.
+
 Salutations. Of 355 matches for "good morrow" and "good night", 303 are greetings or farewells, in 152 distinct texts. The rest are mostly "serve God night and day", "a good night" in the sense of a night that is good, Gascoigne's titles, and Isaiah's "to morrow shall be as this day". Both greetings occur in Caxton's _Recuyell_ (1473). Later examples include:
 
 - Chaucer's Miller's Tale (1477): "hayl maister Nicholay, Gode morow";
@@ -106,6 +108,8 @@ Salutations. Of 355 matches for "good morrow" and "good night", 303 are greeting
 - Florio's _First Fruites_ (1578) and Eliot's _Ortho-epia Gallica_ (1593), as phrases for learners;
 - Holinshed (1577), on the Irish: "they vse also the contracted english phrase, god morrow, that is, God giue you a good morning";
 - Marlowe's _Massacre at Paris_ (1594): "Good morrow to your Maiestie."
+
+figure: salutations | The 303 matches of "good morrow" and "good night" that are greetings or farewells, by decade of printing, 1473–1594. There are more in later decades partly because more books survive from them. Drawn after the result.
 
 Predictions:
 
@@ -158,6 +162,7 @@ Pott's specific claims fare worse than the argument as a whole:
   - _Order of commits._ The registered procedure commits the scripts before the search and the results before the report. The patterns and the search script were committed before any search, but summarise.janet, decisions.tsv and matches.tsv were first committed together with the report. The extractor change in that commit is recorded above.
   - _Holinshed._ The Interpretation had said that Holinshed "calls 'god morrow' the common English phrase". His words, on the Irish, are "they vse also the contracted english phrase, god morrow". It now quotes them.
   - _Bible verses._ Pott's claim was about other writers, and the list of verses found had led with Coverdale's printed New Testament. It now leads with the writers who quote them. The count is unchanged.
+- _Figures._ The two figures under Result were added after the result was reported, and their form was chosen after it. figures.janet writes their data from the decisions.
 
 == Files ==
 
@@ -168,3 +173,5 @@ Pott's specific claims fare worse than the argument as a whole:
 - extract.janet: searches the corpus and writes matches.tsv and salutation-matches.tsv, with forty words of context either side.
 - decisions.tsv and salutation-decisions.tsv: the analyst's decision on every match.
 - chart.csv: the shares plotted under Data, produced by summarise.janet.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (found.bars.csv, salutations.bars.csv).
