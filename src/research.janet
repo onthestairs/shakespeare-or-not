@@ -377,7 +377,7 @@
   (def x-max (* 10 (math/ceil (/ (max ;xs) 10))))
   (def [grid-step label-step] (if (<= (- x-max x-min) 20) [1 2] [10 20]))
   (def row-h 18)
-  (def label-w 150)
+  (def label-w (max 150 (+ 12 (* 7 (max 0 ;(map |(length ($ 0)) rows))))))
   (def plot-w 420)
   (def top 10)
   (def axis-y (+ top (* row-h (length labels)) 6))
