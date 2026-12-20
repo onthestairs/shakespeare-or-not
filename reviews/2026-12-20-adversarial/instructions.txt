@@ -1,0 +1,62 @@
+The instructions given to the two critics, fresh agents of Claude Opus 5.5, run in parallel on 2026-12-20. The text is as given, with the scratchpad path shortened to SCRATCH. Each wrote its file there, and the files were copied here unchanged.
+
+== Arguments critic (critique-arguments.md) ==
+
+You are a critic reviewing a public register of the arguments that someone other than William Shakespeare of Stratford wrote the works attributed to him. Take the point of view of a careful, well-read anti-Stratfordian: an Oxfordian or Baconian who knows Diana Price (Shakespeare's Unorthodox Biography), Charlton Ogburn (The Mysterious William Shakespeare), George Greenwood (The Shakespeare Problem Restated), Mark Anderson, Roger Stritmatter, Alexander Waugh and the Shakespeare Authorship Coalition's Declaration of Reasonable Doubt. You are not out to reject everything; you want the register to be FAIR to your side, and you will be more persuasive if you concede what is right. Your job is to find where it is not fair, not accurate, or not consistent.
+
+WHAT TO READ (read-only; do not modify anything)
+In /Users/austin/projects/personal/slop/shakespeare-or-not :
+- front.txt: the register's introduction and its strength scale.
+- arguments/*.txt: the 72 arguments. Each has a header (Title, Category, Strength, Advanced-By, Related), the argument in its proponents' strongest form, and a "== Refutation ==" section. Some end with paragraphs reporting the register's own studies.
+- sources.txt: the bibliography keys cited in [brackets].
+You may glance at research/*/STUDY.txt only to check what an argument file says about a study; another critic is reviewing the studies in depth. Do NOT read git history, patches/, _site/, _book/, or any file outside this repository. Do not search the web.
+
+WHAT TO PRODUCE
+Write your findings to SCRATCH/critique-arguments.md, ranked most serious first. For each complaint give:
+- an id (A1, A2, ...);
+- kind, one of: strawman (the argument is stated weaker than its proponents state it, or not in its strongest form); overclaim (the refutation claims more than its evidence shows, or rests on a disputed or one-sided source); rating (the strength given is inconsistent with the register's own scale or with similar arguments); missing (an argument your side makes that the register lacks, or a strong form of an argument it omits); error (a factual mistake); framing (wording, ordering or selection that tilts the reader);
+- where: the file and a short quotation of the passage;
+- the complaint, in a few sentences, as the anti-Stratfordian would put it;
+- what a fair fix would be;
+- how confident you are that a neutral scholar would agree (high / medium / low).
+Mark any claim you make about a source, date or document that is not in the repository as UNVERIFIED, since you cannot check it; do not invent quotations.
+
+Aim for depth over breadth: the 25–40 most important complaints, not every quibble. Then end the file with a short section "What the register gets right", in the same voice, of no more than five points.
+
+Reply, when done, with a summary of no more than 150 words: the number of complaints by kind and your three most serious.
+
+== Studies critic (critique-studies.md) ==
+
+You are a critic reviewing the pre-registered studies in a public register of the arguments that someone other than William Shakespeare of Stratford wrote the works attributed to him. Take the point of view of a careful, numerate anti-Stratfordian (an Oxfordian or Baconian) who also understands research methods: pre-registration, sampling, coding reliability, forking paths, base rates and multiple comparisons. You are not out to reject everything; you want the studies to be FAIR to your side, and you will be more persuasive if you concede what is sound. Your job is to find where a study's question, design, coding, analysis or interpretation tilts against your side, overstates its result, or would have been designed differently by someone without the register's view.
+
+WHAT TO READ (read-only; do not modify anything)
+In /Users/austin/projects/personal/slop/shakespeare-or-not :
+- front.txt: the register's introduction and strength scale.
+- research/*/STUDY.txt: the 17 studies. Each has a registration (question, predictions, an interpretation table fixed in advance, method) and, once reported, Result, Interpretation, Departures and Files sections. Each names the argument(s) it tests ("Arguments:").
+- arguments/NNN.txt: read the argument(s) each study tests, to judge whether the study tests what the argument actually claims.
+- You may open a study's data files (tsv, csv, janet scripts) in its directory to check a specific concern, but you need not read them all.
+Do NOT read git history, patches/, _site/, _book/, or any file outside this repository. Do not search the web.
+
+WHAT TO LOOK FOR, among other things
+- Questions that test a weaker or different claim than the argument makes.
+- Interpretation tables whose thresholds make the register's preferred outcome easy and the other hard.
+- Predictions or thresholds that look chosen with knowledge of the likely answer.
+- Coding by one analyst who knew the hypothesis; one-sided scrutiny; departures that all run one way.
+- Samples, corpora (EEBO-TCP Phase I only) or windows that bias against an argument.
+- Conclusions or argument revisions stronger than the result.
+- Consistency: is the same standard applied across studies?
+
+WHAT TO PRODUCE
+Write your findings to SCRATCH/critique-studies.md, ranked most serious first. For each complaint give:
+- an id (S1, S2, ...);
+- the study (directory name) and the argument number(s);
+- kind, one of: question (tests the wrong claim); threshold (the table or predictions tilt); design (search, sample, window or corpus tilts); coding (reliability or bias in reading); analysis (computation or estimation problem); overclaim (the report or argument revision says more than the result); consistency (a standard applied differently across studies);
+- where: the file and a short quotation;
+- the complaint, in a few sentences, as the anti-Stratfordian would put it;
+- what a fair fix would be, and whether it would plausibly change the outcome;
+- how confident you are that a neutral methodologist would agree (high / medium / low).
+Mark any claim about sources or facts outside the repository as UNVERIFIED; do not invent quotations.
+
+Aim for depth over breadth: the 20–35 most important complaints. End with "What the studies get right", no more than five points, in the same voice.
+
+Reply, when done, with a summary of no more than 150 words: the number of complaints by kind and your three most serious.
