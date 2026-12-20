@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 56
+Sequence: 3
+Date: 2026-12-20T23:59:21Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: say that the Folio's Stratford and Avon most naturally, not certainly, place the author (review 2026-12-20, A8)
+Result: sha256:021c77f0f0060277510cc6a711403b9c7be991a502296fc5673291b50218b59f
+
+--- a/arguments/056.txt
++++ b/arguments/056.txt
+@@ -13,4 +13,4 @@
+ 
+ The Folio's dedication to the Herbert brothers needs no secret explanation. William Herbert was Lord Chamberlain from 1615 to 1626, the officer of the court with authority over the King's Men. The dedication says the brothers had "prosequuted both them, and their Authour living, with so much favour", which describes patrons of the company [folio1623].
+ 
+-In the same volume Leonard Digges ties the author to "thy Stratford Moniment", which places Jonson's Avon in Warwickshire [folio1623] (#25). No contemporary associates Mary Sidney with the public stage, and her known dramatic work, _Antonius_, is a closet drama in the French Senecan manner, unlike the plays of the public theatre.
++In the same volume Leonard Digges ties the author to "thy Stratford Moniment", which most naturally places Jonson's Avon in Warwickshire, though Oxfordians read the Folio's "Avon" otherwise [folio1623] (#25). No contemporary associates Mary Sidney with the public stage, and her known dramatic work, _Antonius_, is a closet drama in the French Senecan manner, unlike the plays of the public theatre.
