@@ -1,0 +1,48 @@
+Registered window (1586 to death or 1616):
+playwright	window	texts with candidates	read	yes	T	N	R
+Robert Greene	1586-1592	10	10	6	6.0	461	13.02
+Samuel Daniel	1586-1616	208	40	5	26.0	2485	10.46
+Ben Jonson	1586-1616	32	32	17	17.0	2485	6.84
+George Chapman	1586-1616	25	25	17	17.0	2485	6.84
+Thomas Nashe	1586-1600	10	10	7	7.0	1039	6.74
+Michael Drayton	1586-1616	19	19	16	16.0	2485	6.44
+Anthony Munday	1586-1616	51	40	7	8.9	2485	3.59
+John Lyly	1586-1606	35	35	5	5.0	1552	3.22
+William Shakespeare	1586-1616	9	9	8	8.0	2485	3.22
+Thomas Dekker	1586-1616	6	6	6	6.0	2485	2.41
+Thomas Lodge	1586-1616	16	16	6	6.0	2485	2.41
+Thomas Heywood	1586-1616	19	19	6	6.0	2485	2.41
+Christopher Marlowe	1586-1593	3	3	1	1.0	522	1.92
+Thomas Kyd	1586-1594	6	6	1	1.0	589	1.70
+George Peele	1586-1596	1	1	1	1.0	757	1.32
+Henry Porter	1586-1599	10	10	0	0.0	946	0.00
+Richard Tarlton	1586-1588	0	0	0	0.0	150	0.00
+
+Shakespeare: rank 9 of 17.
+Result: rank 9 to 16: the earlier result is robust to the corrections.
+
+Career window (first print, or 1586, to death or 1616), secondary:
+playwright	window	T	N	R
+Robert Greene	1586-1592	6.0	461	13.02
+Samuel Daniel	1586-1616	26.0	2485	10.46
+Ben Jonson	1600-1616	16.0	1539	10.40
+George Chapman	1594-1616	17.0	1963	8.66
+Thomas Nashe	1589-1600	7.0	889	7.87
+Michael Drayton	1591-1616	16.0	2184	7.33
+William Shakespeare	1593-1616	8.0	2024	3.95
+Thomas Dekker	1600-1616	6.0	1539	3.90
+Thomas Heywood	1599-1616	6.0	1606	3.74
+Anthony Munday	1586-1616	8.9	2485	3.59
+Christopher Marlowe	1590-1593	1.0	298	3.36
+John Lyly	1586-1606	5.0	1552	3.22
+Thomas Lodge	1586-1616	6.0	2485	2.41
+Thomas Kyd	1588-1594	1.0	493	2.03
+George Peele	1586-1596	1.0	757	1.32
+Richard Tarlton	1586-1588	0.0	150	0.00
+Henry Porter	1599-1599	0.0	67	0.00
+Shakespeare, career window: rank 7 of 17.
+
+Agreement with the paper-trail codes: 178 of 181 pairs coded in both.
+  Robert Greene	A68202	paper-trail no, independent yes	hard: "Robert Greene" in Holinshed's list of authors/sources (1587); taken as the living author Greene
+  Robert Greene	A68197	paper-trail no, independent yes	hard: "Robert Greene" in Holinshed vol.1 list of authors (as pair 21)
+  Henry Porter	A68869	paper-trail yes, independent no	hard: Weever epigram addressed to Henry Porter; fragment does not speak of Porter's writing
