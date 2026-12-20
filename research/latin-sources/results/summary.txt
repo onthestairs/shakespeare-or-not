@@ -1,0 +1,39 @@
+Matches read: 166 (S1 89, S2 77). Coded work 34, author 25, no 107.
+
+L1 Menaechmi: 0 passages naming it as school reading.
+  texts in Phase I by plautus dated before 1594: 1
+    1565 A04712 A new enterlued for chyldren to playe, named Iacke Iugeler both wytte, and very playsent. The players names. Mayster
+L2 Amphitruo: 0 passages naming it as school reading.
+  texts in Phase I by plautus dated before 1594: 1
+    1565 A04712 A new enterlued for chyldren to playe, named Iacke Iugeler both wytte, and very playsent. The players names. Mayster
+L3 Mostellaria: 0 passages naming it as school reading.
+  texts in Phase I by plautus dated before 1594: 1
+    1565 A04712 A new enterlued for chyldren to playe, named Iacke Iugeler both wytte, and very playsent. The players names. Mayster
+L4 Fasti: 0 passages naming it as school reading.
+  texts in Phase I by ovid dated before 1594: 3
+    1565 A08665 The pleasant fable of Hermaphroditus and Salmacis. by T. Peend Gent. With a morall in English verse
+    1567 A08649 The. xv. bookes of P. Ouidius Naso, entytuled Metamorphosis, translated oute of Latin into English meeter, by Arthur
+    1580 A08673 The three first bookes of Ouid de Tristibus translated into English
+L5 Metamorphoses: 27 passages naming it as school reading.
+  kinds: practice 24, recommendation 3
+  decades: 1580s 2, 1610s 14, 1620s 11
+  texts: 1588 A68296 Kempe; 1612 A16865 Brinsley; 1618 A08657 Ovid; 1622 A16864 Brinsley
+  texts in Phase I by ovid dated before 1595: 3
+    1565 A08665 The pleasant fable of Hermaphroditus and Salmacis. by T. Peend Gent. With a morall in English verse
+    1567 A08649 The. xv. bookes of P. Ouidius Naso, entytuled Metamorphosis, translated oute of Latin into English meeter, by Arthur
+    1580 A08673 The three first bookes of Ouid de Tristibus translated into English
+L6 Amores: 0 passages naming it as school reading.
+  texts in Phase I by ovid dated before 1593: 3
+    1565 A08665 The pleasant fable of Hermaphroditus and Salmacis. by T. Peend Gent. With a morall in English verse
+    1567 A08649 The. xv. bookes of P. Ouidius Naso, entytuled Metamorphosis, translated oute of Latin into English meeter, by Arthur
+    1580 A08673 The three first bookes of Ouid de Tristibus translated into English
+L7 Juvenal's Satires: 7 passages naming it as school reading.
+  kinds: practice 7
+  decades: 1610s 4, 1620s 3
+  texts: 1612 A16865 Brinsley; 1616 A04632 Jonson; 1622 A16864 Brinsley
+  texts in Phase I by juvenal dated before 1600: 0
+
+Authors named as school reading: juvenal, ovid, plautus.
+S = 2.
+P1 fails. P2 holds.
+S is from 2 to 4: #16 stays weak.
