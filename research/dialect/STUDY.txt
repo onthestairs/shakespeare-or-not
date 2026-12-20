@@ -105,7 +105,7 @@ The median W1 of each dramatist's plays (results/authors.tsv):
 - the other group of 19: median 2.13, ranging from Dekker (6.81) and Middleton (6.20) to Lyly, May and Daniel, with none;
 - Shakespeare 3.09, 11th of the 30.
 
-figure: plays | Every play's W1, one ring per play, with each dramatist's median marked; Shakespeare's 27 plays are the filled dots. "(Midlands)" marks the five dramatists of the Midlands group. They are spread from second place to near the bottom. Drawn after the result from counts.tsv and the key.
+figure: plays | Every play's W1, one ring per play, with each dramatist's median marked; Shakespeare's 27 plays are the filled dots. "(Midlands)" marks the five dramatists of the Midlands group. They are spread from second place to near the bottom. The ring far to the right is Dekker's _The Shoemaker's Holiday_, whose 58 matches are all the shoemaker Hodge. Drawn after the result from counts.tsv and the key.
 
 The exact test. The Midlands median is 0.37 above the other group's, but a difference at least as large comes from 37.1% of the 42,504 ways of choosing five of the 24 dramatists. On W2 (p = 0.43) and W3 (p = 0.17) the groups are no better separated. Shakespeare is 10th of 30 on W2 and 13th on W3.
 
