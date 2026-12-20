@@ -85,3 +85,5 @@ Limits. The list records the speech of rural Warwickshire about 1890, three cent
 
 - STUDY.txt: this registration.
 - birthplaces.tsv: the dramatists' places of birth or upbringing, and the two groups, fixed before counting.
+- northall.txt: the OCR text of Northall's Word-Book, from the Internet Archive (awarwickshirewo00nortgoog_djvu.txt; SHA-256 200d6bb4058f4b3a73c1c00c5ddb71815fe8de8010601bae3f4e9e829f75cd2f).
+- entries.janet: splits the glossary into entries and flags them.
