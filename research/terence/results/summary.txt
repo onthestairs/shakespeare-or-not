@@ -1,0 +1,14 @@
+Matches read: 297 (S1 58, S2 39, S3 200).
+Passages comparing a modern writer with Terence: 4. Writers: Adrian Le Roy, John Healey, Christopher Johnson, Thomas Watson, Thomas Phaer, Arthur Golding, John Harington, Barnabe Googe, George Turberville, George Chapman, Henry Burkhead.
+M = 11; X = 0.
+Texts telling the story: 7 (accusation 2, help 5).
+  1570 Ascham, Roger, 1515-1568., The scholemaster or plaine and perfite way of teac: accusation
+  1588 Tasso, Torquato, 1544-1595., The housholders philosophie VVherein is perfectly : help
+  1595 Sidney, Philip, Sir, 1554-1586., An apologie for poetrie. VVritten by the right nob: help
+  1610 Augustine, Saint, Bishop of Hippo., St. Augustine, Of the citie of God vvith the learn: help
+  1613 Montaigne, Michel de, 1533-1592., Essays vvritten in French by Michael Lord of Monta: accusation
+  1639 Balzac, Jean-Louis Guez, seigneur de, 1597-1654., A collection of some modern epistles of Monsieur d: help
+  1650 D'Avenant, William, Sir, 1606-1668., A discourse upon Gondibert an heroick poem / writt: help
+
+P1 holds. P2 holds. P3 holds.
+X is 0 and M is 5 or more: #57 is lowered to negligible.
