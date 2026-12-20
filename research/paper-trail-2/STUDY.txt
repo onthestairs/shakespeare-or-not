@@ -1,0 +1,57 @@
+Study: paper-trail-2
+Title: Does Shakespeare's rank in the paper-trail study survive a corrected search?
+Status: registered
+Registered: 2026-12-20
+Arguments: 7
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+
+This study is a follow-up to research/paper-trail, and was registered after that study was reported. Its design is therefore not blind to the earlier result. The analyst knows that the earlier search ranked Shakespeare 13th of 17, and that it missed three printed tributes to him that are in Phase I: Weever's Epigram 22 (1599), Barnfield's Lady Pecunia (1605) and Webster's preface to The White Devil (1612). The analyst does not know which tributes to the other sixteen playwrights the earlier search missed, or how the corrections below will change any playwright's count. To guard against a search tuned to Shakespeare, the corrections apply to every playwright, and include one (the second window, below) chosen because it is expected to change the ranks whichever way it falls, and the texts are coded by an independent reader. The question, method and reporting rule below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+The paper-trail study ranked Shakespeare 13th of the seventeen professional playwrights in Meres's list, by the printed books of their lifetimes that name them as writers. Its search had faults that bear on every playwright. We ask whether Shakespeare's rank survives a search with those faults corrected, coded by a reader who did not code the first study.
+
+== Weight ==
+
+This study cannot change the strength of #7. Whatever its result, #7 stays as the paper-trail study left it, _moderate_, and is revised by one sentence reporting this study. It measures only how much the earlier result depends on the faults of its search.
+
+== Reporting rule ==
+
+Write _rank_ for Shakespeare's rank by _R_ (defined as in the paper-trail study) under the corrected search, with the registered window. The result is reported by this rule, which covers every case:
+
+- _rank_ from 9 to 16: the earlier result is _robust_ to the corrections.
+- _rank_ from 1 to 8: the earlier result is _fragile_; #7's rating rests on a search that undercounted Shakespeare relative to his fellows.
+- _rank_ 17: the earlier result is _fragile_ in the other direction.
+
+The secondary measures below are reported, but do not enter the rule.
+
+== Method ==
+
+Everything is as in the paper-trail study (research/paper-trail/STUDY.txt) except where stated here: the roster of seventeen, their spellings and years of death, the corpus, the window from 1586 to the year of death or 1616, the exclusion of texts catalogued under the playwright's own name, the normalisation, the capital letter, the possessive endings, the sampling rule (all texts with candidates if 40 or fewer, otherwise the first 40 in a seeded order), the reading of up to ten candidates in each text, and the definition of naming a playwright as a writer.
+
+Corrections, applied to every playwright:
+
+- C1, writing words. A word is checked against the writing words in its normalised form and also in that form with the final e kept, so that "muse", "rime" and "stage" match. The list of writing words is unchanged.
+- C2, split names. Two adjacent words, joined, are also checked against the surname spellings, so that "Shake-speare", "Shake speare" and the like are found. The first of the two words must begin with a capital letter.
+- C3, Latin forenames. Each playwright's forenames are extended with Latin forms: Shakespeare _gulielmus_, _gulielmi_, _gulielmo_, _gulielmum_, _guilielmus_, _guilielmi_, _guilielmo_, _guilielmum_, _gul_, _guil_; Marlowe _christophorus_, _christophori_, _christophoro_, _christophorum_; Kyd, Nashe, Tarlton, Lodge, Dekker and Heywood _thomam_, _thomae_, _thoma_; Greene _robertus_, _roberti_, _roberto_, _robertum_; Peele and Chapman _georgius_, _georgii_, _georgio_, _georgium_; Porter _henricus_, _henrici_, _henrico_, _henricum_; Lyly _iohannes_, _iohannis_, _iohanni_, _iohannem_, _ioannes_, _ioannis_, _ioanni_, _ioannem_; Daniel _samuelis_, _samuelem_; Jonson _beniaminus_, _beniamini_, _beniamino_, _beniaminum_; Drayton _michaelis_, _michaelem_; Munday _antonius_, _antonii_, _antonio_, _antonium_, _anthonius_, _anthonii_, _anthonio_, _anthonium_. Forms already listed in the paper-trail study are kept.
+- C4, distance. A writing word may fall within twenty words before or after the surname, not ten.
+
+Search and reading. The candidates are found afresh, with the corrections, in the whole corpus. For each playwright the texts with candidates are put in a random order drawn with seed 1600, and the first 40 are read (all, if 40 or fewer), up to ten candidates in each.
+
+The independent reader. The texts read are coded by a fresh agent of Claude Opus 5.5, which has not seen the paper-trail study, its codes, this registration's question, or this conversation. It is given a sheet listing, for each text, the playwright, the text's id, date, author and title, and the candidates with forty words of context either side; and instructions that give the definition of naming a playwright as a writer, with the conventions the paper-trail study settled (reported in its Departures), and nothing about the hypothesis or about which playwright is of interest. It works only from the sheet. Its codes are used as they are; the analyst does not change them. The instructions are published with the study.
+
+Measures:
+
+- _T_, _N_ and _R_ for each playwright, as in the paper-trail study, from the independent reader's codes.
+- _rank_, the primary measure: Shakespeare's rank by _R_, ties taking the better rank.
+- Secondary, the career window: _R_ and ranks again, with each window starting at the later of 1586 and the year of the playwright's first printed work, as the analyst knows it: Shakespeare 1593, Marlowe 1590, Kyd 1588, Greene 1586, Peele 1586, Nashe 1589, Tarlton 1586, Porter 1599, Lyly 1586, Daniel 1586, Lodge 1586, Jonson 1600, Drayton 1591, Dekker 1600, Munday 1586, Chapman 1594, Heywood 1599. This is expected to favour those who began to print late, Shakespeare among them, and to disfavour none, since every window ends where it did; it is included because the registered window counts years before any playwright was in print against him.
+- Secondary, agreement: for the texts that were coded, for the same playwright, in both studies, the share on which the independent reader agrees with the paper-trail codes, and the disagreements, listed.
+
+Limitations. The independent reader is the same model as the analyst, so it measures whether the published rule is applied consistently, not whether a different kind of reader would draw the line in the same place. The corrections are the faults the analyst knows of; others may remain. C2 and C4 add false candidates for every playwright, so more texts will be sampled, and estimates for common surnames will be less certain. The first-print years are from the analyst's general knowledge and may be wrong by a year or more.
+
+Steps, each committed before the next: this registration; the search and sampling scripts; the candidates and the orders; the sheet and the instructions; the independent codes; the summary and the report.
+
+== Files ==
+
+- STUDY.txt: this registration.
