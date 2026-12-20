@@ -71,3 +71,5 @@ Limits. These are crude measures: a fixed list of verbs, and the forms on the pa
 
 - STUDY.txt: this registration.
 - births.tsv: the dramatists' birth years, fixed before counting.
+- count.janet: gives the plays new codes and counts the forms, without the key.
+- score.janet: reads the key, computes D and H, fits and predicts, and judges P1–P3.
