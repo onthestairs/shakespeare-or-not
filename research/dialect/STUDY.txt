@@ -90,3 +90,5 @@ Limits. The list records the speech of rural Warwickshire about 1890, three cent
 - entries.tsv: the 2,172 entries, as the script split them, with their flags.
 - headwords.tsv: for each entry, the headword as Northall printed it, corrected by the analyst from the OCR, or a mark that the line is not an entry.
 - words.janet: the list, its forms, and their rarity in the reference corpus.
+- words.tsv: the words, their forms, their df in the reference corpus, and whether each is kept.
+- code.janet, count.janet, score.janet: the scripts that code, count and score the plays.

@@ -21,3 +21,6 @@ research/stylometry/build/
 
 # legal-vocabulary: coded texts (rebuilt by research/legal-vocabulary/code.janet)
 research/legal-vocabulary/build/
+
+# dialect: coded texts (rebuilt by research/dialect/code.janet)
+research/dialect/build/
