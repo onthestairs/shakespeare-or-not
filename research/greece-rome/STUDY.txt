@@ -91,6 +91,10 @@ Most matches have nothing to do with praise of writers. They are histories of Gr
 
 _W_ is therefore 6: Sidney, Du Bartas, Ronsard, Webster, Milton and Stanley. They are plotted by decade under Data, below.
 
+figure: books | The ten books with the most matches. They are mostly histories, chronologies and books of counsel to princes. The first, Guevara's _Dial of Princes_, has 32 matches and no praise of a writer. Drawn after the result; the breakdown by book was not registered.
+
+figure: funnel | From the 418 matches read to the six writers counted. Five passages praise a modern writer, one of them Jonson's own. Drawn after the result.
+
 Five further passages were judged _other_, and are marked borderline in codes.tsv:
 
 - Luther's pen set against "fictious Greece" (1643);
@@ -100,6 +104,8 @@ Five further passages were judged _other_, and are marked borderline in codes.ts
 - verses in Mercator's _Atlas_ (1635) whose subject is unclear.
 
 Rulers and noblemen praised for their languages in the same formula, such as Queen Elizabeth and Sir Horatio Palavicino, were coded _other_, as the method directs.
+
+figure: decades | The matches in each decade, with the number of passages of praise among them. The comparison of a writer with Greece and Rome is rare in every decade. Drawn after the result; the breakdown was not registered.
 
 No text by Jonson in Phase I names Greece and Rome within twelve words of each other. _Discoveries_, with the passage on Bacon, was printed in Jonson's _Workes_ of 1640–41, which are not in Phase I.
 
@@ -131,6 +137,7 @@ P2 failed. "Insolent Greece" itself, Seneca's phrase, was not found in English b
   - _Order of commits._ The registered procedure commits the results before the report. Here summarise.janet, codes.tsv, matches.tsv and chart.csv were first committed in the same commit as the report. The registration and the search scripts were committed before the search.
   - _"In the same terms."_ The Interpretation had said that other writers paid the tribute "in the same terms". P2 failed, so the terms were not the same: the comparison recurs, the words do not. It now says so.
   - _Dallington._ Three of the six writers in _W_ come from Dallington's catalogue of the best authors in each modern language, which sets them against Greece and Rome as a list, not in a sentence of praise addressed to one writer. Coding it _praise_ is lenient, and the rating rests on it, as the Interpretation says.
+- _Figures._ The three figures under Result were added after the result was reported, and their form was chosen after it. figures.janet writes their data. The breakdowns by book and by decade were not registered.
 
 == Files ==
 
@@ -138,3 +145,5 @@ P2 failed. "Insolent Greece" itself, Seneca's phrase, was not found in English b
 - sample.janet: writes sample-order.txt, the seeded order of the matches. Since there were fewer than 1,200 matches, all were read.
 - codes.tsv: the code on every match, with the writer praised and the praising author, or a note on borderline cases.
 - chart.csv: the writers plotted under Data, produced by summarise.janet.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (funnel.bars.csv, books.bars.csv, decades.bars.csv).
