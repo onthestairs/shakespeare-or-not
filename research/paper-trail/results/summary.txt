@@ -1,0 +1,22 @@
+playwright	window	texts with candidates	read	yes	T	N	R
+Samuel Daniel	1586-1616	160	40	9	36.0	2485	14.49
+Robert Greene	1586-1592	10	10	4	4.0	461	8.68
+Ben Jonson	1586-1616	25	25	16	16.0	2485	6.44
+George Chapman	1586-1616	21	21	15	15.0	2485	6.04
+Thomas Nashe	1586-1600	8	8	6	6.0	1039	5.77
+Michael Drayton	1586-1616	15	15	13	13.0	2485	5.23
+Anthony Munday	1586-1616	36	36	7	7.0	2485	2.82
+Thomas Lodge	1586-1616	14	14	6	6.0	2485	2.41
+Thomas Dekker	1586-1616	6	6	6	6.0	2485	2.41
+Thomas Heywood	1586-1616	15	15	6	6.0	2485	2.41
+John Lyly	1586-1606	14	14	3	3.0	1552	1.93
+Thomas Kyd	1586-1594	4	4	1	1.0	589	1.70
+William Shakespeare	1586-1616	5	5	4	4.0	2485	1.61
+George Peele	1586-1596	1	1	1	1.0	757	1.32
+Henry Porter	1586-1599	7	7	1	1.0	946	1.06
+Christopher Marlowe	1586-1593	0	0	0	0.0	522	0.00
+Richard Tarlton	1586-1588	0	0	0	0.0	150	0.00
+
+Shakespeare: R = 1.61, rank 13 of 17.
+P1 fails. P2 fails (4 texts coded yes).
+Shakespeare ranks 9 to 16: #7 stays moderate.
