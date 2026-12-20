@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 71
+Sequence: 3
+Date: 2026-12-20T23:59:29Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: say that the Folio's Stratford and Avon most naturally, not certainly, place the author (review 2026-12-20, A8)
+Result: sha256:761cfda02749f7e7d99c3881e5d929cac25ab51c0e8a081b2b6d6a17c34a28cb
+
+--- a/arguments/071.txt
++++ b/arguments/071.txt
+@@ -11,4 +11,4 @@
+ 
+ == Refutation ==
+ 
+-The new star of 1604 was first seen in October 1604, more than three months after Oxford's death on 24 June, and it stayed visible to the naked eye until early 1606 [kepler1606]. Nothing connected it with Oxford at the time, and Jonson's poem says nothing of a new star. Its comparison of the dead poet with a constellation is the classical figure of stellification, as when Ovid's Julius Caesar is turned into a star at the end of the _Metamorphoses_, and it was common in elegies. Jonson used it for a writer he named, in a book whose author it places at Stratford (#25).
++The new star of 1604 was first seen in October 1604, more than three months after Oxford's death on 24 June, and it stayed visible to the naked eye until early 1606 [kepler1606]. Nothing connected it with Oxford at the time, and Jonson's poem says nothing of a new star. Its comparison of the dead poet with a constellation is the classical figure of stellification, as when Ovid's Julius Caesar is turned into a star at the end of the _Metamorphoses_, and it was common in elegies. Jonson used it for a writer he named, in a book that on its most natural reading places its author at Stratford (#25).
