@@ -1,0 +1,80 @@
+Study: terence
+Title: When a writer was called a Terence, did it hint that others wrote his plays?
+Status: registered
+Registered: 2026-12-20
+Arguments: 57
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+
+This study was registered, and committed to the repository, before the corpus was searched for Terence. The corpus has been searched before, for earlier studies, and some passages may have been seen then. The analyst knows, from general reading:
+
+- John Davies of Hereford's epigram "To our English Terence, Mr. Will. Shake-speare" (_The Scourge of Folly_, 1610);
+- the charge, answered in the prologues to Terence's _Heauton Timorumenos_ and _Adelphoe_, that noble friends helped him write, and the story in Suetonius's life of Terence that Scipio and Laelius were those friends;
+- that Roger Ascham's _The Scholemaster_ (1570) and Montaigne's _Essays_ (in Florio's English, 1603) tell the story;
+- that Terence was a school author, read and acted in grammar schools.
+
+The analyst does not know how often English writers compared a modern writer with Terence, or whether any such comparison recalls the story. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Oxfordians argue that when Davies called Shakespeare "our English Terence" he hinted that Shakespeare, like Terence, was the public face of noblemen's plays (#57). The argument needs two things to be true: that the story of Scipio and Laelius was known, and that calling a writer a Terence called it to mind.
+
+We ask how English writers of 1570–1650, other than Davies, used Terence when they praised or described a modern writer, and whether any of them, in doing so, recalled the story that others wrote Terence's plays.
+
+== Prediction ==
+
+- P1. At least five modern writers, other than Shakespeare, are compared with Terence in the passages read.
+- P2. None of those comparisons refers to the story that Terence was helped by others or put his name to their work.
+- P3. The story is told, or referred to, in at least one text of 1570–1650.
+
+P1 and P2 are expected, and support the refutation. P3 is also expected, and supports the argument's premise: it is included so that the study can show the story was known, if it was. If P1 or P2 fails, the argument gains.
+
+== Interpretation ==
+
+Write _M_ for the number of distinct modern writers, other than Shakespeare, compared with Terence in the passages read, and _X_ for the number of passages comparing a modern writer with Terence that also refer to the story. The strength of #57 is then set by this table, which covers every result:
+
+- _X_ of 1 or more: there is a precedent for the hint, in another writer's use of the comparison. #57 is raised to _moderate_.
+- _X_ of 0 and _M_ of 5 or more: the comparison was a common compliment, and was not used to recall the story. #57 is lowered to _negligible_.
+- _X_ of 0 and _M_ less than 5: the comparison was too rare to show how it was understood. #57 stays _weak_.
+
+Whatever the outcome, #57 will be revised to report the result. A precedent would not show that Davies meant the hint, only that the comparison could carry it. Its absence would not show that Davies did not mean it, only that nothing in the way the comparison was used suggests he did. P3 is reported but does not change the rating, since the refutation already allows that the story was told.
+
+== Method ==
+
+Texts. The texts searched are those in EEBO-TCP Phase I whose source date is 1570–1650.
+
+Words are normalised as in the Promus study: lower case, u for v, i for j and y, letters only, a final e dropped, and words split at spaces and hyphens. Letters outside a–z, such as æ, are dropped, so that "Lælius" becomes "llius".
+
+A Terence word is one of: _terenc_, _terens_, _terences_, _terentius_, _terenti_, _terentii_, _terentio_, _terentium_. That is, "Terence", "Terens", "Terence's" and the Latin cases of Terentius. A Terence word next to a word for Varro (_uarro_, _uarron_, _uarronis_, _uarroni_, _uarronem_) is not Terence the dramatist, and is dropped by the script.
+
+Three searches are made. Each match is recorded with forty words of context either side.
+
+- S1, comparisons: a Terence word with, within two words before or after it, one of _a_, _an_, _another_, _second_, _our_, _english_, _british_, _brittish_, _new_, _alter_, _alterum_, _noster_, _nostrum_, _nostri_, _anglus_, _anglicus_, _anglum_, _britannus_, _nouus_, _nouum_; or a Terence word followed directly by _of_. This is meant to find "an English Terence", "a second Terence", "our Terence", "the Terence of our age", "alter Terentius" and the like.
+- S2, the story: a Terence word within fifty words of a word beginning _scipio_, _laeli_, _leli_ or _lli_ (Scipio, Laelius, Lelius, Lælius). Overlapping matches are one match.
+- S3, all mentions: every Terence word. Overlapping S3 matches are not merged.
+
+Reading. The matches of each search are put in a random order, drawn with seed 1610.
+
+- S1: if there are 600 matches or fewer, all are read; otherwise the first 600 in the order.
+- S2: if there are 400 matches or fewer, all are read; otherwise the first 400.
+- S3: the first 200 in the order are read, as a check on what S1 and S2 miss.
+
+Each match read is coded on two questions:
+
+- _Comparison_: is a writer active after 1400 called a Terence, or compared with, set equal to, or set above Terence, as a writer? If so, the writer is recorded. Davies's epigram on Shakespeare, if found, is coded but not counted. A comparison of a modern writer's style with Terence's ("as pure as Terence") counts; a citation of Terence by a modern writer does not.
+- _Story_: does the passage refer to the charge or story that others, Scipio, Laelius or any other, wrote Terence's plays or helped him write them? If so, its use is recorded: _accusation_ (Terence, or someone, put his name to others' work), _help_ (friends helped or polished, told without blame), _denial_ (the story is told to be rejected), or _other_.
+
+Measures:
+
+- _M_, the primary measure: distinct modern writers other than Shakespeare compared with Terence in the passages read, in any search.
+- _X_: the passages coded _comparison_ and _story_ both, other than Davies's.
+- The passages coded _story_, by use and by decade, and the texts that tell it.
+- The number of all S3 matches, by decade, for scale.
+
+The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every match read is published with its code and context. The searches find only the forms listed. A comparison in other words ("another Plautus", "our English Menander") is missed, and so is a telling of the story that names neither Scipio nor Laelius and falls outside the S3 sample. Phase I holds only part of what was printed. These limitations make _M_ lower than a full count, which works against P1; and they may miss passages that would make _X_ greater than 0, which works against P2. The analyst cannot be blind to the texts' authors or dates, which are part of what is read.
+
+Steps, each committed before the next: this registration; the search and sampling scripts; the matches and the orders; the codes; the summary and the report.
+
+== Files ==
+
+- STUDY.txt: this registration.
