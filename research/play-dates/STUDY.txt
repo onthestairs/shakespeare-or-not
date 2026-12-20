@@ -79,3 +79,4 @@ Limits. The model learns how the drama's language changed over the years among t
 - dates.tsv: the training plays' dates, fixed before counting.
 - shakespeare.tsv: Shakespeare's plays' conventional dates, groups, documented upper bounds and good quartos.
 - features.tsv: the features and their spellings.
+- model.janet: counts the features, runs the control, and dates Shakespeare's plays, in three committed steps.
