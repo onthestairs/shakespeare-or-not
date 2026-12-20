@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 7
+Sequence: 4
+Date: 2026-12-20T18:14:12Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: kept at moderate by the paper-trail study
+Result: sha256:14b3f044c3cb591cfe81b7355f1492dbd33da3b75c35c33c6374491c4d285cb4
+
+--- a/arguments/007.txt
++++ b/arguments/007.txt
+@@ -14,3 +14,5 @@
+ The result depends on how the categories are defined. Price excludes title pages, the Stationers' Register, and the many printed allusions that name Shakespeare as a writer. These are exactly the kinds of evidence by which the careers of most of her other writers are known [shapiro2010; edmondson2013].
+ 
+ Records from Shakespeare's lifetime that name him as a writer include Francis Meres's _Palladis Tamia_ (1598), which lists twelve of his plays and mentions his "sugred Sonnets among his private friends". The Revels Accounts for 1604–05 record court performances of plays by "Shaxberd". Thomas Heywood's _Apology for Actors_ (1612) reports that the author of poems misattributed to him was "much offended" with the printer Jaggard [heywood1612]. Sir George Buc, Master of the Revels, annotated a copy of _George a Greene_ with information obtained from "W. Sh." about its authorship [chambers1930, vol. 2; edmondson2013].
++
++This register's own study (research/paper-trail) tested the comparison on the refutation's own ground: printed books of each playwright's lifetime, by other people, that name him as a writer. Against sixteen other professional playwrights named by Meres, searched in EEBO-TCP Phase I for 1586–1616, Shakespeare ranked thirteenth, named as a writer in four texts (England's Parnassus, England's Helicon, Camden's Remaines and Freeman's epigram "To Master W: Shakespeare"), against sixteen for Jonson and fifteen for Chapman. The search missed tributes it should have found, among them Weever's "Honie-tong'd Shakespeare" (1599), Barnfield's "hony-flowing Vaine" (1605) and Webster's "M. Shake-speare" (1612); with them he would stand seventh. But the same faults bear on every playwright, and the registered result stands. Shakespeare was named as a writer in print in his lifetime, by strangers as well as friends; on this search, less often than most of his fellows.
