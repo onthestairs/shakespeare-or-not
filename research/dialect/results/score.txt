@@ -1,0 +1,15 @@
+203 plays by 30 dramatists; Midlands group Marston, Davenant, Nabbes, Cartwright, Randolph; other group of 19.
+
+W1: Midlands median 2.500, other median 2.128; difference 0.372, exact p = 0.3706 (42504 subsets).
+W1: Shakespeare's median 3.086, rank 11 of 30.
+
+W2: Midlands median 0.784, other median 0.770; difference 0.014, exact p = 0.4288 (42504 subsets).
+W2: Shakespeare's median 1.186, rank 10 of 30.
+
+W3: Midlands median 2.081, other median 1.433; difference 0.648, exact p = 0.1652 (42504 subsets).
+W3: Shakespeare's median 2.058, rank 13 of 30.
+
+Precision: 54 of 200 sampled matches are the dialect word in Northall's sense, 27.0% (95% CI 21.3% to 33.5%).
+
+P1 fails. P2 holds.
+P1 fails: the words do not separate the dramatists from the Midlands. #63 stays weak.
