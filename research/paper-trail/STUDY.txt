@@ -1,10 +1,12 @@
 Study: paper-trail
 Title: Was Shakespeare named as a writer in print, in his lifetime, less than other playwrights?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 7
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Texts naming each playwright as a writer in his lifetime, per 1,000 texts of the same years, 1586–1616
 
 This study was registered, and committed to the repository, before the corpus was searched for it. The corpus has been searched before, for earlier studies, some of them for the same surnames, and some passages may have been seen then. The analyst knows, from general reading, that printed books of Shakespeare's lifetime name him as a writer, among them Willobie his Avisa (1594), William Covell's Polimanteia (1595), Francis Meres's Palladis Tamia (1598), Richard Barnfield's Poems in Divers Humors (1598), John Weever's Epigrammes (1599), England's Parnassus (1600), William Camden's Remaines (1605), John Davies's The Scourge of Folly (1610) and Thomas Heywood's An Apology for Actors (1612). The analyst does not know how often the other playwrights below are named in this way, or how Shakespeare compares with them. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
 
@@ -65,6 +67,75 @@ The codes are a language model's, Claude Opus 5.5. This is a limitation, and is 
 
 Steps, each committed before the next: this registration; the search and sampling scripts; the candidates and the orders; the codes; the summary and the report.
 
+== Result ==
+
+Phase I has 2,485 texts dated 1586–1616. The search found 1,216 candidates in them. Fifteen of the seventeen playwrights had at least one; Marlowe and Tarlton had none. Only Daniel had more than 40 texts with candidates (160), so his were sampled; every other playwright's texts were all read. In all, 221 texts were read and coded. Every candidate is in candidates.tsv, the texts read are in read.tsv, and every code, with a note on each _yes_, is in codes.tsv. results/summary.txt gives the measures.
+
+The ranking by _R_, texts naming the playwright as a writer per 1,000 texts of his window:
+
+- Daniel 14.5 (estimated: 9 of 40 texts sampled, of 160)
+- Greene 8.7
+- Jonson 6.4
+- Chapman 6.0
+- Nashe 5.8
+- Drayton 5.2
+- Munday 2.8
+- Lodge, Dekker and Heywood 2.4
+- Lyly 1.9
+- Kyd 1.7
+- Shakespeare 1.6
+- Peele 1.3
+- Porter 1.1
+- Marlowe and Tarlton 0
+
+What was found. Most _yes_ texts name a playwright by signing his poem or translation, or by printing his name with a work: commendatory verses in other men's books, the signed extracts of England's Parnassus and England's Helicon (1600), and translations catalogued under their ancient authors. Fewer praise or discuss his writing: Webbe on Lyly and Munday (1586), Nashe and Harvey on Greene and on each other, Barnfield on Daniel and Drayton (1605), Webster's preface to The White Devil (1612) on Chapman, Jonson, Dekker and Heywood. Most _no_ texts name someone else of the same surname (the prophet Daniel, Sir Thomas Lodge the Lord Mayor, John Heywood the epigrammatist, Francis Johnson the Brownist) or use it as a word (Monday, lilies, kids, porters).
+
+For Shakespeare, five texts had candidates and four name him as a writer: England's Parnassus, England's Helicon, Camden's Remaines (1605), and Thomas Freeman's epigram "To Master W: Shakespeare" (1614). The fifth, Jonson's Workes (1616), names him among the "principall Comoedians", as an actor.
+
+Shakespeare ranks 13th of 17.
+
+Predictions:
+
+- P1 fails: Shakespeare ranks 13th, not in the top eight.
+- P2 fails: four texts are coded _yes_ for Shakespeare, not ten.
+
+== Interpretation ==
+
+Shakespeare ranks 13th. Under the table fixed in advance, #7 stays _moderate_.
+
+The result is that, by this search, Shakespeare was named as a writer in print in his lifetime less often than most of the playwrights on the roster, though not least: Peele, Porter, Marlowe and Tarlton rank below him, and Kyd and Lyly only just above. It does not show that he alone lacked a printed record. But it does not bear out the refutation's claim either, on the evidence the refutation points to.
+
+The search itself undercounts him, in ways the analyst knew of in general and did not foresee in particular. Four printed tributes the analyst named in the registration were not found:
+
+- Webster's preface to The White Devil (1612), which was read for Chapman, Jonson, Dekker and Heywood, names "M. Shake-speare" in the same sentence. Words are split at hyphens, so "Shake-speare" is two words, and neither is a surname spelling.
+- Weever's Epigram 22, "Ad Gulielmum Shakespeare" (1599), read for Daniel and Jonson. Gulielmum is not among the registered forenames, and "thy Muse", six words from "Shakespear", is not a writing word as the search applies it (see Departures).
+- Barnfield's "And Shakespeare, thou, whose hony-flowing Vaine" (Lady Pecunia, 1605), read for Daniel and Drayton: no writing word falls within ten words.
+- Meres's Palladis Tamia (1598) is not in Phase I in the window; the 1634 issue is.
+
+With the first three, Shakespeare's _T_ would be 7 and his _R_ 2.8, level with Munday in seventh place. But the same faults bear on every playwright: "Muse", "rime" and "stage" are missed for all of them, and other hyphenated or Latin-named tributes to them may have been missed in the same way. The analyst found the misses for Shakespeare because he knew where to look, and did not look for the others. These counts are not scored, and the registered result stands.
+
+Two other features of the measure work against Shakespeare. His window starts in 1586, seven years before his first printed work, while Greene, Lodge and Munday were already in print by then. And a rare surname gives few false candidates but also no sampling: his four texts are a count, while Daniel's 36 is an estimate from a sample in which nine of forty texts were about him and thirty-one about the prophet.
+
+What the study shows, then, is narrower than either side's claim. Shakespeare was named as a writer in a handful of printed books of his lifetime, by strangers (Camden, Freeman) as well as anthologists. On this search, the handful is smaller than most of his fellows'. The refutation's further claim, that the printed record puts him with most of his contemporaries, would need a better search to support it.
+
+== Departures and decisions after registration ==
+
+- Writing words. Words are normalised before matching, and normalisation drops a final e, so "muse", "rime" and "stage" become _mus_, _rim_ and _stag_ and never begin with the registered _muse_, _rime_ or _stage_. The plurals ("muses", "rimes", "stages") do match. This was not noticed until the result was in. The script applies the registered list as written, and the result is reported as it stands; the fault applies to every playwright.
+- Possessives. A surname spelling with s or es added ("Shakespeares", "Greenes") counts as the surname, as in the elegies study. The registration did not say so.
+- Window ends. A text dated in the year of a playwright's death is in his window, as the registration says, though some were printed after he died.
+- Codes. Texts signed by the playwright, or naming him on a title page, in a book catalogued under another author were coded _yes_, as "signs a poem or other piece of writing with his name". Lodge's verse epistle "To Master Michael Drayton" (1595) was coded _no_, since it is addressed to him but does not speak of his writing. Weever's epigram to Henry Porter (1599), which praises "the summe of Art and Wit" and his "siluer bell", was coded _yes_. Nashe's warning that Munday might "lay open" Martin's cards "to the stage" (1589) was coded _no_. Verses signed "Ioannes Chapman" in Coryate's Odcombian Banquet (1611) were coded _no_, as by another Chapman. Chettle's statement that Kind-Harts Dreame was "all Greenes, not mine nor Maister Nashes" (1593) was coded _no_ for Nashe, as a denial.
+- Misses. The four tributes to Shakespeare that the search missed were found while reading other playwrights' candidates and by looking for those the registration named. They are reported under Interpretation and not counted.
+- Testing the scripts. Before the scripts were committed, they were run on a made-up text, not on the corpus.
+- Order of commits. summarise.janet was written after the codes were committed, and committed with the summary.
+
+== Data ==
+
+chart.csv, written by summarise.janet, gives _R_ for each playwright, highest first.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
+- extract.janet: searches the corpus and writes candidates.tsv, with forty words of context either side, and years.tsv, the texts in each year.
+- sample.janet: writes read.tsv, the candidates read, with the seeded order of their texts.
+- codes.tsv: the code on every text read, with a note on each _yes_ and on doubtful _no_ codes.
+- summarise.janet: computes the measures and writes results/summary.txt and chart.csv.
