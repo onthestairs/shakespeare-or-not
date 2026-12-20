@@ -2,7 +2,7 @@ Argument: 57
 Title: John Davies called Shakespeare "our English Terence", and Terence was said to be a front for noblemen
 Category: Contemporary Testimony
 Status: standing
-Strength: weak
+Strength: negligible
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 26, 46, 51
 Advanced-By: nir2023b, nir2023c, ogburn1984
@@ -14,3 +14,5 @@ In _The Scourge of Folly_ (1610), John Davies of Hereford addressed an epigram "
 Terence was the model of comedy in every Elizabethan grammar school, read and acted by schoolboys, so "our English Terence" is a natural compliment to a writer of comedies (#12).
 
 The epigram itself is addressed to an actor. It begins "Some say (good Will) which I, in sport, do sing, / Had'st thou not plaid some Kingly parts in sport, / Thou hadst bin a companion for a King" [chambers1930, vol. 2]. Davies's "English Terence" is the player who acted kings on the stage, and he is praised for his "raigning Wit". If Davies meant that the player was only a front, the joke is concealed so well that it cannot be told from a straightforward tribute to a player who was also a writer, which is how the epigram has normally been read.
+
+This register's own study (research/terence) searched the books of 1570–1650 in EEBO-TCP Phase I for Terence. The story of Scipio and Laelius was well known: Ascham, Sidney, Montaigne, Davenant and others tell it, always to the credit of the nobles or of poetry. But in the four passages found that compare a modern writer with Terence, naming eleven writers in all, none recalls it. Meres sets English translators beside Terence for their translations; a commendatory poet of 1646 prefers his author to Terence. The nearest to the Oxfordian reading is Thomas Thorpe's dedication of 1610, which makes the Earl of Pembroke a Scipio and his translator "your poore Pacuuius, Terence, or Ennius, (or what you list, so he be yours)": a poet belonging to a patron, not a patron writing under a poet's name. Contemporary usage gives no support to the hidden meaning.
