@@ -1,0 +1,87 @@
+Study: dialect
+Title: Do Shakespeare's plays use the words of Warwickshire, and does a dramatist's use of them show where he grew up?
+Status: registered
+Registered: 2026-12-20
+Arguments: 63
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+
+This study will be registered, and committed to the repository, before any play is searched for a dialect word.
+
+What the analyst already knows. The analyst knows the claims set out in #63: that Stratfordian biographers have named dialect words in the plays (David Kathman's "ballow", "batlet" and "honey-stalks"), and that Rosalind Barber found most such words in print by writers with no tie to Warwickshire. From the legal-vocabulary study the analyst knows that Shakespeare's plays use a long list of uncommon terms less often than most of his contemporaries' do, and from general knowledge that his vocabulary is large. To plan the extraction, the analyst has read the preface of the word-list described below and sampled its text, and has counted, over the whole glossary, how often it names Shakespeare or one of his works (about 150 times). The analyst has not searched any play for any word of the list. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such.
+
+== Question ==
+
+#63 argues that the plays contain no Warwickshire dialect, and so show no sign of their author's supposed upbringing. The refutation answers that a writer for the London stage wrote the literary language of London, whatever county he came from, so that the absence of dialect would be expected of any author. Both sides assume something that can be tested: that a dramatist's upbringing would show, if at all, in his use of the words of his county.
+
+We ask:
+
+- whether the dramatists of 1580–1642 who were born or brought up in Warwickshire or the counties around it use the dialect words of Warwickshire more often than the other dramatists, so that such words can show where a writer grew up at all;
+- how often Shakespeare's plays use them, against both groups.
+
+The words are taken from a list made without reference to the plays: a glossary of the dialect as it was spoken in Warwickshire in the nineteenth century.
+
+== Prediction ==
+
+- P1 (control). The median W1 rate (below) of the five dramatists of the Midlands group is higher than the median of the other group's, and an exact test over the dramatists of both groups gives p ≤ 0.05.
+- P2. Shakespeare's W1 rate is higher than the median of the other group.
+
+P2 is the analyst's expectation, from Barber's finding that the words claimed as Shakespeare's Warwickshire words were in general use, and from the size of his vocabulary, which the measure is built to allow for but may not wholly. The interpretation does not depend on it.
+
+== Interpretation ==
+
+The strength of #63, now _weak_, is set by this table, which covers every result:
+
+- P1 fails: the words of the list do not separate the dramatists from the Midlands from the rest, so their absence or presence cannot show where any writer grew up. #63 stays _weak_, and its refutation reports the result.
+- P1 holds, and Shakespeare's W1 rate is at or above the median of the Midlands group: the plays use the words of Warwickshire as much as the dramatists who grew up near it. The argument's premise fails, and #63 is lowered to _negligible_.
+- P1 holds, and Shakespeare's rate is below the Midlands median but above the median of the other group: the plays use the words more than most, but less than the Midlands dramatists. #63 stays _weak_, and its refutation reports his place.
+- P1 holds, and Shakespeare's rate is at or below the median of the other group: the measure detects a Midlands upbringing, and does not find one in the plays. The premise is supported, and #63 is raised to _moderate_. Its refutation must then rest on other grounds, and will say that our test supports the premise.
+
+A result in the last row would not show that the author was not from Warwickshire, since a writer may avoid the words of his county; a result in the second would not show that he was.
+
+== Method ==
+
+The word-list. G. F. Northall, _A Warwickshire Word-Book, comprising obsolescent and dialect words, colloquialisms, etc._ (English Dialect Society, 1896). Northall says in his preface that he had heard all but about twelve of its words spoken. The text used is the OCR text of the Google scan on the Internet Archive (identifier awarwickshirewo00nortgoog, file awarwickshirewo00nortgoog_djvu.txt), committed as northall.txt with its checksum. Its glossary runs from the entry "A" to the Appendix.
+
+Entries. A script, entries.janet, splits the glossary into entries mechanically: a new entry starts at each line that begins with a capitalised word, of up to four words, followed by a comma, a bracketed pronunciation or a bracketed number; running heads are skipped. For each entry it records the headword as read by the OCR, the text of the entry, and three flags:
+
+- var: the entry contains "Var. pron." (a spelling of the local pronunciation of a standard word, such as "hondy" for "hand");
+- shakespeare: the entry names Shakespeare or one of his works, matched by a pattern for the names and titles and their common abbreviations, as written in entries.janet before it is run;
+- common: the entry describes the word as "Common", or as used in "England" or "and elsewhere", so that Northall did not think it local.
+
+Headwords. The OCR misreads many headwords ("Ftod" for "Fend"). Before any play is searched, the analyst reads the list of entries, with each entry's first line, and writes headwords.tsv: for each entry, the headword as Northall printed it, corrected from the OCR by its place in the alphabetical order, its definition and, where needed, the page image of the scan; or a mark that the line is not the start of an entry (a quotation or a place name that the rule took for one). The analyst does not judge which words are dialect.
+
+The list. A word enters the list if its entry is not flagged var or shakespeare, and its headword is a single word or a hyphenated compound (not a phrase of separate words, a prefix or a suffix). The flags are taken as the script sets them, without correction: the shakespeare flag may also catch entries that only mention a word like "lear", which removes them, and may miss a citation the OCR has garbled, which is a limit.
+
+Forms. For each word, words.janet writes its forms in the spelling of the prepared texts (lower case, "u" for "v", "i" for "j") by fixed rules: the headword; with a final "e" added or removed; with a final "y" as "ie"; and each of these with the endings "s", "es", "ed", "d", "'d" and "ing" (dropping a final "e" before "ing" and "ed"). A hyphenated headword has two forms for each, closed up and as two words, since the texts split words at hyphens. A form found under two words is given to the first.
+
+Rarity. The reference corpus is that of the legal-vocabulary study, the 5,773 Phase I texts of 1580–1642 that are not plays (research/legal-vocabulary/reference.tsv). A word's df is the number of reference texts in which any of its forms occurs. A word is kept if its df is at most 1% of the reference texts (57 or fewer); a word in common printed use is not a dialect word that a reader would notice, and counting it would measure something else. Words found in no reference text are kept. The forms and their df are computed, and the list committed as words.tsv, before any play is searched.
+
+Plays. The 203 plays of the stylometry study's main set, by 30 dramatists, in the texts prepared by the legal-vocabulary study (spoken words only, with that study's spelling rules). Shakespeare's 27 plays are those of the 1623 Folio. The plays are given new random codes (seed 1582), and the counting script reads them by these codes only.
+
+Measures. A word of a play is rare if its form occurs in at most 1% of the reference texts. For each play:
+
+- W1, the primary measure: the number of matches of the list's forms per 1,000 rare words. A play's matches are themselves rare words, so W1 is the share of the play's rare vocabulary that is the vocabulary of Warwickshire; it allows for a dramatist whose large vocabulary would give more of any rare words. A form of two words is matched as one and counted as one rare word.
+- W2, a check: the number of matches per 10,000 words.
+- W3, a check: W1 counting only the words whose entries are not flagged common.
+
+For each dramatist, the median of his plays' rates.
+
+Groups. birthplaces.tsv, committed with this registration, gives each dramatist's place of birth or upbringing as recorded in the reference works known to the analyst. The Midlands group is the five dramatists born or brought up in Warwickshire or a county bordering it: Marston (born in Oxfordshire, brought up in Coventry), Nabbes (Worcestershire), Randolph (Northamptonshire), Davenant (Oxford) and Cartwright (Gloucestershire). The other group is the 19 dramatists born elsewhere. Brome, W. Rowley, Carlell, Wilson and Davenport, whose birthplaces are unknown, are in neither group, though they are counted among the 30. Shakespeare is in neither.
+
+The exact test. The statistic is the median of the Midlands group's medians minus the median of the other group's. Every way of choosing five of the 24 dramatists of both groups as the Midlands group (42,504 ways) is computed, and p is the share in which the statistic is at least as large as observed.
+
+Shakespeare's place. His W1 median is compared with the two group medians, and his rank among the 30 dramatists is reported, 1 being the highest; ties are broken in favour of the argument, that is, against him. The same is reported for W2 and W3, which do not enter the table.
+
+Precision. A random sample of 200 matches (seed 1582), drawn from all the plays' matches, is read by code in its context of twenty words either side, with the first line of Northall's entry, before the key is read. Each is marked as the dialect word in Northall's sense, or not (another word of the same spelling, a name, or a different sense). The share is reported, with a 95% Wilson interval. It is not used to adjust the rates.
+
+Blinding. The scripts that code and count use only the codes. The key is read only by the scoring script, after the counts and the precision sample, read, have been committed.
+
+Steps, each committed before the next: this registration, with birthplaces.tsv; northall.txt and entries.janet; entries.tsv; headwords.tsv; words.janet and words.tsv; the scripts that code, count and score; the codes, counts and precision sample; the reading of the sample; the scores; the report.
+
+Limits. The list records the speech of rural Warwickshire about 1890, three centuries after the plays. Some words of 1600 had died out by then, and some of Northall's were newer; and many were shared with the neighbouring counties, so the measure is of the West Midlands more than of Warwickshire. Northall knew Shakespeare's works, and may have included words because Shakespeare used them; entries citing Shakespeare are removed, but an uncited influence cannot be. That would favour finding the words in the plays, against the argument. Dramatists gave rustic and dialect speech to their clowns, in forms that may owe more to stage convention than to their own upbringing. The Midlands group is small, and some of its members were schooled in London. The OCR loses some headwords, and the rules for forms miss some spellings; these losses should fall on all dramatists alike. A failure of P1 would mean that this list and these measures do not show where a writer grew up, not that nothing could.
+
+== Files ==
+
+- STUDY.txt: this registration.
+- birthplaces.tsv: the dramatists' places of birth or upbringing, and the two groups, fixed before counting.
