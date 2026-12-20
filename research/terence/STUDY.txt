@@ -1,10 +1,12 @@
 Study: terence
 Title: When a writer was called a Terence, did it hint that others wrote his plays?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 57
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Mentions of Terence in books of 1570–1650, by decade
 
 This study was registered, and committed to the repository, before the corpus was searched for Terence. The corpus has been searched before, for earlier studies, and some passages may have been seen then. The analyst knows, from general reading:
 
@@ -75,6 +77,78 @@ The codes are a language model's, Claude Opus 5.5. This is a limitation, and is 
 
 Steps, each committed before the next: this registration; the search and sampling scripts; the matches and the orders; the codes; the summary and the report.
 
+== Result ==
+
+The search read the 9,253 texts of Phase I dated 1570–1650. It found 58 S1 matches, 39 S2 and 996 S3. All the S1 and S2 matches were read, and the first 200 S3 matches in the seeded order: 297 in all. Every match is in s1.tsv, s2.tsv and s3.tsv, with its context, and every code is in codes.tsv. results/summary.txt gives the measures.
+
+What the matches are. Most mentions of Terence are quotations: a line of his cited as a proverb ("Obsequium amicos, veritas odium parit"), an example in a dictionary or grammar, or a character (Thraso, Gnatho, Davus) named as a type. Many more are other Romans called Terentius, in Livy, Plutarch and Ammianus, and the captain Terentius of Theodoret's church history, much told in sermons. S1 caught none of the comparisons it was meant to find: its markers ("a", "our" and the rest) mostly fell beside ordinary mentions, such as Ascham's "our Terence", the school author.
+
+The comparisons. Four passages compare a modern writer with Terence, naming eleven writers:
+
+- Francis Meres, _Palladis Tamia_ (here the issue of 1634): "As Terence for his translations out of Apollodorus and Menander, and Aquilius ..., and Doctor Iohnson for his Frogge-fight out of Homer, and Watson for his Antigone out of Sophocles, haue got good commendations: so these versifiers for their learned translations are of good note among vs, Phaer ..., Golding ..., Harington ..., Barnabe Googe ..., Turberuile ..., and Chapman for his inchoate Homer." Eight writers: Christopher Johnson, Thomas Watson, Thomas Phaer, Arthur Golding, John Harington, Barnabe Googe, George Turberville and George Chapman.
+- Thomas Thorpe's dedication of John Healey's translation of Augustine's _City of God_ (1610) to the Earl of Pembroke. The translator, whose "legacie" Thorpe delivers, is the patron's "poore Pacuuius, Terence, or Ennius, (or what you list, so he be yours)", and the patron is Scipio.
+- A commendatory poem in Henry Burkhead's _Cola's Furie_ (1646): "What? though of Terence, Seneca, we heare And other moderne Scenicks in our sphere, You I preferre." It goes on to Jonson and "ne're enough prays'd Shakespeare".
+- The dedication of Adrian Le Roy's lute book in English (1574), which likens the dedicator's friendship with the author to that "Poetri wrought betweene Lelius, and Terence". This one is borderline.
+
+_M_ is therefore 11. None of the four refers to the story that others wrote Terence's plays, so _X_ is 0.
+
+The story. Seven texts tell or allude to it:
+
+- Roger Ascham, _The Scholemaster_ (1570): "some Comedies bearyng Terence name, were written by worthy Scipio, and wise Lilius, and namely Heauton: and Adelphi. And therefore as oft as I reade those Comedies, so oft doth sound in myne eare, the pure fine talke of Rome".
+- Tasso, _The Householders Philosophie_ (1588): Terence was "so familiar with Lelius and Scipio, as it is thought there is somewhat of theyr dooings in his works".
+- Philip Sidney, _An Apologie for Poetrie_ (1595): Laelius was "him selfe a Poet: so as part of Heautontimorumenon in Terence, was supposed to be made by him".
+- Vives's commentary on Augustine (1610): "many thinke that they helped him in writing of his commedies, which he himselfe glanceth at in his prologue".
+- Montaigne, in Florio's English (here the edition of 1613): Scipio and Laelius would never "have resigned the honor of their Comedies ... vnto an Affrican servant", and "Terence himselfe doth avouch it".
+- Balzac's letters (1639): "the Character of Scipio and Laelius, which the Roman Nation observe to be in it".
+- Davenant's preface to _Gondibert_ (1650): Scipio and Laelius "were openly proud when the Romans believ'd they assisted Terence in his Comedies".
+
+Two of the seven, Ascham and Montaigne, say that plays under Terence's name were written by the nobles. The other five speak of help. All seven tell it to the honour of the nobles, or of poetry, or of the plays' Latin; none uses it to accuse a living writer.
+
+figure: funnel | From all the mentions of Terence found to the comparisons that recall the story. Four passages compare a modern writer with Terence, and none recalls it. Drawn after the result.
+
+The mentions of Terence by decade are in chart.csv, and plotted under Data.
+
+Predictions:
+
+- P1 holds: _M_ is 11.
+- P2 holds: _X_ is 0.
+- P3 holds: the story is told in seven texts, from Ascham in 1570 to Davenant in 1650.
+
+== Interpretation ==
+
+_X_ is 0 and _M_ is 11. Under the table fixed in advance, #57 is lowered to _negligible_.
+
+The decision rests on Meres, who supplies eight of the eleven writers. His sentence sets a list of English translators against a list of ancient ones, Terence among them, and does not compare any one of them with Terence alone. Coding it a comparison follows the wording of the method ("compared with, set equal to ... Terence"), but it is lenient. Without it, _M_ would be 3, and #57 would stay at _weak_.
+
+The study answers both halves of the argument. The first half holds: the story of Scipio and Laelius was well known in English books, told by Ascham, Sidney and Montaigne among others, and an educated reader of 1610 could have thought of it. The second half fails: when writers compared a modern writer with Terence, they did not recall it. Burkhead's poet is preferred to Terence for his plays; Meres's translators share Terence's credit for translating; Le Roy's friend is Terence to his Laelius out of friendship.
+
+The nearest case to the Oxfordian reading is Thorpe's, printed the same year as Davies's epigram, by the publisher of _Shake-speares Sonnets_. Thorpe casts his writer as Terence and the earl as Scipio. But what he means is plain: the patron has "his poore Pacuuius, Terence, or Ennius, (or what you list, so he be yours)". Pacuvius and Ennius are offered as equal choices, and neither was ever said to be a front. The Scipio of the dedication is a patron of poets, not their ghost-writer. It shows how a writer of 1610 could put the comparison to use: to say that a poet belonged to a great patron, not that the patron wrote his works.
+
+None of this shows what Davies meant. It shows that nothing in the way others used the comparison suggests that he meant the hint, and that the plain reading, a compliment to a writer of comedies, is the one his contemporaries' usage supports.
+
+== Departures and decisions after registration ==
+
+- _Meres._ The forty words of context end in Meres's list, at "Doctor Iohnson for his Frogge". The rest of the sentence, naming Watson and the six English translators, was read in the source text (A07448) after the matches were committed. The rule did not say how to treat a comparison of one list with another. It was coded a comparison for every writer named, as discussed under Interpretation.
+- _Dedications._ Thorpe's dedication was identified as his from the signature "Th. Th." beyond the context; the author of _Cola's Furie_ is from the text's header. Neither changes a code.
+- _Passages found twice._ Three passages that tell the story were found by both S2 and S3 (Tasso, Montaigne and Balzac). They are coded twice in codes.tsv and counted once, by text, in summarise.janet. No text tells the story twice.
+- _Le Roy._ Coding the friendship of Laelius and Terence as a comparison is lenient; it does not change the outcome.
+- _Reading the story._ Allusions that the nobles' style or character is in Terence's plays (Balzac) were coded as the story, _help_. Mentions of their friendship with Terence alone, or of Scipio as his patron, were not.
+- _Davies._ Davies's epigram is not in Phase I, so it was not found.
+- _Editions._ Meres and Montaigne were read in the later editions (1634 and 1613) that are in the date range of Phase I.
+- _Order of commits._ summarise.janet was written after the codes were committed, and committed with the summary.
+- _Chart._ The last bar of the chart is the year 1650 alone, the end of the range searched.
+- _Figures._ The funnel figure was added after the result; figures.janet writes its data.
+
+== Data ==
+
+chart.csv, written by summarise.janet, gives the number of mentions of Terence (S3) in each decade. Terence was mentioned in every decade, most in the 1570s, when Cooper's _Thesaurus_ and the school books cite him on almost every page.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
+- extract.janet: searches the corpus and writes s1.tsv, s2.tsv and s3.tsv, with forty words of context either side.
+- sample.janet: writes s1-read.txt, s2-read.txt and s3-read.txt, the matches read, in the seeded order.
+- codes.tsv: the codes on every match read, with the writer compared, the use of the story, and notes.
+- summarise.janet: computes the measures and writes results/summary.txt and chart.csv.
+- figures.janet: writes the data for the figure, after the result.
+- figures/funnel.bars.csv: the figure's data.
