@@ -1,0 +1,9 @@
+label,count
+Entries found by the splitter,2172
+Real entries once the OCR was read,1735
+Distinct single words not quoting Shakespeare,1422
+Words rare in other books (the list),1022
+Words of the list found in the plays,166
+Matches in the 203 plays,630
+Matches sampled and read,200
+Sampled matches that are the dialect word,54

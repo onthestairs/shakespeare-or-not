@@ -81,6 +81,8 @@ Blinding. The scripts that code and count use only the codes. The key is read on
 
 Steps, each committed before the next: this registration, with birthplaces.tsv; northall.txt and entries.janet; entries.tsv; headwords.tsv; words.janet and words.tsv; the scripts that code, count and score; the codes, counts and precision sample; the reading of the sample; the scores; the report.
 
+figure: method | How the study was run. The word-list and the groups were fixed before any play was searched, and the plays were counted and the sample read under codes, before the key was read. Drawn by hand after the result.
+
 Limits. The list records the speech of rural Warwickshire about 1890, three centuries after the plays. Some words of 1600 had died out by then, and some of Northall's were newer; and many were shared with the neighbouring counties, so the measure is of the West Midlands more than of Warwickshire. Northall knew Shakespeare's works, and may have included words because Shakespeare used them; entries citing Shakespeare are removed, but an uncited influence cannot be. That would favour finding the words in the plays, against the argument. Dramatists gave rustic and dialect speech to their clowns, in forms that may owe more to stage convention than to their own upbringing. The Midlands group is small, and some of its members were schooled in London. The OCR loses some headwords, and the rules for forms miss some spellings; these losses should fall on all dramatists alike. A failure of P1 would mean that this list and these measures do not show where a writer grew up, not that nothing could.
 
 == Result ==
@@ -89,7 +91,13 @@ The word-list. The splitter found 2,172 entries in the glossary. Correcting the 
 
 The plays. The 203 plays have 630 matches, a little over three per play. The words matched most often are "hodge" (58), "toot" (28), "chuck" (26), "gi'e" (25) and "bum" (23).
 
+figure: funnel | From Northall's glossary to the matches that are dialect words. Most entries never become words of the list (quotations taken for entries, phrases, spellings of a local pronunciation, entries quoting Shakespeare, words common in print); of the 1,022 words, 166 occur in any play; and of the matches sampled, about a quarter are the dialect word. The counts are of entries, words and matches in turn. Drawn after the result.
+
+figure: words | The fifteen words of the list matched most often in the 203 plays. The commonest is a shoemaker's name, the next two a contraction ("to't") and an endearment. Drawn after the result; the breakdown was not registered.
+
 Precision. Of the 200 matches sampled, 54 are the dialect word in Northall's sense: 27.0% (95% CI 21.3–33.5%). Most of the rest are other words with the same spelling. "Hodge" is the name of a shoemaker in Dekker's _The Shoemaker's Holiday_; "toot" is "to't" and "sheed" is "she'd"; "mush" and "tank" are the "much" and "thank" of stage Frenchmen and Dutchmen; "chuck" is the term of endearment, not Northall's cut of beef. Among the uses in Northall's sense are "a horson beetle headed flap ear'd knaue" (_The Taming of the Shrew_), "the collied night" (_A Midsummer Night's Dream_), "how the knaue iowles it to th' grownd" (_Hamlet_), "a prettie peart dutches", "pantle pantle pantle in my belly", "gi' me ten pieces", and "the last sizes" at Newbury.
+
+figure: precision | For each word sampled five times or more, the share of its sampled matches that are the dialect word. "Hodge", "toot", "chuck", "mush" and "sheed" never are; "limber" and "gingerly" mostly are. Drawn after the result; the breakdown was not registered.
 
 The median W1 of each dramatist's plays (results/authors.tsv):
 
@@ -97,7 +105,11 @@ The median W1 of each dramatist's plays (results/authors.tsv):
 - the other group of 19: median 2.13, ranging from Dekker (6.81) and Middleton (6.20) to Lyly, May and Daniel, with none;
 - Shakespeare 3.09, 11th of the 30.
 
+figure: plays | Every play's W1, one ring per play, with each dramatist's median marked; Shakespeare's 27 plays are the filled dots. "(Midlands)" marks the five dramatists of the Midlands group. They are spread from second place to near the bottom. Drawn after the result from counts.tsv and the key.
+
 The exact test. The Midlands median is 0.37 above the other group's, but a difference at least as large comes from 37.1% of the 42,504 ways of choosing five of the 24 dramatists. On W2 (p = 0.43) and W3 (p = 0.17) the groups are no better separated. Shakespeare is 10th of 30 on W2 and 13th on W3.
+
+figure: test | The exact test. For each of the 42,504 ways of choosing five of the 24 dramatists as the "Midlands" group, the median of their medians minus the median of the rest, in bins of 0.25; the dashed line is the real group's difference, 0.37. Over a third of the choices do as well or better. Drawn after the result by figures.janet, which recomputes the test and checks that it gets score.txt's p.
 
 Predictions:
 
@@ -114,6 +126,8 @@ Two things lie behind the failure. One is the measure: barely a quarter of the m
 
 This is what the refutation expected: dramatists from the Midlands wrote the same literary English as everyone else, and a few words of Warwickshire, or their absence, prove nothing either way. Neither result would have shown it, since a test that cannot detect a Midlands upbringing cannot show that Shakespeare lacked one. On this list, for what it is worth, Shakespeare's plays use the words of Warwickshire a little more than most: 11th of the 30, above the median of either group. The argument's premise, that the plays contain none, is not borne out, though some of the words found ("chuck", "maul", "humble-bee", "colly") were in general use and others may be on Northall's list because Shakespeare used them.
 
+figure: shakespeare | The words of the list matched most often in Shakespeare's 27 plays: 72 matches in all, most of them words in wide use, such as "chuck", "humble-bee" and "ding-dong". Drawn after the result; the breakdown was not registered.
+
 == Departures and decisions after registration ==
 
 - _The shakespeare flag._ As the registration allowed, the flag was taken as the script set it. It missed some entries that quote Shakespeare where the OCR garbled the title: the entries for "potch" (quoting _Coriolanus_), "pizzle" (Falstaff) and "nayword" (_Twelfth Night_) were kept. These were seen only in reading the sample and the list, after the list was committed. They favour finding the words in Shakespeare, against the argument; "potch" matched once, in _Coriolanus_, the very line Northall quotes; "pizzle" matched only in Dekker, and "nayword" not at all.
@@ -121,6 +135,7 @@ This is what the refutation expected: dramatists from the Midlands wrote the sam
 - _Apostrophes._ words.janet drops a leading or trailing apostrophe from a headword, Northall's mark of stress ("Anend'"). This was written into the script before it ran, but was not in the registration.
 - _Correcting the headwords._ Most headwords were corrected from the OCR by their alphabetical place and definition. The page images of the scan (pages 22, 45, 154–157, 206, 210, 237–238) were consulted for about ten; about 40 others were corrected by judgement from the text alone, and some may be wrong. A wrong headword will mostly match nothing.
 - _Reading the sample._ The registration did not say what counts as "Northall's sense". The analyst used this rule, while reading: a match is the dialect word if its use fits a sense given in the part of Northall's entry shown in the sample, or is the form the entry records (as "gi'" for "give", "a'most" for "almost"). Names, contractions, foreign accents and other senses are not. "Sizes" for the assizes was counted, "sizes" for sizes not; "chuck" as an endearment was not, since the entry shown gives only the cut of beef. The readings are in sample.tsv.
+- _Figures._ The seven figures on this page were added after the report, at the user's request, and their form was chosen after the result was known. figures.janet writes the data for six of them, recomputing the exact test; the method diagram is drawn by hand. The precision by word, the words most matched and Shakespeare's words are breakdowns that were not registered.
 - _The words behind the counts_, quoted above from words-by-play.tsv and the sample with the plays named, were looked at after the scores were committed. That breakdown was not registered.
 - The sample was read in its own commit, after the counts and the unread sample and before the scores.
 
@@ -144,3 +159,5 @@ chart.csv, written by score.janet, gives each dramatist's median W1, with the Mi
 - sample.tsv: the 200 sampled matches, with the reading of each.
 - results/score.txt, results/authors.tsv: the measures, the test and the predictions.
 - chart.csv: the medians, for the chart.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (funnel.bars.csv, words.bars.csv, precision.bars.csv, plays.dots.csv, test.histogram.csv, shakespeare.bars.csv) and the method diagram (method.svg).
