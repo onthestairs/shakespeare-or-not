@@ -1,0 +1,16 @@
+primary model: penalty 100; calibration: year = -104.7 + 1.065 x prediction; M = 16.8; control median error 9.1, P1 fails.
+Group A (14 plays, documented by a mean of 1598.07): mean prediction 1600.5, so s = +2.4.
+Group L (Coriolanus, Winter's Tale, Cymbeline, Tempest; conventionally 1609.25 on average): mean prediction 1607.9.
+Their true mean date, on the registered assumption, lies between 1591.0 and 1605.5.
+King Lear 1604.2; Antony and Cleopatra 1606.2.
+Rank correlation with the conventional dates, 27 plays: 0.62.
+Folio minus good quarto, 11 plays: mean +0.7 years (from -2.2 to +3.8).
+Outcome: P1 fails, so the language of the plays cannot settle the question at this precision. #40 is unchanged.
+
+check model: penalty 100; calibration: year = -74.2 + 1.046 x prediction; M = 15.4; control median error 8.5.
+Group A (14 plays, documented by a mean of 1598.07): mean prediction 1599.7, so s = +1.7.
+Group L (Coriolanus, Winter's Tale, Cymbeline, Tempest; conventionally 1609.25 on average): mean prediction 1619.8.
+Their true mean date, on the registered assumption, lies between 1604.4 and 1618.1.
+King Lear 1615.2; Antony and Cleopatra 1618.8.
+Rank correlation with the conventional dates, 27 plays: 0.75.
+Folio minus good quarto, 11 plays: mean +2.7 years (from -0.5 to +13.9).
