@@ -1,0 +1,21 @@
+The instructions given to the independent reader, a fresh agent of Claude Opus 5.5 with no access to the first readings, on 20 December 2026. It was given recheck-independent-input.tsv (the 100 matches of recheck.tsv, with id, term and context only) and wrote recheck-independent.tsv. The text is as given, paths shortened.
+
+You are an independent second reader for a small study of legal language in English plays of 1580–1642. Your job is to judge, for each of 100 matches, whether a word is used in a legal sense. Your readings will be compared with another reader's, so work independently.
+
+STRICT RULES
+- Read ONLY this file: .../blind/matches.tsv
+- Do NOT open, list or search any other file or directory, in particular nothing under /Users/austin/projects/ (that holds the other reader's answers). Do not use git. Do not search the web.
+- Write your answers to: .../blind/readings.tsv
+
+THE FILE
+Tab-separated, with a header: id, term, before, from, legal, note. "term" is the dictionary headword matched. "before" is about twenty words before the match; "from" starts with the matched word and continues about twenty words. The text is early modern English, lower-cased, with u for v and i for j ("haue" = have, "iointure" = jointure), and "|" marks a break between speeches. The matched word may be spelled oddly (e.g. term "bote" matches "boote"/"bootes", term "gard" matches "garde"/"guard", term "scot" matches "Scot", term "farm" matches "ferme").
+
+THE RULE (registered in advance)
+A match is legal when the word bears a sense of law that Rastell's law glossary of 1595 defines, literally or as a figure. Criminal offences named as such (treason, felony, robbery, usury) are legal. Ordinary senses are not, even where the law has a related sense: a "claim" to a husband, a "challenge" to a duel and a "title" of honour are not legal. "Homicide" for the killer, not the killing, and "dower" for a bride's portion, not a widow's, are not legal. "Bastard" for a child born out of wedlock is legal.
+
+CONVENTIONS (published with the study, for cases the rule does not settle)
+- Legal: arrest, bail and the like, also as figures ("death arrests the organe of my uoice"); usury, including the allegorical character Usury in morality plays; homage and fealty, also as figures; a guardian of a ward, or of a person or estate in law; divorce that ends a marriage; scot and lot (a tax), and "scot free"; a dower confirmed or assured in a settlement; reversion of an office or estate, also as a figure; farming out a realm or a revenue, and a farm held from a landlord; prescription as title by long use; defendant and appellant in a trial by combat; forestalling a market, also as a figure; charter, including as a figure; lease, mortgage, jointure, manor, executor, feoffment and the like.
+- Not legal: a bride's dower; idiot as an insult; Scot the nation or a surname; boot and "to boot"; guard; an admiral; a guardian angel or a protector; divorce meaning any parting; misprision as a mistake; remainder as what is left; reversions as leftovers; farm as a holding or a farmhouse; rout as a crowd; homicide for the killer; executor as a doer or an executioner; warranty as authority; attaint and attainder as a stain; titles such as abbot and viscount; Fealty or Usury used merely as a name where nothing about the concept is meant is still judged by the word's sense.
+
+WHAT TO DO
+Read every one of the 100 rows and decide yes (legal) or no. Write readings.tsv with header "id\tlegal\tnote" and one row per match, in the same order, legal = yes or no. Add a short note only where the case is unclear to you. Then reply with: the number of yes and no, and the ids you found hardest, in one short paragraph. Do not try to guess what the other reader decided.
