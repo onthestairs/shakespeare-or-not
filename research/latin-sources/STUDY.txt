@@ -1,0 +1,100 @@
+Study: latin-sources
+Title: Were the untranslated Latin sources of the works read in the grammar school?
+Status: registered
+Registered: 2026-12-20
+Arguments: 16
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+
+This study was registered, and committed to the repository, before the corpus was searched for the works below. The corpus has been searched before, for earlier studies, and some passages may have been seen then. To choose the books on schooling listed under Method, the analyst read the titles, authors and dates of the texts in Phase I dated 1570–1650, but not their contents. The analyst knows, from general reading:
+
+- T. W. Baldwin's account, in _William Shakspere's Small Latine & Lesse Greeke_ (1944), of the grammar-school curriculum, in which Ovid is the chief poet of the upper forms and Terence the chief dramatist;
+- that Roger Ascham's _The Scholemaster_ (1570), William Kempe's _The Education of Children_ (1588) and John Brinsley's _Ludus Literarius_ (1612) name authors to be read in school, but not which they name;
+- that Brinsley published school translations ("translated grammatically") of Latin texts, among them part of Ovid's _Metamorphoses_ (1618).
+
+The analyst does not know which of the seven works below the books on schooling name, or how often any of them is named as school reading elsewhere in print. The question, predictions, method and interpretation below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
+
+== Question ==
+
+Anti-Stratfordians argue that the author read Latin texts that had not been translated into English, and that this needed more learning than the Stratford man is known to have had (#16). The refutation answers that these were grammar-school texts. That answer is the one this study tests.
+
+We take seven Latin works that the works of Shakespeare use, and that had no English translation in print when the work using them was written:
+
+- L1. Plautus, _Menaechmi_: _The Comedy of Errors_ (by 1594). W. W.'s translation was printed in 1595.
+- L2. Plautus, _Amphitruo_: _The Comedy of Errors_ (by 1594).
+- L3. Plautus, _Mostellaria_: _The Taming of the Shrew_ (by 1594), for the servants' names Tranio and Grumio.
+- L4. Ovid, _Fasti_: _The Rape of Lucrece_ (1594).
+- L5. Ovid, _Metamorphoses_, in Latin: _A Midsummer Night's Dream_ (c. 1595), for the name Titania, which Golding's translation of 1567 does not give.
+- L6. Ovid, _Amores_: _Venus and Adonis_ (1593), whose title page quotes _Amores_ 1.15.
+- L7. Juvenal, _Satires_: _Hamlet_ (c. 1600), for the "satirical rogue" of 2.2, drawn from Satire 10.
+
+L1, L2, L4 and L5 are the works named in #16. L3, L6 and L7 are added by the analyst, as Latin works that the works use, in the commentaries the analyst knows, and that had no English translation in print by the date of the work. The translation dates are taken as given; the study does not test them.
+
+We ask whether each of the seven works was set as reading for grammar-school boys, as printed books of 1570–1650 show. If most of them were, then reading them is what a grammar-school education trained a boy to do, and #16 adds nothing to #12. If few or none were, the refutation's answer is not borne out by the books of the time.
+
+== Prediction ==
+
+- P1. At least five of the seven works are named as grammar-school reading in the passages read.
+- P2. Each of the three authors, Plautus, Ovid and Juvenal, is named as grammar-school reading in the passages read.
+
+P1 and P2, if borne out, support the refutation. P2 is expected. P1 is uncertain: the analyst expects _Metamorphoses_ to be named, and does not know about the others. _Amores_ is the least likely, as a book of love poems. If P1 fails, the argument gains.
+
+== Interpretation ==
+
+Write _S_ for the number of the seven works that are named as grammar-school reading, by name of the work, in the passages read. The strength of #16 is then set by this table, which covers every result:
+
+- _S_ of 5 or more: the Latin of the sources was the Latin of the schoolroom. #16 is lowered to _negligible_.
+- _S_ from 2 to 4: some of the sources were school texts and some are not shown to be. #16 stays _weak_.
+- _S_ of 0 or 1: the books of the time do not show that the sources were school texts. #16 is raised to _moderate_.
+
+Whatever the outcome, #16 will be revised to report the result. A work not named as school reading in print may still have been read in school, since curricula were set by statutes and masters, and few were printed; so a low _S_ shows only that the refutation's claim is not borne out by this evidence, not that it is false. A high _S_ shows that the works were school texts, not that the author of the plays learned them at school.
+
+== Method ==
+
+Texts. The texts searched are those in EEBO-TCP Phase I whose source date is 1570–1650.
+
+Words are normalised as in the Promus study: lower case, u for v, i for j and y, letters only, a final e dropped, and words split at spaces and hyphens.
+
+Work words. A match for a work is:
+
+- L1: a word beginning _menaechm_ or _menechm_.
+- L2: a word beginning _amphitr_ but not _amphitrit_ (which is Amphitrite).
+- L3: a word beginning _mostellar_.
+- L4: _fasti_, _fastis_, _fastorum_ or _fastos_.
+- L5: a word beginning _metamorphos_.
+- L6: _amores_ or _amorum_, with a word for Ovid within five words before or after it.
+- L7: a word beginning _iuuenal_.
+
+A word for Ovid is one of _ouid_, _ouids_, _ouidius_, _ouidi_, _ouidio_, _ouidium_, _naso_, _nasonis_. Author words, for P2, are: for Plautus, a word beginning _plaut_; for Ovid, a word for Ovid; for Juvenal, a word beginning _iuuenal_.
+
+Two searches are made. Each match is recorded with forty words of context either side.
+
+- S1, the books on schooling: every work word and every author word in these eight texts, which are the books in Phase I of 1570–1650 that set out what grammar-school boys should read:
+  - A21975, Roger Ascham, _The Scholemaster_ (1570);
+  - A07883, Richard Mulcaster, _Positions_ (1581);
+  - A68296, William Kempe, _The Education of Children in Learning_ (1588);
+  - A16865, John Brinsley, _Ludus Literarius: or, the Grammar Schoole_ (1612);
+  - A16864, John Brinsley, _A Consolation for our Grammar Schooles_ (1622);
+  - A89146, John Milton, _Of Education_ (1644);
+  - A37084, John Dury, _The Reformed School_ (1649);
+  - A44384, Charles Hoole, _An Easie Entrance to the Latine Tongue_ (1649).
+- S2, all texts: a work word within thirty words, before or after, of a school word. A school word is a word beginning _schol_, _school_, _scool_ or _grammar_, or one of _puer_, _pueri_, _pueris_, _puerorum_, _boi_, _bois_, _boies_. Overlapping matches for the same work are one match. Matches in the S1 texts are left out, as they are read in S1.
+
+Reading. All S1 matches are read. The S2 matches for each work are put in a random order, drawn with seed 1594; if there are 100 or fewer for a work, all are read, and otherwise the first 100 in that order.
+
+Each match read is coded on one question: does the passage name the work, or its author, as reading for grammar-school boys? It does if it says or shows that the work or author was read, construed, learned, or imitated in a grammar school or by schoolboys learning Latin, recommends it for them, or is a school edition or school translation of it. Reading at a university, or by adults, does not count. The code is _work_ (the work is named as school reading), _author_ (the author is, but not this work), or _no_. For _work_ and _author_ codes, the kind is recorded: _practice_ (it was read) or _recommendation_ (it should be read).
+
+Measures:
+
+- _S_, the primary measure: the number of L1–L7 with at least one passage coded _work_, in either search.
+- For P2, the authors with at least one passage coded _work_ or _author_.
+- For each work, the passages coded _work_, by kind and by decade, and the texts they are in.
+- For each work, the texts in Phase I dated before the Shakespeare work that give it in English, from their titles; reported, not scored.
+
+The codes are a language model's, Claude Opus 5.5. This is a limitation, and is the reason every match read is published with its code and context. The searches find only the forms listed. A work named only as "Ovid's _Fasts_" in English, or described without its name, is missed; S2 finds school reading only where a school word is near. Phase I holds only part of what was printed, and the books on schooling in it are few, and mostly later than Shakespeare's schooling (c. 1571–1579). These limitations make _S_ lower than a full count, so they work against P1. The analyst cannot be blind to the texts' authors or dates, which are part of what is read.
+
+Steps, each committed before the next: this registration; the search and sampling scripts; the matches and the orders; the codes; the summary and the report.
+
+== Files ==
+
+- STUDY.txt: this registration.
