@@ -74,9 +74,17 @@ The 203 plays have 2,101 negatives of the kind counted: 524 with "do" and 1,577 
 
 D does rise with birth year: the correlation is 0.66. But it does not date a writer closely. Predicting each of the 24 from a line fitted to the other 23, the median error is 11.9 years, against the 8 the registration required. So P1 fails. Writers born within a few years of each other differ widely: Marston (born 1576) uses "do" in 3% of his negatives, Webster (born 1580) in 43%; Dekker and Jonson, both born in 1572, in 12% and 29%.
 
+figure: predictions | Each dramatist's birth year (black) and the year that D predicts for him (grey ring) from a line fitted to the other 23. Shakespeare's is predicted from the line fitted to all 24. A good measure would put each ring on its dot. Some are near (Dekker, Middleton, Shirley); many are fifteen or twenty years out, both ways. Peele, Greene and Goffe, left out for too few negatives, are not shown. Drawn after the result.
+
+figure: errors | How far the 24 predictions are from the true birth years, in bins of five years. Half are more than 11.9 years out; the registration required a median of 8 or less. Drawn after the result.
+
 Shakespeare's plays have 101 negatives with "do" and 251 old ones, a share of 28.7%. That is more than Jonson's, Fletcher's (21.6%) or Middleton's (20.0%), and far more than Marlowe's (8.6%). The line gives Shakespeare a birth year of 1587, with a 95% prediction interval of 1560 to 1614, which is wider than twenty years. So P2, the analyst's expectation that the plays would look older than their author, fails, and P3 holds. Marlowe's predicted birth year is 1569.
 
 The check measure H, the share of "has" and "does", is weaker: its correlation with birth year is 0.31, and its median error 13.6 years. It gives Shakespeare 1580 and Marlowe 1579.
+
+figure: has | The share of "has" and "does" among "has", "hath", "does" and "doth", by dramatist, in order of birth. Writers of the same years differ more than on D: Middleton (born 1580) uses the newer forms 89% of the time, Heywood (born 1573) 8%, and Nabbes and Cartwright, among the youngest, hardly at all. Compositors and scribes changed these forms, so H measures the printed texts as much as their writers. Drawn after the result.
+
+figure: cohorts | D and H over all the plays of the dramatists born in each decade, Shakespeare apart. Each decade has between two and six dramatists: the 1560s only Daniel and Marlowe, the 1610s only Glapthorne and Cartwright. Peele, Greene and Goffe, left out of the fitting, are counted here. Over the whole period D roughly doubles, from 18% to 39%, but not steadily; H rises and falls with the habits of a few writers. Drawn after the result.
 
 chart.csv gives each dramatist's D, in order of birth; results/authors.tsv gives the counts.
 
@@ -92,6 +100,7 @@ This is not Hope's measure. Hope counted "do" in affirmative statements, questio
 
 - _Three dramatists left out._ Under the registered rule (fewer than 20 negatives), Peele, Greene and Goffe were left out, so the line was fitted to 24 dramatists, not the 27 the registration expected. The rule was registered; the number was not foreseen.
 - _One line tidied before running._ Before either script was run, a redundant line in score.janet was rewritten. It made no difference to what the script computes.
+- _Figures._ The four figures under Result were added after the report, at the user's request, and their form was chosen after the result was known. figures.janet draws their data from results/authors.tsv, and reproduces the reported median error and Shakespeare's predicted year.
 - _The comparison with Hope._ The paragraph above on how this measure differs from Hope's was written after the result. The analyst knew Hope's method only in outline at registration, as stated there.
 
 == Data ==
@@ -108,3 +117,5 @@ The texts are those of the legal-vocabulary study, from EEBO-TCP Phase I. The pl
 - counts.tsv: each play's counts, made blind.
 - results/score.txt, results/authors.tsv: the fits, the predictions and each dramatist's counts.
 - chart.csv: each dramatist's D, in order of birth.
+- figures.janet: writes the data for the figures, after the result.
+- figures/: the figures' data (predictions.dots.csv, errors.histogram.csv, has.bars.csv, cohorts.lines.csv).
