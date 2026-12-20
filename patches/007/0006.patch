@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 7
+Sequence: 6
+Date: 2026-12-20T23:24:50Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: report the paper-trail follow-up
+Result: sha256:6f1dbf5d014b99553e0470a7a1fbf860260dda2c9971c2f70013888d00f45afc
+
+--- a/arguments/007.txt
++++ b/arguments/007.txt
+@@ -16,3 +16,5 @@
+ Records from Shakespeare's lifetime that name him as a writer include Francis Meres's _Palladis Tamia_ (1598), which lists twelve of his plays and mentions his "sugred Sonnets among his private friends". The Revels Accounts for 1604–05 record court performances of plays by "Shaxberd". Thomas Heywood's _Apology for Actors_ (1612) reports that the author of poems misattributed to him was "much offended" with the printer Jaggard [heywood1612]. Sir George Buc, Master of the Revels, annotated a copy of _George a Greene_ with information obtained from "W. Sh." about its authorship [chambers1930, vol. 2; edmondson2013].
+ 
+ This register's own study (research/paper-trail) tested the comparison on the refutation's own ground: printed books of each playwright's lifetime, by other people, that name him as a writer. Against sixteen other professional playwrights named by Meres, searched in EEBO-TCP Phase I for 1586–1616, Shakespeare ranked thirteenth, named as a writer in four texts (England's Parnassus, England's Helicon, Camden's Remaines and Freeman's epigram "To Master W: Shakespeare"), against sixteen for Jonson and fifteen for Chapman. The search missed tributes it should have found, among them Weever's "Honie-tong'd Shakespeare" (1599), Barnfield's "hony-flowing Vaine" (1605) and Webster's "M. Shake-speare" (1612). The same faults bear on every playwright, and the others' misses were not looked for, so what correcting them would do to the ranking is unknown; the registered result stands. Shakespeare was named as a writer in print in his lifetime, by strangers as well as friends; on this search, less often than most of his fellows.
++
++A registered follow-up (research/paper-trail-2), which could not change this rating, repeated the search with its faults corrected for every playwright and had the texts coded by an independent reader. Shakespeare rose to ninth of seventeen, named as a writer in eight texts, level with Lyly and Munday and behind Jonson, Chapman, Drayton, Daniel, Nashe and Greene; starting each playwright's count at his first printed work, he ranks seventh. He was neither alone in lacking a printed record as a writer nor ahead of most of his fellows, but in the middle of the field.
