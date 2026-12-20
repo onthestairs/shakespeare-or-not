@@ -366,11 +366,13 @@
 (defn- svg-dots
   "Rows label,x,kind: one row per label, in order of first appearance, with
   a dot at each x. Kind is open (a grey ring), filled (a black dot) or median
-  (a vertical bar). The axis runs from 0 to the next ten above the largest x.
-  The header names the axis (its second field)."
+  (a vertical bar). The axis runs from 0 to the next ten above the largest x,
+  with lines every 10 and numbers every 20, or, up to 20, lines every 1 and
+  numbers every 2. The header names the axis (its second field)."
   [{:header header :rows rows}]
   (def labels (distinct-in-order (map first rows)))
   (def x-max (* 10 (math/ceil (/ (max ;(map |(scan-number ($ 1)) rows)) 10))))
+  (def [grid-step label-step] (if (<= x-max 20) [1 2] [10 20]))
   (def row-h 18)
   (def label-w 150)
   (def plot-w 420)
@@ -382,7 +384,7 @@
   (defn ry [l] (+ top (* row-h (index-of l labels)) (/ row-h 2)))
   (def out @"")
   (buffer/push out (svg-open width height))
-  (loop [t :range-to [0 x-max 10]]
+  (loop [t :range-to [0 x-max grid-step]]
     (buffer/push out (string/format "<line x1=\"%g\" y1=\"%d\" x2=\"%g\" y2=\"%d\" stroke=\"#e4e4e4\"/>\n" (px t) top (px t) axis-y)))
   (each l labels
     (buffer/push out (string/format "<text x=\"%d\" y=\"%g\" text-anchor=\"end\" font-size=\"13\">%s</text>\n" (- label-w 8) (+ (ry l) 4) (esc l))))
@@ -397,7 +399,7 @@
             "filled" (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3.5\" fill=\"#000\" fill-opacity=\"0.75\"/>\n" cx cy)
             (string/format "<circle cx=\"%g\" cy=\"%g\" r=\"3.5\" fill=\"none\" stroke=\"#777\" stroke-width=\"1.2\"/>\n" cx cy))))))
   (buffer/push out (string/format "<line x1=\"%d\" y1=\"%d\" x2=\"%d\" y2=\"%d\" stroke=\"#000\"/>\n" label-w axis-y (+ label-w plot-w) axis-y))
-  (loop [t :range-to [0 x-max 20]]
+  (loop [t :range-to [0 x-max label-step]]
     (buffer/push out
       (string/format "<line x1=\"%g\" y1=\"%d\" x2=\"%g\" y2=\"%d\" stroke=\"#000\"/>\n" (px t) axis-y (px t) (+ axis-y 5))
       (string/format "<text x=\"%g\" y=\"%d\" text-anchor=\"middle\" font-size=\"12\">%d</text>\n" (px t) (+ axis-y 18) t)))
