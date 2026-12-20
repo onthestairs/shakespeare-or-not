@@ -1,10 +1,12 @@
 Study: paper-trail-2
 Title: Does Shakespeare's rank in the paper-trail study survive a corrected search?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 7
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Texts naming each playwright as a writer in his lifetime, per 1,000 texts of the same years, with the corrected search
 
 This study is a follow-up to research/paper-trail, and was registered after that study was reported. Its design is therefore not blind to the earlier result. The analyst knows that the earlier search ranked Shakespeare 13th of 17, and that it missed three printed tributes to him that are in Phase I: Weever's Epigram 22 (1599), Barnfield's Lady Pecunia (1605) and Webster's preface to The White Devil (1612). The analyst does not know which tributes to the other sixteen playwrights the earlier search missed, or how the corrections below will change any playwright's count. To guard against a search tuned to Shakespeare, the corrections apply to every playwright, and include one (the second window, below) chosen because it is expected to change the ranks whichever way it falls, and the texts are coded by an independent reader. The question, method and reporting rule below will not be changed. Anything decided after seeing the data will be reported as such, in the Result section.
 
@@ -52,6 +54,54 @@ Limitations. The independent reader is the same model as the analyst, so it meas
 
 Steps, each committed before the next: this registration; the search and sampling scripts; the candidates and the orders; the sheet and the instructions; the independent codes; the summary and the report.
 
+== Result ==
+
+The corrected search found 1,726 candidates in the 2,485 texts of 1586–1616, against 1,216 before. Sixteen playwrights had at least one; Tarlton had none. Daniel (208 texts) and Munday (51) were sampled at 40 texts each; every other playwright's texts were all read. The independent reader coded 281 pairs of playwright and text, 109 _yes_ and 172 _no_. Its codes are in codes.tsv, as it wrote them; the sheet it was given is sheet.tsv, and its instructions instructions.txt. results/summary.txt gives the measures.
+
+The ranking by _R_, registered window:
+
+- Greene 13.0; Daniel 10.5 (estimated); Jonson and Chapman 6.8; Nashe 6.7; Drayton 6.4; Munday 3.6 (estimated); Lyly 3.22; Shakespeare 3.22; Dekker, Lodge and Heywood 2.4; Marlowe 1.9; Kyd 1.7; Peele 1.3; Porter and Tarlton 0.
+
+Shakespeare ranks 9th. By the reporting rule, the earlier result is _robust_ to the corrections.
+
+The margin is the smallest possible. Lyly's _R_ is 3.222 (5 texts in his window of 1,552) and Shakespeare's 3.219 (8 texts of 2,485). One more text naming Shakespeare would have put him 7th, and the result would have been _fragile_.
+
+For Shakespeare, nine texts had candidates and the reader coded eight _yes_: England's Helicon and England's Parnassus (1600), Scoloker's Daiphantus (1604, "Friendly Shakespeares Tragedies"), Camden's Remaines (1605), Chester's Love's Martyr (1601, "The Phoenix and the Turtle", signed), Weever's Epigrammes (1599), Webster's preface to The White Devil (1612) and Freeman's epigram (1614). The ninth is Jonson's Workes, where he is listed as an actor. Barnfield's Lady Pecunia (1605) is still missed: no writing word falls within twenty words.
+
+figure: ranks | Shakespeare's rank among the seventeen (1 the highest) under the first search, and under the corrected search with each window. Drawn after the result.
+
+The career window, secondary. With each window starting at the playwright's first printed work, Shakespeare's _R_ is 3.95, and he ranks 7th, after Greene, Daniel, Jonson, Chapman, Nashe and Drayton.
+
+Agreement, secondary. 181 pairs were coded in both studies. The independent reader agrees with the paper-trail codes on 178. It coded _yes_ two Holinshed texts (1587) that list a "Robert Greene" among the authors drawn on, which the paper-trail study coded _no_, as another Greene; and it coded _no_ Weever's epigram to Henry Porter (1599), which the paper-trail study coded _yes_. None of the three is Shakespeare's.
+
+== Interpretation ==
+
+Under the corrected search, coded by an independent reader, Shakespeare ranks 9th of 17, against 13th before. The registered rule calls this _robust_: he stays in the lower half. But he is 9th by three thousandths of a text per thousand, and 7th by the career window, and the honest reading is that the corrections moved him from the lower half to the middle, and that the rule's line between _robust_ and _fragile_ runs through him.
+
+What both studies support is narrower than either side's claim. Shakespeare was named as a writer in print, in his lifetime, in about as many books as Lyly, Munday, Dekker, Lodge and Heywood, and in fewer than Jonson, Chapman, Drayton, Daniel, Nashe and Greene. He was not alone in lacking such a record, as #7 says, and he did not have more of it than most of his fellows, as the refutation implies. He stood in the middle of a field led by writers who published far more under their own names, signing verse in other men's books, as he did once (Love's Martyr).
+
+As registered, this study does not change the strength of #7, which stays _moderate_.
+
+== Departures and decisions after registration ==
+
+- _Career window._ The registration did not say how to estimate _T_ in the career window. summarise.janet counts the texts with candidates dated in that window and multiplies by the share coded _yes_ among the texts read in it. For every playwright but Daniel and Munday, this is a count.
+- _The reader's working copy._ The independent reader reports that it made a temporary reformatted copy of the sheet, and deleted it. It read nothing else.
+- _Codes unchanged._ The three disagreements with the paper-trail codes are reported and not resolved. The reader's codes are used as written.
+- _Order of commits._ summarise.janet was written while the reader was at work, and committed with the summary, after the codes.
+- _Figure._ The figure was added after the result; figures.janet writes its data.
+
+== Data ==
+
+chart.csv, written by summarise.janet, gives _R_ for each playwright with the registered window, highest first.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
+- extract.janet: the corrected search; writes candidates.tsv and years.tsv.
+- sample.janet: writes read.tsv, the candidates read, with the seeded order of their texts.
+- sheet.tsv: what the independent reader was given.
+- instructions.txt: the instructions it was given.
+- codes.tsv: its codes, as written.
+- summarise.janet: computes the measures and writes results/summary.txt and chart.csv.
+- figures.janet: writes the data for the figure, after the result.
+- figures/ranks.bars.csv: the figure's data.
