@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 46
+Sequence: 3
+Date: 2026-12-20T23:59:06Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: note the date confound and the Oxfordian reply on Meres (review 2026-12-20, A15)
+Result: sha256:f4ce1438b3302360db276c0b02cdcc01a994bea0a094f29365966e2066b89c92
+
+--- a/arguments/046.txt
++++ b/arguments/046.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-Meres's list of the best for comedy names Oxford and Shakespeare separately, as two different writers. The same book names Shakespeare repeatedly and lists twelve of his plays [meres1598]. Puttenham counts Oxford among the courtiers whose verse circulated in manuscript rather than in print, a normal practice among gentlemen. That shows that Oxford wrote, which is not in dispute, not that he wrote the plays [shapiro2010].
++Meres's list of the best for comedy names Oxford and Shakespeare separately, as two different writers. The same book names Shakespeare repeatedly and lists twelve of his plays [meres1598]. Oxfordians reply that Meres would list a pen name as a name, whether or not he knew whose it was. That is possible, but it makes Meres's list evidence of nothing either way, and nothing in his book suggests that he thought the two were one. Puttenham counts Oxford among the courtiers whose verse circulated in manuscript rather than in print, a normal practice among gentlemen. That shows that Oxford wrote, which is not in dispute, not that he wrote the plays [shapiro2010].
+ 
+-Oxford's surviving poems, about sixteen attributed with reasonable confidence, have been edited [may1980]. They are competent courtly verse of the 1570s in an older style, and stylometric comparison finds them unlike Shakespeare's [elliott1996]. That Oxford wrote comedies, now lost, is consistent with the documents. That he wrote Shakespeare's is not required by them.
++Oxford's surviving poems, about sixteen attributed with reasonable confidence, have been edited [may1980]. They are competent courtly verse of the 1570s in an older style, and stylometric comparison finds them unlike Shakespeare's [elliott1996]. That comparison sets a young man's verse of the 1570s against work of the 1590s and after, so it mixes author with date, as the comparison of Marlowe and Shakespeare does (#53); Oxfordians reply that Oxford's style would have changed in twenty years. That Oxford wrote comedies, now lost, is consistent with the documents. That he wrote Shakespeare's is not required by them.
