@@ -1,10 +1,12 @@
 Study: latin-sources
 Title: Were the untranslated Latin sources of the works read in the grammar school?
-Status: registered
+Status: reported
 Registered: 2026-12-20
+Reported: 2026-12-20
 Arguments: 16
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Matches naming each of the seven works as grammar-school reading
 
 This study was registered, and committed to the repository, before the corpus was searched for the works below. The corpus has been searched before, for earlier studies, and some passages may have been seen then. To choose the books on schooling listed under Method, the analyst read the titles, authors and dates of the texts in Phase I dated 1570–1650, but not their contents. The analyst knows, from general reading:
 
@@ -95,6 +97,63 @@ The codes are a language model's, Claude Opus 5.5. This is a limitation, and is 
 
 Steps, each committed before the next: this registration; the search and sampling scripts; the matches and the orders; the codes; the summary and the report.
 
+== Result ==
+
+The search read the 9,253 texts of Phase I dated 1570–1650. It found 89 S1 matches in the eight books on schooling and 77 S2 matches elsewhere. No work had more than 100 S2 matches, so every match was read: 166 in all. Every match is in s1.tsv and s2.tsv, with its context, and every code is in codes.tsv. results/summary.txt gives the measures.
+
+What the matches are. In the books on schooling, most matches are Ovid and Plautus. Ascham discusses Plautus and Terence at length as models of Latin style; Brinsley lists the authors of each form, and the translations and commentaries that help with them. Elsewhere, most S2 matches are not about schools at all: "metamorphosis" in its English sense, citations of Juvenal in sermons and in Cooper's _Thesaurus_ (1578), and Armado's "tender Iuuenall" in _Love's Labour's Lost_. The school word near them is usually "boy" or "scholar" in another sense.
+
+The works named as school reading:
+
+- L5, _Metamorphoses_: 27 matches, in four texts. William Kempe (1588) sets "Ouids Metamorphosis" among the authors of the third degree of schooling, after the fifth form. John Brinsley (1612, 1622) puts it in the middle forms, beside Ovid's _Tristia_, and published a "grammatical translation" of its first book "chiefly for the good of Schooles" (1618), which S2 found by its title page.
+- L7, Juvenal's _Satires_: 7 matches, in three texts. Brinsley counts Juvenal among "all classicall Schoole Authors" (1622), with Terence, Virgil, Horace and Persius, and lists commentaries on him as helps for school lectures (1612, 1622). Jonson's _Poetaster_ (Folio, 1616) speaks of "PERSIVS? or IUVENAL? whose names we now So glorifie in schooles, at least pretend it."
+
+No passage names _Menaechmi_, _Amphitruo_, _Mostellaria_, _Fasti_ or _Amores_ as school reading. _Menaechmi_ is cited once in a school phrase book (Udall's _Floures_ from Terence, 1581), for a phrase, not as reading. The three _Fasti_ matches are a vocabulary's "an almanack, Fasti" (Hoole, 1649), a citation of its fifth book on the Lares (Lavater, 1572), and _fastis_ in the sense of annals. The _Amores_ matches are false: Horace's _Odes_ and a dictionary entry, next to a citation of Ovid.
+
+The authors. Ovid is named as school reading in 20 matches coded _author_, from Kempe's "Virgil, Ouid and Horace ... the only Latin schoolemaisters to all good students euen at this day" (1588) to Brinsley's instructions to imitate Ovid in verse. Plautus is named only by Ascham (1570), who would have the scholar read "some Comedie of Terence or Plautus", but warns that "except the scholemaster be able to make wise and ware choice ... your scholer were better to play, thē learne all that is in him."
+
+S, the primary measure, is 2.
+
+figure: works | Matches naming each of the seven works, by its name, as grammar-school reading. Only the _Metamorphoses_ and Juvenal are named. Drawn after the result.
+
+Translations in Phase I, reported and not scored. The corpus has no English text by Plautus or Juvenal before the plays, except one: _Jack Juggler_ (c. 1565), "a new enterlued for chyldren to playe", which its catalogue record gives as based on _Amphitruo_. It retells the scene of the servant who meets his double at his master's door. For Ovid, it has Golding's _Metamorphoses_ (1567), Peend's _Hermaphroditus and Salmacis_ (1565) and the _Tristia_ (1580), but no _Fasti_ or _Amores_.
+
+Predictions:
+
+- P1 fails: _S_ is 2, not 5 or more.
+- P2 holds: Plautus, Ovid and Juvenal are each named as school reading.
+
+== Interpretation ==
+
+_S_ is 2. Under the table fixed in advance, #16 stays _weak_.
+
+The refutation of #16 says that Plautus and Ovid were standard texts in the grammar school. At the level of the author, the books of the time bear this out: Ovid is everywhere in them, Juvenal is a school author by 1612, and Ascham sets Plautus for the scholar, with care. At the level of the work, they bear it out for two of the seven: the _Metamorphoses_, which the argument uses only for the name Titania, and Juvenal. They do not name the three plays of Plautus, the _Fasti_ or the _Amores_.
+
+That gap is weaker evidence than it looks. The books on schooling in Phase I are few; most name authors rather than works, as Ascham names "some Comedie ... of Plautus" without saying which; and all those that name a work date from 1588 or later, a decade after Shakespeare could have left school. Nothing in the study suggests that a grammar-school boy could not read these works: a boy who could construe Ovid's _Metamorphoses_ and _Tristia_ could construe his _Fasti_, and one who read Terence could read Plautus. But the study cannot show that he was set them, so the refutation's answer is borne out only in part. That is the result the table calls _weak_.
+
+_Jack Juggler_ bears on one part of the argument. The doubled servant that #16 says _The Comedy of Errors_ took from _Amphitruo_ had been on the English stage, played by children, some thirty years before. The study did not set out to test this, and does not score it.
+
+== Departures and decisions after registration ==
+
+- _Test run._ Before the scripts were committed, extract.janet was run on three texts (A16865, A21975 and A08657) to check that it worked. The counts of each form matched were seen; no match was read or coded. Two of the three texts are S1 texts. The output was deleted and the full search run after the scripts were committed.
+- _Paired matches._ "Ouids Metamorphosis" is two matches, an author word and a work word, and both are coded _work_. The counts of passages under Result and in the figure are counts of matches, so a passage of that kind counts twice. _S_ counts works, and is not affected.
+- _Authors._ For a match coded _author_, summarise.janet takes the author from the matched word, or, where a work word was matched, from the work. The registration did not say how.
+- _Kempe's third degree._ Kempe's scheme has three degrees of schooling, the third after the scholar's twelfth year and the fifth form. It was coded as grammar-school reading, since Kempe calls it schooling.
+- _Borderline codes._ Cowley's prologue to _Loves Riddle_ (1638), written at Westminster School, contrasts his play with one "stuff'd with names of Gods, hard words, Such as the Metamorphosis affords"; it was coded _no_, since it does not say the _Metamorphoses_ was read at school. Belchier's "what I learn't at Schoole In Ouid" (1618) was coded _author_. Udall's _Floures_ was coded _no_ (see Result).
+- _Jack Juggler._ The translations were to be found from the texts' titles. _Jack Juggler_ was found by its author field, and its source was read from its catalogue record.
+- _Order of commits._ summarise.janet was written after the codes were committed, and committed with the summary.
+- _Figures._ The figure was added after the result; figures.janet writes its data.
+
+== Data ==
+
+chart.csv, written by summarise.janet, gives the matches naming each work as grammar-school reading. Only L5 and L7 have any.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
+- extract.janet: searches the corpus and writes s1.tsv and s2.tsv, with forty words of context either side.
+- sample.janet: writes s2-read.txt, the S2 matches read, in the seeded order.
+- codes.tsv: the code on every match read, with the work, the kind, and notes.
+- summarise.janet: computes the measures, lists the Phase I texts by Plautus, Ovid and Juvenal before the plays, and writes results/summary.txt and chart.csv.
+- figures.janet: writes the data for the figure, after the result.
+- figures/works.bars.csv: the figure's data.
