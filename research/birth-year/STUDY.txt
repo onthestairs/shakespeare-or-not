@@ -1,0 +1,73 @@
+Study: birth-year
+Title: Can the grammar of a dramatist's plays date his birth, and does it make Shakespeare a decade older than Marlowe?
+Status: registered
+Registered: 2026-12-20
+Arguments: 67
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+Corpus: EEBO-TCP Phase I, TEI XML from the Oxford University Research Archive (checksums in research/eebo-tcp1.sha256)
+Chart-Title: Share of negatives formed with "do", by dramatist (%)
+
+This study will be registered, and committed to the repository, before any play is counted.
+
+What the analyst already knows. The analyst knows Jonathan Hope's _The Authorship of Shakespeare's Plays_ (1994) in outline: that Shakespeare's use of auxiliary "do" is more old-fashioned than that of younger dramatists such as Fletcher and Middleton, and that Middleton prefers "has" and "does" to "hath" and "doth". So the analyst expects Shakespeare's plays to look older than his birth year on these measures, and the predictions below say so. The analyst has seen one count in this corpus: over all 203 plays together, "hath" occurs 6,471 times, "has" 3,601, "doth" 2,435 and "does" 1,445. The analyst has not counted any of the measures below for any play or dramatist. The question, measures, predictions and interpretation will not be changed. Anything decided after seeing the data will be reported as such.
+
+== Question ==
+
+Argument #67 reports Phoebe Nir's claim that Hope "developed a method to assess the birth years of various writers based on the changing usages of English", and that the method found Shakespeare's plays to be the work of a man "about a decade older than Marlowe". Our refutation says that Hope made no such estimate, and that measures of this kind cannot fix a writer's birth within a decade. The second part can be tested.
+
+English grammar was changing in these years. Negatives were coming to be formed with "do" ("I do not know", "I did not see") in place of the older form ("I know not", "I saw not"), and "has" and "does" were replacing "hath" and "doth". A writer tends to keep the forms he learned young, so a dramatist born later should, on the whole, use more of the newer forms. We ask:
+
+- whether, among the dramatists of 1580–1642 whose birth years are known, the share of the newer forms in their plays predicts their birth year closely enough to date a writer within a decade;
+- if it does, what birth year it gives for the author of Shakespeare's plays, and whether that is about a decade before Marlowe's.
+
+The study does not test whether Oxford or anyone else wrote the plays. It tests whether the evidence #67 describes exists in the plays, and whether such evidence can date a writer at all.
+
+== Prediction ==
+
+- P1 (control). Among the 27 dramatists other than Shakespeare whose birth years are known, the measure D predicts birth year well enough to be used: the correlation of D with birth year is 0.5 or more, and the median error of the leave-one-out predictions is 8 years or less.
+- P2. The birth year that D predicts for Shakespeare is earlier than 1564, his actual birth year.
+- P3. It is 1559 or later, so less than about a decade before Marlowe's birth in 1564.
+
+P2 is the analyst's expectation from Hope's finding, stated so that it can be checked. The interpretation below does not depend on it.
+
+== Interpretation ==
+
+Shakespeare's predicted birth year is the one D gives for him, from the line fitted to the 27 other dramatists.
+
+- P1 fails: the measure does not date these dramatists' births reliably, so it cannot date the author of Shakespeare's plays either. The refutation's claim that such measures cannot fix a writer's birth within a decade is supported. #67 stays _negligible_, and its refutation reports the result.
+- P1 holds, and Shakespeare's predicted birth year is 1559 or later: the language of the plays does not make their author a decade older than Marlowe. #67 stays _negligible_, and its refutation reports the estimate.
+- P1 holds, and Shakespeare's predicted birth year is 1555 to 1558: the plays look older than their author's birth, but not by a decade. #67 stays _negligible_, and its refutation reports the estimate and its interval.
+- P1 holds, and Shakespeare's predicted birth year is 1554 or earlier: the measure finds what #67 says, a writer about a decade older than Marlowe. #67 is raised to _weak_. Its refutation must then rest on the other explanations of old-fashioned usage (region, schooling, class, genre, and the printing of the texts), and will say that our test supports the premise.
+
+The 95% prediction interval for Shakespeare's birth year is reported in every case. If it is wider than twenty years, the report will say that the estimate cannot distinguish 1550 from 1564, whatever its central value.
+
+== Method ==
+
+Plays. The 203 plays of the stylometry study's main set, by 30 dramatists, in the texts prepared by the legal-vocabulary study (spoken words only, the speech prefixes and stage directions removed). The plays are given new random codes (seed 1607), and the counting script reads the texts by those codes only, without authors or titles. The key from the new codes to the plays is read only by the scoring script.
+
+Birth years. births.tsv, committed with this registration, gives each dramatist's year of birth or baptism, as recorded in the standard reference works known to the analyst, rounded to a year where only "c." is known. Robert Wilson and Robert Davenport, whose birth years are unknown, are left out of the fitting and the predictions. That leaves 27 dramatists besides Shakespeare.
+
+Words. Each text is split into words as in the legal-vocabulary study, lower-cased, with "v" read as "u" and "j" as "i".
+
+Measure D, primary: the share of negatives with "do".
+
+- The verbs: know, think, care, doubt, fear, mean, see, say, speak, hear, love, like, in the spellings listed in count.janet; and their past tenses knew, thought, cared, doubted, feared, meant, saw, said, spake or spoke, heard, loved, liked.
+- The subject: one of the pronouns I, we, you, ye and they, immediately before. These take the plain form of the verb in the present tense, so the old and new forms are compared like for like. Questions, imperatives ("fear not") and other subjects are not counted.
+- A negative with "do": the subject, a form of "do" (do, doe, doo, did), "not", and one of the verbs in its plain form ("I do not know", "they did not see"); or the subject, "don't", "dont" or "do'nt", and one of the verbs.
+- An old negative: the subject, one of the verbs in the present or the past, and "not" ("I know not", "we saw not").
+- For each dramatist, D is the number of negatives with "do" divided by all the negatives counted, over all his plays together. A dramatist with fewer than 20 negatives counted is left out, and the report says so.
+
+Measure H, a check: the share of "has" and "does" (with the spellings "ha's", "do's", "doe's") among "has", "hath", "does" and "doth", over all a dramatist's plays together.
+
+Fitting. Birth year is fitted to D by least squares, over the 27 dramatists, one point each. Shakespeare's birth year is predicted from his D, with a 95% prediction interval. The correlation of D with birth year is reported, and each of the 27 is predicted from a line fitted to the other 26, to give the median error. Marlowe's predicted birth year is also reported. The same is done for H, and reported, but H does not enter the predictions or the table.
+
+Blinding. The scripts that code and count are committed before either is run, and the counts are committed before the key is read. Counting is mechanical: nothing is read or judged by hand.
+
+Steps, each committed before the next: this registration with births.tsv; the scripts; the codes and counts; the scores; the report.
+
+Limits. These are crude measures: a fixed list of verbs, and the forms on the page. The texts are as printed, and compositors sometimes changed "hath" to "has" or the reverse, so H in particular measures printers as well as writers. Usage depends on region, schooling, class and genre as well as on age, and the plays of a dramatist who wrote over many years mix the usage of different decades. A failure of P1 would mean that these measures do not date these writers, not that no measure could.
+
+== Files ==
+
+- STUDY.txt: this registration.
+- births.tsv: the dramatists' birth years, fixed before counting.
