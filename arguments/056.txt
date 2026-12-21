@@ -2,7 +2,7 @@ Argument: 56
 Title: Mary Sidney, Countess of Pembroke, was the "Sweet Swan of Avon"
 Category: The Case for Mary Sidney
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 25
 Advanced-By: williams2006
