@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 37
+Sequence: 7
+Date: 2026-12-21T10:56:36Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:2a2730cfe077f8a4119d8aeeefa3905295451c79cefc4200a847eda4b1f6f991
+
+--- a/arguments/037.txt
++++ b/arguments/037.txt
+@@ -2,7 +2,7 @@
+ Title: Polonius is a portrait of Lord Burghley, Oxford's guardian and father-in-law
+ Category: The Case for Oxford
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 22, 38, 39
+ Advanced-By: looney1920, ogburn1984, anderson2005
