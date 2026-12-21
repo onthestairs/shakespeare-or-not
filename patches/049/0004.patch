@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 49
+Sequence: 4
+Date: 2026-12-21T10:56:58Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:a7ba6756a1b662678d7c3e7a01b34d0588ca05b394183ffb7c7aab8bb4961dfa
+
+--- a/arguments/049.txt
++++ b/arguments/049.txt
+@@ -2,7 +2,7 @@
+ Title: Jonson praised Bacon and Shakespeare in the same words, comparing each to "insolent Greece or haughty Rome"
+ Category: The Case for Bacon
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 41, 50, 51
+ Advanced-By: durninglawrence1910

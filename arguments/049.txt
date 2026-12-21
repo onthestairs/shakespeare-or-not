@@ -2,7 +2,7 @@ Argument: 49
 Title: Jonson praised Bacon and Shakespeare in the same words, comparing each to "insolent Greece or haughty Rome"
 Category: The Case for Bacon
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 41, 50, 51
 Advanced-By: durninglawrence1910
