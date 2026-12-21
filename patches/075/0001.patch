@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 75
+Sequence: 1
+Date: 2026-12-21T00:09:51Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add Waugh's reading of the Swan of Avon (review 2026-12-20, A8)
+Result: sha256:9c614b208c669cf4a7a2804c4c3921faee9f472c076b2455e0e7954537fdd8d5
+
+--- /dev/null
++++ b/arguments/075.txt
+@@ -0,0 +1,16 @@
++Argument: 75
++Title: Jonson's "Sweet Swan of Avon" means Hampton Court, not Stratford
++Category: The Case for Oxford
++Status: standing
++Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 25, 56, 64, 71
++Advanced-By: waugh2014
++
++In his poem in the First Folio, Ben Jonson calls the author "Sweet Swan of Avon". The phrase has been taken to mean the Avon at Stratford. Alexander Waugh argues that "Avon" was an ancient name for Hampton Court, the palace on the Thames where the King's Men played before Elizabeth and James, and cites John Leland and William Lambarde for the name. Jonson's swan is then the court poet of Hampton Court, which fits a courtier such as Oxford, not a man of Stratford [waugh2014].
++
++== Refutation ==
++
++Jonson's own lines distinguish the two rivers: "Sweet Swan of Auon! what a sight it were / To see thee in our waters yet appeare, / And make those flights vpon the bankes of Thames, / That so did take Eliza, and our Iames!" [folio1623]. The flights that took Elizabeth and James were made on the Thames, at court, and they are set against the swan's own river. On Waugh's reading the poem would say that the swan of the Thames palace should appear on the Thames.
++
++In the same volume Leonard Digges speaks of "thy Stratford Moniment" [folio1623], and Stratford stands on the Avon. Avon was one of the commonest river names in England, and an antiquarian's name for the site of a palace is a far less likely sense for a reader of 1623 than the river at the poet's birthplace and burial place.
