@@ -1,0 +1,31 @@
+Folio-Patch: 1
+Argument: 73
+Sequence: 1
+Date: 2026-12-21T00:09:44Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add the cumulative argument from the gaps (review 2026-12-20, A4)
+Result: sha256:165db285ea58ad756d2fcf009f94a19b71a5f0fed4ab027f1b55340c621978b9
+
+--- /dev/null
++++ b/arguments/073.txt
+@@ -0,0 +1,20 @@
++Argument: 73
++Title: The gaps in the record are each explicable, but not all together
++Category: The Documentary Record
++Status: standing
++Strength: moderate
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 1, 3, 5, 7, 9, 10, 11, 12, 13, 14, 25
++Advanced-By: price2001, sac2007, ogburn1984
++
++Diana Price and the Shakespeare Authorship Coalition do not rest their case on any one gap in the record. They argue from the gaps together. For the Stratford man there survives no manuscript (#1), no letter (#5), no record of his schooling (#12), no payment for writing, no book or literary property in his will (#3), no notice at his death (#10), and no record in Stratford of his being a writer in his lifetime (#11). His parents and one daughter signed with marks (#13, #14). Price compared the records of two dozen writers of the period under ten heads, and found every other writer with at least one record of a literary kind made in his lifetime, and the Stratford man with none [price2001].
++
++Each gap, they allow, has an innocent explanation: manuscripts were lost, letters were not kept, school registers do not survive. But every explanation must hold at once, and for the most celebrated writer of the age. The improbability of the whole, they argue, is far greater than that of any part, and splitting the case into its parts, as refutations do, hides it [price2001; sac2007].
++
++== Refutation ==
++
++The gaps are not independent. They share a cause: Shakespeare was a commoner who wrote for the commercial stage, the kind of writer whose papers were least often kept. Plays belonged to the companies and were worn out or lost (#1). Commoners' letters survived only by accident (#5). Elegies for playwrights were rare (#10). A shared cause makes the gaps occur together, and the chance of the whole is not the product of the chances of the parts.
++
++Measured against the same kind of writer, the record is not empty. This register's own studies found that Shakespeare was named as a writer in printed books of his lifetime about as often as the middle of the professional playwrights of Meres's list, less often than Jonson, Chapman or Drayton and more often than Kyd, Peele or Marlowe (#7), and that most of those playwrights went without a printed elegy (#10). Records that link the actor with the writing survive from his lifetime (#25), and the Folio and the Stratford monument link the writer with Stratford (#25, #30).
++
++Price's chart counts as literary only what she calls personal evidence, and excludes the title pages and printed allusions that name Shakespeare as a writer, on the ground that a name in print could be a pen name. That makes the chart a test of whether the name was a pen name only if that is already assumed. The refutation of each part rests in large measure on the loss of documents, and on probability, not on positive evidence, and the argument has force against a documentary record thinner than one would wish; but the gaps are of the kind expected for a playwright of his class.
