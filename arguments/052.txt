@@ -2,7 +2,7 @@ Argument: 52
 Title: Marlowe's death in 1593 was faked, and the name Shakespeare first appeared in print weeks later
 Category: The Case for Marlowe
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 53
 Advanced-By: hoffman1955

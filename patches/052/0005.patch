@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 52
+Sequence: 5
+Date: 2026-12-21T10:57:02Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:bc4fdc83b2246d7b5b0dd75074a135832cf79c08f2cc7083fd1322311b8a19a4
+
+--- a/arguments/052.txt
++++ b/arguments/052.txt
+@@ -2,7 +2,7 @@
+ Title: Marlowe's death in 1593 was faked, and the name Shakespeare first appeared in print weeks later
+ Category: The Case for Marlowe
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 53
+ Advanced-By: hoffman1955
