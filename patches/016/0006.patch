@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 16
+Sequence: 6
+Date: 2026-12-21T10:55:45Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:dc62020956583ecc6e7484c599fc2b26d3eb2cd91fc41eba9245110e2d606c14
+
+--- a/arguments/016.txt
++++ b/arguments/016.txt
+@@ -2,7 +2,7 @@
+ Title: The author read Latin sources that had not been translated into English
+ Category: Learning in the Works
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 12, 15, 17, 21
+ Advanced-By: greenwood1908, ogburn1984
