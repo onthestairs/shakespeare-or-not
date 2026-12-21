@@ -2,7 +2,7 @@ Argument: 69
 Title: Camden's history of Elizabeth's reign erases Oxford
 Category: Contemporary Testimony
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 46, 51
 Advanced-By: nir2026
