@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 31
+Sequence: 5
+Date: 2026-12-21T10:56:22Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:b6e909bfef192887f9a0c50c28ee83f7949a272cecce9907013405779f89ade5
+
+--- a/arguments/031.txt
++++ b/arguments/031.txt
+@@ -2,7 +2,7 @@
+ Title: The doggerel epitaph on the grave is unworthy of the poet
+ Category: Portraits and Monuments
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 30
+ Advanced-By: twain1909, ogburn1984
