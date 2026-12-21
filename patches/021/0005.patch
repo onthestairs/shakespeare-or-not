@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 21
+Sequence: 5
+Date: 2026-12-21T10:55:55Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:721586b704bfbb6a5d605f9ceee21f0d7c2c00c8c7f577d2a6f72b760d5b1935
+
+--- a/arguments/021.txt
++++ b/arguments/021.txt
+@@ -2,7 +2,7 @@
+ Title: The size of the author's vocabulary implies an exceptional education
+ Category: Learning in the Works
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 16
+ 

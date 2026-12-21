@@ -2,7 +2,7 @@ Argument: 21
 Title: The size of the author's vocabulary implies an exceptional education
 Category: Learning in the Works
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 16
 
