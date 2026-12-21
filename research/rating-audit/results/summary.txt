@@ -1,0 +1,62 @@
+77 arguments rated.
+Current:  negligible 30, weak 42, moderate 5, strong 0
+R1:       negligible 11, weak 50, moderate 16, strong 0
+R2:       negligible 13, weak 48, moderate 16, strong 0
+Adopted:  negligible 10, weak 50, moderate 17, strong 0
+
+R1 and R2 agree on 71 of 77 (92.2%); weighted kappa 0.87.
+R1 and R2 differ by two steps or more on 0.
+
+Adopted against current: 32 rise, 44 stay, 1 fall.
+Had the lower rating been adopted: 28 rise, 46 stay, 3 fall.
+The 18 arguments whose ratings the review criticised: 12 rise, 6 stay, 0 fall.
+
+By category (rise, stay, fall):
+  Contemporary Testimony: 4, 4, 0
+  Education and Family: 2, 2, 0
+  Learning in the Works: 4, 4, 0
+  Portraits and Monuments: 3, 0, 0
+  The Case for Bacon: 2, 6, 0
+  The Case for Derby: 1, 0, 0
+  The Case for Marlowe: 2, 0, 0
+  The Case for Mary Sidney: 1, 0, 0
+  The Case for Neville: 0, 1, 0
+  The Case for Oxford: 5, 14, 0
+  The Documentary Record: 2, 11, 1
+  The Name: 3, 0, 0
+  The Poems and Sonnets: 3, 2, 0
+
+Changed:
+  #4 negligible -> weak (R1 weak, R2 weak)
+  #7 moderate -> weak (R1 weak, R2 weak)
+  #9 weak -> moderate (R1 moderate, R2 moderate)
+  #12 weak -> moderate (R1 moderate, R2 moderate)
+  #13 negligible -> weak (R1 weak, R2 weak)
+  #16 weak -> moderate (R1 moderate, R2 moderate)
+  #18 negligible -> moderate (R1 moderate, R2 moderate)
+  #19 weak -> moderate (R1 moderate, R2 moderate)
+  #21 negligible -> weak (R1 negligible, R2 weak)
+  #23 negligible -> weak (R1 weak, R2 weak)
+  #24 weak -> moderate (R1 weak, R2 moderate)
+  #27 weak -> moderate (R1 moderate, R2 moderate)
+  #28 negligible -> weak (R1 weak, R2 weak)
+  #29 negligible -> weak (R1 weak, R2 weak)
+  #30 negligible -> weak (R1 weak, R2 weak)
+  #31 negligible -> weak (R1 weak, R2 weak)
+  #33 negligible -> weak (R1 weak, R2 weak)
+  #34 weak -> moderate (R1 moderate, R2 moderate)
+  #35 negligible -> weak (R1 weak, R2 weak)
+  #37 weak -> moderate (R1 moderate, R2 moderate)
+  #38 negligible -> weak (R1 weak, R2 weak)
+  #39 weak -> moderate (R1 moderate, R2 moderate)
+  #40 negligible -> weak (R1 weak, R2 weak)
+  #45 weak -> moderate (R1 moderate, R2 moderate)
+  #46 weak -> moderate (R1 moderate, R2 moderate)
+  #49 negligible -> weak (R1 weak, R2 weak)
+  #52 negligible -> weak (R1 weak, R2 weak)
+  #53 negligible -> weak (R1 weak, R2 negligible)
+  #54 weak -> moderate (R1 moderate, R2 weak)
+  #56 negligible -> weak (R1 weak, R2 weak)
+  #57 negligible -> weak (R1 weak, R2 weak)
+  #69 negligible -> weak (R1 weak, R2 weak)
+  #72 negligible -> weak (R1 weak, R2 weak)
