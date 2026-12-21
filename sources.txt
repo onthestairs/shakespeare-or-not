@@ -683,3 +683,15 @@ Short: Kepler 1606
 Author: Johannes Kepler
 Title: De Stella Nova in Pede Serpentarii
 Published: Prague: Paul Sessius, 1606
+
+Key: greg1931
+Short: Greg 1931
+Author: W. W. Greg
+Title: Dramatic Documents from the Elizabethan Playhouses
+Published: 2 vols. Oxford: Clarendon Press, 1931
+
+Key: werstine2013
+Short: Werstine 2013
+Author: Paul Werstine
+Title: Early Modern Playhouse Manuscripts and the Editing of Shakespeare
+Published: Cambridge: Cambridge University Press, 2013
