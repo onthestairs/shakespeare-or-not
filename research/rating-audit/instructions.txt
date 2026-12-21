@@ -1,0 +1,34 @@
+The instructions given to each rater, R1 (a fresh agent of Claude Opus 5.5) and R2 (a fresh agent of Claude Fable 5.1). Each was given its own copy of sheets.txt in its own directory, shortened here to BLIND, and wrote ratings.tsv there. The text is as given.
+
+You are rating a set of arguments against an assessment scale. Work carefully and independently.
+
+STRICT RULES
+- Read ONLY this file: BLIND/sheets.txt
+- Do NOT open, list or search any other file or directory, in particular nothing under /Users/austin/projects/. Do not use git. Do not search the web.
+- Write your answers to: BLIND/ratings.tsv
+
+THE FILE
+sheets.txt holds 77 arguments, each headed "=== Argument N: Title". Each gives an argument that someone other than William Shakespeare of Stratford-upon-Avon wrote the works attributed to him, as its proponents state it, followed after "== Refutation ==" by a refutation. Some refutations report studies; lines beginning "chart:" refer to charts you cannot see, and the text around them describes the result. Citations in square brackets point to sources you cannot see.
+
+THE SCALE
+Rate how well each argument survives its refutation, on this scale:
+
+- strong: the refutation leaves a substantial difficulty unanswered.
+- moderate: the refutation answers the argument only by appeal to probability or to the loss of documents, not by positive evidence; or its documentary or textual evidence answers only part of the argument.
+- weak: the refutation answers the whole argument with documentary or textual evidence. Evidence that the feature on which the argument relies was common at the time counts as such evidence.
+- negligible: the argument rests on a misreading of its evidence, on a factual error, or on a method that could produce any conclusion.
+
+The register's own studies are evidence like any other. Where a refutation reports a study, judge what its result shows about the argument.
+
+HOW TO JUDGE
+- Rate the argument as stated, in its strongest form, not a weaker version of it.
+- Judge whether the evidence the refutation cites actually answers the argument. Do not take the refutation's own conclusions, adjectives or summaries on trust: if it asserts more than its evidence shows, or answers only part of the argument, rate accordingly.
+- You may assume that the facts and quotations given are accurately reported, but not that they mean what the refutation says they mean.
+- Use the whole scale. There is no expected distribution.
+
+WHAT TO DO
+Write ratings.tsv with the header "argument\trating\tclause\treason" and one row for each of the 77 arguments, in order, where:
+- rating is one of strong, moderate, weak, negligible;
+- clause is the part of the scale that decides it, in a few words (for example "only part answered", "loss of documents", "feature common", "misreading");
+- reason is one or two sentences.
+Then reply with the number of arguments at each rating, and the three you found hardest to rate, in one short paragraph.
