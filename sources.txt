@@ -695,3 +695,43 @@ Short: Werstine 2013
 Author: Paul Werstine
 Title: Early Modern Playhouse Manuscripts and the Editing of Shakespeare
 Published: Cambridge: Cambridge University Press, 2013
+
+Key: waugh2014
+Short: Waugh 2014
+Author: Alexander Waugh
+Title: The True Meaning of Ben Jonson's Phrase "Sweet Swan of Avon!"
+In: The Oxfordian 16 (2014), 97–103
+URL: https://shakespeareoxfordfellowship.org/wp-content/uploads/Waugh.Swan-of-Avon.pdf
+
+Key: waugh2017
+Short: Waugh 2017
+Author: Alexander Waugh
+Title: Shakespeare's Grave
+Published: Lecture, Shakespeare's Globe, London, 29 October 2017
+Note: Reported in the press; a recording was published on YouTube.
+
+Key: chiljan2011
+Short: Chiljan 2011
+Author: Katherine Chiljan
+Title: Shakespeare Suppressed: The Uncensored Truth about Shakespeare and His Works
+Published: San Francisco: Faire Editions, 2011
+
+Key: jimenez2018
+Short: Jiménez 2018
+Author: Ramón Jiménez
+Title: Shakespeare's Apprenticeship: Identifying the Real Playwright's Earliest Works
+Published: Jefferson, NC: McFarland, 2018
+
+Key: nashe1589
+Short: Nashe 1589
+Author: Thomas Nashe
+Title: "To the Gentlemen Students of Both Universities", in Robert Greene, Menaphon
+Published: London: Sampson Clarke, 1589
+Note: Quoted from the edition of 1616 in EEBO-TCP Phase I (A02135).
+
+Key: troilus1609
+Short: Troilus 1609
+Author: William Shakespeare
+Title: The Famous Historie of Troylus and Cresseid
+Published: London: G. Eld for R. Bonian and H. Walley, 1609
+Note: The epistle "A neuer writer, to an euer reader" is in the second issue.
