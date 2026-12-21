@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 57
+Sequence: 3
+Date: 2026-12-21T10:57:17Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:0a447fe55cb21ed139cd43a30ac5c9813e7b233d2b4e422e8f0f3365497fa9a6
+
+--- a/arguments/057.txt
++++ b/arguments/057.txt
+@@ -2,7 +2,7 @@
+ Title: John Davies called Shakespeare "our English Terence", and Terence was said to be a front for noblemen
+ Category: Contemporary Testimony
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 26, 46, 51
+ Advanced-By: nir2023b, nir2023c, ogburn1984

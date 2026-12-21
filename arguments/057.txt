@@ -2,7 +2,7 @@ Argument: 57
 Title: John Davies called Shakespeare "our English Terence", and Terence was said to be a front for noblemen
 Category: Contemporary Testimony
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 26, 46, 51
 Advanced-By: nir2023b, nir2023c, ogburn1984
