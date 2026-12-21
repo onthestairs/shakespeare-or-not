@@ -1,0 +1,16 @@
+Argument: 76
+Title: The 1609 epistle to Troilus and Cressida shows that the plays belonged to "grand possessors"
+Category: The Case for Oxford
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 34, 40
+Advanced-By: ogburn1984, anderson2005
+
+The second issue of the quarto of _Troilus and Cressida_ (1609) carries an epistle headed "A neuer writer, to an euer reader". It says that the play was "neuer stal'd with the Stage, neuer clapper-clawd with the palmes of the vulger", and that the reader should "thanke fortune for the scape it hath made amongst you. Since by the grand possessors wills I beleeue you should haue prayd for them rather then beene prayd" [troilus1609]. Oxfordians read the "grand possessors" as noble owners of the author's papers, which would make no sense for a living actor-playwright, and connect the epistle's "euer" with the "euer-liuing" of the Sonnets' dedication in the same year (#34) and with the name of de Vere [ogburn1984; anderson2005].
+
+== Refutation ==
+
+The usual reading is that the possessors were the King's Men, who owned the play and did not want it printed, and that the publishers, Bonian and Walley, had obtained a copy without them. Their epistle boasts of the scoop, and "grand" is a sneer at the company's self-importance, in the manner of booksellers' prefaces. The claim that the play was never staged is a selling point, and it contradicts the first issue's title page, which says that it was "acted by the Kings Maiesties seruants at the Globe" [troilus1609; chambers1930, vol. 1].
+
+Plays were the property of the companies, not of their authors (#1), so the owner of the manuscript would not be the author even if the author were living. "Euer" is a common word, and the play on "neuer" and "euer" is the publisher's joke on the novelty of the play. Nothing in the epistle names or describes a nobleman.
