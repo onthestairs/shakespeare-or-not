@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 1
+Sequence: 5
+Date: 2026-12-21T00:01:26Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: name the surviving author-written playbooks; say Hand D is not universally accepted (review 2026-12-20, A9)
+Result: sha256:7cf666343034f403d0ff2f4904686c90853d994b823be17825499a5182657bb4
+
+--- a/arguments/001.txt
++++ b/arguments/001.txt
+@@ -13,6 +13,6 @@
+ 
+ == Refutation ==
+ 
+-The survival rate of dramatic manuscripts from the period is extremely low for every playwright. Play scripts were the property of the acting company, were worn out in use, and had no value once printed. Of the several hundred plays performed in the London playhouses between 1590 and 1642, only a small number survive in manuscript, and almost none in the author's own hand. No literary manuscript survives for Christopher Marlowe or Thomas Kyd apart from a disputed single leaf of Marlowe's _The Massacre at Paris_ [chambers1923, vol. 3].
++The survival rate of dramatic manuscripts from the period is extremely low for every playwright. Play scripts were the property of the acting company, were worn out in use, and had no value once printed. Of the several hundred plays performed in the London playhouses between 1590 and 1642, only a small number survive in manuscript, and only a handful in the author's own hand: among them Anthony Munday's _John a Kent and John a Cumber_, Thomas Heywood's _The Captives_, Philip Massinger's _Believe as You List_ and Thomas Middleton's autograph copy of _A Game at Chess_ [greg1931; werstine2013]. Most playwrights of the period, Shakespeare among them, have none. No literary manuscript survives for Christopher Marlowe or Thomas Kyd apart from a disputed single leaf of Marlowe's _The Massacre at Paris_ [chambers1923, vol. 3].
+ 
+-Moreover, there is a strong case that one manuscript does survive. Three pages of the collaborative play _Sir Thomas More_ (British Library, Harley MS 7368), in the hand known as "Hand D", were attributed to Shakespeare on palaeographic, orthographic and stylistic grounds in 1923 [pollard1923]. The attribution has been widely accepted, and the play is now included in standard editions of the works [wells1987; edmondson2013].
++Moreover, there is a strong case that one manuscript does survive. Three pages of the collaborative play _Sir Thomas More_ (British Library, Harley MS 7368), in the hand known as "Hand D", were attributed to Shakespeare on palaeographic, orthographic and stylistic grounds in 1923 [pollard1923]. The attribution has been widely, though not universally, accepted; Diana Price is among those who dispute it [price2001], and the play is now included in standard editions of the works [wells1987; edmondson2013].
