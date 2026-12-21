@@ -2,7 +2,7 @@ Argument: 40
 Title: The plays can all be dated before Oxford's death in 1604
 Category: The Case for Oxford
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 34
 Advanced-By: ogburn1984, anderson2005, stritmatter2007, nir2026

@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 40
+Sequence: 11
+Date: 2026-12-21T10:56:47Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:3bd0f7efe6df3022458db8d55c2afc53b83f052e38a896e56b35292d2b9cf783
+
+--- a/arguments/040.txt
++++ b/arguments/040.txt
+@@ -2,7 +2,7 @@
+ Title: The plays can all be dated before Oxford's death in 1604
+ Category: The Case for Oxford
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 34
+ Advanced-By: ogburn1984, anderson2005, stritmatter2007, nir2026
