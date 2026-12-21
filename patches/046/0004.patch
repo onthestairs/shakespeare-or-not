@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 46
+Sequence: 4
+Date: 2026-12-21T10:56:55Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:6255f740fa73e7f9fad8461c98e1f6ce30ad042e64d53efb4c7d87b94db90bff
+
+--- a/arguments/046.txt
++++ b/arguments/046.txt
+@@ -2,7 +2,7 @@
+ Title: Contemporaries named Oxford as an excellent writer whose work was concealed
+ Category: The Case for Oxford
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 47, 48
+ Advanced-By: looney1920, ogburn1984, anderson2005

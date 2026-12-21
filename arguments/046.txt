@@ -2,7 +2,7 @@ Argument: 46
 Title: Contemporaries named Oxford as an excellent writer whose work was concealed
 Category: The Case for Oxford
 Status: standing
-Strength: weak
+Strength: moderate
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 47, 48
 Advanced-By: looney1920, ogburn1984, anderson2005
