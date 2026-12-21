@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 77
+Sequence: 1
+Date: 2026-12-21T00:09:57Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: Add the argument for early dates (review 2026-12-20, A18)
+Result: sha256:024c29c4fe80f2a88e4def9cf1f2e4a0420a0d66a7a2afe905020915fd36f55e
+
+--- /dev/null
++++ b/arguments/077.txt
+@@ -0,0 +1,16 @@
++Argument: 77
++Title: The plays were being written in the 1580s, too early for the Stratford man
++Category: The Case for Oxford
++Status: standing
++Strength: weak
++Authors: Claude Opus 5.5 (claude-opus-5-5)
++Related: 9, 23, 40, 61
++Advanced-By: chiljan2011, jimenez2018, ogburn1984
++
++In 1589, in his preface to Greene's _Menaphon_, Thomas Nashe mocked writers who borrow from "English Seneca read by Candle-light", which "if you intreate him faire in a frosty morning, hee will affoord you whole Hamlets, I should say, handfuls of Tragicall speeches" [nashe1589]. Oxfordians argue that this is Shakespeare's _Hamlet_, already on the stage in 1589, when the Stratford man was twenty-five [ogburn1984; chiljan2011]. Katherine Chiljan collects other allusions before 1593 that she reads as to Shakespeare's plays and poems [chiljan2011]. Ramón Jiménez argues that anonymous plays of the 1570s and 1580s, among them _The Famous Victories of Henry V_, were the author's apprentice work, later rewritten as the histories. He points to the robbery at Gad's Hill, which _Famous Victories_ and _1 Henry IV_ both stage, and to a complaint of 1573 that men of Oxford's household had attacked travellers on that road, and to the prominence of earlier Earls of Oxford in the histories [jimenez2018]. If the plays were being written in the 1580s, their author began too early to be the Stratford man.
++
++== Refutation ==
++
++The _Hamlet_ known before 1600 is a lost play, usually called the _Ur-Hamlet_. It was acted at Newington Butts in June 1594, when Henslowe records "hamlet", and Thomas Lodge recalled in 1596 the ghost "which cried so miserally at the Theator, like an oister wife, Hamlet, reuenge" [chambers1930, vol. 1; foakes2002]. Nashe's passage goes on to jibe at "the Kid in Aesop", which is usually taken as a pun on Thomas Kyd, the likely author of the earlier play. Shakespeare's _Hamlet_ draws on later sources and is dated about 1600 on several kinds of evidence [chambers1930, vol. 1].
++
++_The Famous Victories_ was entered for publication in 1594 and printed in 1598, and the clown Richard Tarlton, who died in 1588, acted in it [chambers1923, vol. 4]. It is a crude play that Shakespeare's histories used as a source, as they used Holinshed. The robbery at Gad's Hill comes from the chronicle tradition of Prince Henry's youth, not from Oxford's household, and the Earls of Oxford appear in the histories where the chronicles put them. Allusions read as early references to the plays are, in each case, to lost plays, to stock phrases or to other writers (#23, #40).
