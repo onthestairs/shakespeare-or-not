@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 39
+Sequence: 4
+Date: 2026-12-21T00:02:11Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: state Stritmatter's statistical claim and answer it (review 2026-12-20, A30)
+Result: sha256:80277532018d4fc635a34723a3dd2f126d26b6cebb9391cd48b7efc35c0254b4
+
+--- a/arguments/039.txt
++++ b/arguments/039.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-Critics have pointed out that most of the marked passages have no counterpart in the plays. Many of Shakespeare's most frequent biblical allusions, as catalogued by Naseeb Shaheen, are not marked. Many of the overlaps that do exist involve passages familiar to every churchgoer through the liturgy and the Book of Common Prayer, which any writer of the period might allude to [shaheen1999; shapiro2010].
++Stritmatter's case is statistical: among the verses Shakespeare alludes to most often, as catalogued by Shaheen, the share that is marked is far higher than among verses generally [stritmatter2001]. That most of the marked passages have no counterpart in the plays, as critics have said, does not answer it. Many of Shakespeare's most frequent biblical allusions, as catalogued by Naseeb Shaheen, are not marked. Many of the overlaps that do exist involve passages familiar to every churchgoer through the liturgy and the Book of Common Prayer, which any writer of the period might allude to [shaheen1999; shapiro2010]. The verses a writer cites most often are the best-known ones, and those are the ones any devout reader was most likely to mark. The comparison the argument needs is with other marked Bibles of the period, and it has not been made.
+ 
+-It has not been established that the marks are in Oxford's hand, or that they were made by a single reader. Even if Oxford marked the Bible, owning and reading a Bible in common use is evidence only that he shared the religious culture of his time.
++Whether the marks are in Oxford's hand, or were made by a single reader, is disputed: Stritmatter cites palaeographic opinion that they are his [stritmatter2001], and it has not been generally accepted. Even if Oxford marked the Bible, owning and reading a Bible in common use is evidence only that he shared the religious culture of his time.
