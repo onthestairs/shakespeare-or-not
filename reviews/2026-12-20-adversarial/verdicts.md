@@ -155,3 +155,10 @@ Step 3. Five arguments added, each in its proponents' form with a refutation, an
 - §77: early dates (A18), rated _weak_.
 
 These ratings are the analyst's, made before the rating audit, and the audit will cover them like the rest.
+
+Step 4: the rating audit (research/rating-audit), registered 2026-12-21.
+- The scale was revised before any rating.
+- Two independent raters, Claude Opus 5.5 and Claude Fable 5.1, rated blind.
+- Where they differed, the higher rating was adopted.
+- Result: 32 ratings rose, 44 stayed and 1 fell (#7, moderate to weak).
+- Each change was recorded as its own revision.
