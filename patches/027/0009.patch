@@ -1,0 +1,27 @@
+Folio-Patch: 1
+Argument: 27
+Sequence: 9
+Date: 2026-12-21T10:56:07Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:6a6a0225493a303ce65ced3cd9b96900a35be4ed3276f0f57588f8c3008732a2
+
+--- a/arguments/027.txt
++++ b/arguments/027.txt
+@@ -2,7 +2,7 @@
+ Title: The hyphenated form "Shake-speare" signals a pseudonym
+ Category: The Name
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 26, 28
+ Advanced-By: durninglawrence1910, ogburn1984
+@@ -23,6 +23,6 @@
+ 
+ chart: hyphenation
+ 
+-The hyphen may follow the shape of the name: a surname that reads as an action and a weapon may have invited it, whether the bearer was real or invented. That rests on Breakspeare alone, though, and the study was not designed to test it. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. If the shape of the name explains the hyphen, an argument from the hyphen alone would also make Breakspeare a pseudonym; but one name is too little to show this, and two other names of the same shape in the study, Wagstaffe and Turnbull, were rarely hyphenated. The count gives the argument some support, since "Shakespeare" was hyphenated far more often than most real surnames, and its strength is set at weak. But a hyphen alone cannot show that a name was invented.
++The hyphen may follow the shape of the name: a surname that reads as an action and a weapon may have invited it, whether the bearer was real or invented. That rests on Breakspeare alone, though, and the study was not designed to test it. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. If the shape of the name explains the hyphen, an argument from the hyphen alone would also make Breakspeare a pseudonym; but one name is too little to show this, and two other names of the same shape in the study, Wagstaffe and Turnbull, were rarely hyphenated. The count gives the argument some support, since "Shakespeare" was hyphenated far more often than most real surnames. By the table registered for that study, the result was weak; under the scale the argument is rated moderate. But a hyphen alone cannot show that a name was invented.
+ 
+ Contemporaries who played on the name treated it as belonging to a real man called Will. Thomas Heywood wrote "Mellifluous _Shake-speare_, whose inchanting Quill / Commanded Mirth or Passion, was but _Will_" [heywood1635]. The poet himself puns on "Will" in Sonnets 135 and 136 ("my name is Will") (#35).
