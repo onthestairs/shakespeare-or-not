@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 13
+Sequence: 4
+Date: 2026-12-21T10:55:41Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:4ec6c77d2da8241f18388eadd2f899c8ff3e3abdf4e84d05fc5a23723551c3e4
+
+--- a/arguments/013.txt
++++ b/arguments/013.txt
+@@ -2,7 +2,7 @@
+ Title: Shakespeare's parents signed with marks and were presumably illiterate
+ Category: Education and Family
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 14
+ Advanced-By: twain1909, price2001

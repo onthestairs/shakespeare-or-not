@@ -2,7 +2,7 @@ Argument: 13
 Title: Shakespeare's parents signed with marks and were presumably illiterate
 Category: Education and Family
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 14
 Advanced-By: twain1909, price2001
