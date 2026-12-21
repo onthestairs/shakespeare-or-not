@@ -2,7 +2,7 @@ Argument: 28
 Title: The Stratford man spelled his name "Shakspere", unlike the author "Shakespeare"
 Category: The Name
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 2, 27
 Advanced-By: greenwood1908, ogburn1984
