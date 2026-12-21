@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 4
+Sequence: 4
+Date: 2026-12-21T10:55:15Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:c53c7ec511c19e6323ae44e995ec53906a64b4d5aa6b50aeabf641f11d9ddf26
+
+--- a/arguments/004.txt
++++ b/arguments/004.txt
+@@ -2,7 +2,7 @@
+ Title: The will's only mention of his wife is the bequest of the "second best bed"
+ Category: The Documentary Record
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 3
+ Advanced-By: ogburn1984, price2001
