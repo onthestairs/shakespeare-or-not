@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 38
+Sequence: 5
+Date: 2026-12-21T10:56:40Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:d0addba1d30ae53ba194deb2cf655dfc551eb67b83fda0741d1f1f7f0d15ad87
+
+--- a/arguments/038.txt
++++ b/arguments/038.txt
+@@ -2,7 +2,7 @@
+ Title: Hamlet's capture by pirates repeats an episode from Oxford's life
+ Category: The Case for Oxford
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 37
+ Advanced-By: ogburn1984, anderson2005
