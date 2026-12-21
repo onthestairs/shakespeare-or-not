@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 53
+Sequence: 5
+Date: 2026-12-21T10:57:06Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:6ee7ce373dd01cfbd1750b403b08f5c6e74ed2e8d3974ba54b6110334c5bada3
+
+--- a/arguments/053.txt
++++ b/arguments/053.txt
+@@ -2,7 +2,7 @@
+ Title: Mendenhall's word-length measurements found Marlowe's style indistinguishable from Shakespeare's
+ Category: The Case for Marlowe
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 52
+ Advanced-By: hoffman1955
