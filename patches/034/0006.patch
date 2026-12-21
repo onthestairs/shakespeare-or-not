@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 34
+Sequence: 6
+Date: 2026-12-21T10:56:29Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:5c9cc68f7fe33b198619d0d07cb10c5ff060815f95a8e88eb3387b32308a0562
+
+--- a/arguments/034.txt
++++ b/arguments/034.txt
+@@ -2,7 +2,7 @@
+ Title: The Sonnets' dedication to "our ever-living poet" implies the author was dead in 1609
+ Category: The Poems and Sonnets
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 35, 40
+ Advanced-By: looney1920, ogburn1984, anderson2005

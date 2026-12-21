@@ -2,7 +2,7 @@ Argument: 34
 Title: The Sonnets' dedication to "our ever-living poet" implies the author was dead in 1609
 Category: The Poems and Sonnets
 Status: standing
-Strength: weak
+Strength: moderate
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 35, 40
 Advanced-By: looney1920, ogburn1984, anderson2005
