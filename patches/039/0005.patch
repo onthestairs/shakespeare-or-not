@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 39
+Sequence: 5
+Date: 2026-12-21T10:56:44Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:d05774e8a6b8cdc8256f55abbfd23fb1d883160209d913bf3df6bbc68291755d
+
+--- a/arguments/039.txt
++++ b/arguments/039.txt
+@@ -2,7 +2,7 @@
+ Title: The verses marked in Oxford's Geneva Bible correspond to the biblical allusions in the plays
+ Category: The Case for Oxford
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 37
+ Advanced-By: stritmatter2001, anderson2005
