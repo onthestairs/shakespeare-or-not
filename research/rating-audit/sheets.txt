@@ -1,0 +1,910 @@
+=== Argument 1: No manuscript of any play or poem survives in Shakespeare's hand
+
+Not one manuscript of the thirty-six plays in the First Folio, of the narrative poems, or of the Sonnets survives in the handwriting of William Shakespeare. No draft, fair copy, commonplace book or fragment of verse has been found among the papers of Stratford-upon-Avon or of his London associates. The only writing in his hand that is undisputed consists of six signatures on legal documents (#2) [chambers1930, vol. 2].
+
+Anti-Stratfordians argue that the complete disappearance of the working papers of so prolific a writer, who died wealthy, in his own house, with literate heirs, is more easily explained if he was never the author [greenwood1908; price2001].
+
+== Refutation ==
+
+The survival rate of dramatic manuscripts from the period is extremely low for every playwright. Play scripts were the property of the acting company, were worn out in use, and had no value once printed. Of the several hundred plays performed in the London playhouses between 1590 and 1642, only a small number survive in manuscript, and only a handful in the author's own hand: among them Anthony Munday's _John a Kent and John a Cumber_, Thomas Heywood's _The Captives_, Philip Massinger's _Believe as You List_ and Thomas Middleton's autograph copy of _A Game at Chess_ [greg1931; werstine2013]. Most playwrights of the period, Shakespeare among them, have none. No literary manuscript survives for Christopher Marlowe or Thomas Kyd apart from a disputed single leaf of Marlowe's _The Massacre at Paris_ [chambers1923, vol. 3].
+
+Moreover, there is a strong case that one manuscript does survive. Three pages of the collaborative play _Sir Thomas More_ (British Library, Harley MS 7368), in the hand known as "Hand D", were attributed to Shakespeare on palaeographic, orthographic and stylistic grounds in 1923 [pollard1923]. The attribution has been widely, though not universally, accepted; Diana Price is among those who dispute it [price2001], and the play is now included in standard editions of the works [wells1987; edmondson2013].
+
+=== Argument 2: The six authenticated signatures are abbreviated, inconsistently spelled and unpractised
+
+Six signatures are accepted as Shakespeare's own: one on his deposition in the suit of Bellott v. Mountjoy (11 May 1612); two on the conveyance and the mortgage of the Blackfriars Gatehouse (10 and 11 March 1613); and three on the three sheets of his will (25 March 1616) [chambers1930, vol. 2; schoenbaum1977].
+
+They are written in a cramped secretary hand. Several are abbreviated, no two are spelled alike, and none uses the form "Shakespeare" that appears on the printed works. Anti-Stratfordians argue that they look like the signatures of a man who seldom wrote, not of a professional writer whose working day consisted of producing thousands of lines of verse [price2001; sac2007].
+
+== Refutation ==
+
+Abbreviation was normal practice on legal instruments, and the deed and mortgage each provide only a narrow strip of parchment (the seal tag) for the signature. Spelling of personal names was not fixed in the period. Contemporaries such as Christopher Marlowe and Walter Ralegh are recorded under several spellings, and Ralegh signed his own name in more than one form [schoenbaum1977; mccrea2005].
+
+The three signatures on the will were written about four weeks before Shakespeare's death, apparently during illness, and are the shakiest; they are poor evidence of his normal hand. Palaeographers who compared the signatures with the Hand D pages of _Sir Thomas More_ found distinctive letter forms in common [pollard1923]. Since that comparison was one of the grounds for giving Hand D to Shakespeare (#1), the two cannot be used to support each other; the attribution rests also on spelling and style. The quality of a person's signature is in any case no measure of literary ability.
+
+=== Argument 3: Shakespeare's will mentions no books, manuscripts or literary property
+
+Shakespeare's will, dated 25 March 1616 and running to three sheets, disposes in detail of houses and land, money, plate, a sword, clothing, a broad silver-gilt bowl and his beds. It makes no mention of books, play manuscripts, unpublished works such as the eighteen plays first printed in the First Folio of 1623, or shares in the Globe and Blackfriars playhouses [chambers1930, vol. 2].
+
+Anti-Stratfordians argue that a man of letters would surely have owned books (the plays draw on scores of them) and would have made some provision for his unpublished writings. Mark Twain's comment was that the will "names in minute detail" household goods but "not a book" [twain1909; price2001].
+
+== Refutation ==
+
+The will leaves "all the rest of my goodes Chattels, Leases, plate, Jewels & household stuffe" to John Hall and Susanna Hall, the residuary legatees. Books would have passed with the residue, and would have been listed only in the inventory of the estate, which does not survive [schoenbaum1977; chambers1930, vol. 2].
+
+The manuscripts of plays written for the King's Men belonged to the company, not to the author. That is why the unpublished plays could be printed in 1623 by his fellows Heminge and Condell, who are themselves remembered in the will (#25). No provision for them was needed or possible [schoenbaum1977]. His shares in the playhouses do not appear because he had apparently disposed of them before his death, as sharers commonly did on retirement [honan1998].
+
+=== Argument 4: The will's only mention of his wife is the bequest of the "second best bed"
+
+Anne Shakespeare is named once in her husband's will, in a line added between the lines of the third sheet:
+
+> Item I gyve unto my wief my second best bed with the furniture
+
+Anti-Stratfordians cite the bequest, together with the will's businesslike treatment of money and property, as evidence of a coldly commercial man at odds with the author of the Sonnets and the love scenes of the plays [ogburn1984; price2001].
+
+== Refutation ==
+
+The bequest is uninformative about Shakespeare's character, and even less so about authorship. Under common law a widow was entitled to dower, a life interest in a third of her husband's estate, without any mention in his will. The best bed in a substantial house was commonly kept for guests, so the second-best bed was very probably the marital bed, and bequests of a particular bed to a spouse are found in other wills of the period [schoenbaum1977; greenblatt2004].
+
+In any event, the claim that a great poet must have written a tender will assumes a link between private documents and literary achievement that the lives of other writers do not bear out.
+
+=== Argument 5: No letter by Shakespeare survives, and the only letter addressed to him concerns a loan
+
+No personal letter written by William Shakespeare is known. The only surviving letter addressed to him was written by Richard Quiney of Stratford, in London on 25 October 1598, to "my Loveinge good ffrend & contreymann Mr Wm. Shackespere", asking for help in raising £30. It was found among Quiney's own papers and so was apparently never sent [chambers1930, vol. 2; schoenbaum1977].
+
+Anti-Stratfordians contrast this with the voluminous correspondence of literary contemporaries, and argue that the one document in which a townsman addresses Shakespeare concerns money and not literature [price2001].
+
+== Refutation ==
+
+Personal letters from professional playwrights of the period are rare. None survives from Marlowe or John Webster, and from Thomas Dekker there is a single letter, to Edward Alleyn, written from the King's Bench prison in 1616 and kept among Alleyn's papers at Dulwich. Thomas Kyd's two letters survive only because they concerned a Privy Council investigation. Correspondence was kept by families and institutions with archives, chiefly the aristocracy and the state, and a commoner's letters had little chance of preservation [mccrea2005; shapiro2010].
+
+The Quiney letter shows that a Stratford townsman in London in 1598 regarded Shakespeare as a man of means and a friend, which is consistent with what is known of the London actor-sharer of the Lord Chamberlain's Men. It is not evidence about who wrote the plays.
+
+=== Argument 6: The documented life is that of a grain-hoarder, moneylender and litigant
+
+The records of Shakespeare's life in Stratford are commercial. A survey of corn and malt taken in February 1598, during a period of dearth, lists him holding ten quarters of malt. In 1604 he sued the apothecary Philip Rogers for 35s. 10d. owed for malt, together with a loan of 2s. In 1608–09 he pursued John Addenbrooke for a debt of £6. In 1597 he bought New Place, the second-largest house in the town, and in 1605 he paid £440 for a share of the Stratford tithes [schoenbaum1977; chambers1930, vol. 2].
+
+Mark Twain argued that the surviving documents describe a provincial businessman and nothing else; Price argues that this record is incompatible with the author's life of literary study [twain1909; price2001].
+
+== Refutation ==
+
+The records that survive from any life of the period are overwhelmingly legal and financial, because those are the documents that institutions such as courts, borough councils and tax collectors kept. A literary career was recorded differently: on title pages, in the Stationers' Register, in court Revels accounts and in comments by other writers, and Shakespeare's is so recorded (#7) [schoenbaum1977].
+
+Prosperity from the theatre was expected to be invested at home. Edward Alleyn, the leading actor of the Admiral's Men, bought the manor of Dulwich, and Philip Henslowe lent money and dealt in property. There is no contradiction between business sense and authorship [foakes2002; mccrea2005].
+
+=== Argument 7: Shakespeare alone among his contemporaries leaves no personal literary paper trail
+
+Diana Price compiled a chart of twenty-five writers of the period and searched for ten kinds of documentary evidence that was personal and literary and dated from the writer's lifetime: evidence of education, correspondence on literary matters, evidence of payment for writing, a direct relationship with a patron, original manuscripts, handwritten inscriptions, commendatory verses, books owned, notice at death, and records showing the person to have been a writer. She concludes that Shakespeare is the only writer for whom no such evidence exists in any category [price2001].
+
+== Refutation ==
+
+The result depends on how the categories are defined. Price excludes title pages, the Stationers' Register, and the many printed allusions that name Shakespeare as a writer. These are exactly the kinds of evidence by which the careers of most of her other writers are known [shapiro2010; edmondson2013].
+
+Records from Shakespeare's lifetime that name him as a writer include Francis Meres's _Palladis Tamia_ (1598), which lists twelve of his plays and mentions his "sugred Sonnets among his private friends". The Revels Accounts for 1604–05 record court performances of plays by "Shaxberd". Thomas Heywood's _Apology for Actors_ (1612) reports that the author of poems misattributed to him was "much offended" with the printer Jaggard [heywood1612]. Sir George Buc, Master of the Revels, annotated a copy of _George a Greene_ with information obtained from "W. Sh." about its authorship [chambers1930, vol. 2; edmondson2013].
+
+This register's own study (research/paper-trail) tested the comparison on the refutation's own ground: printed books of each playwright's lifetime, by other people, that name him as a writer. Against sixteen other professional playwrights named by Meres, searched in EEBO-TCP Phase I for 1586–1616, Shakespeare ranked thirteenth, named as a writer in four texts (England's Parnassus, England's Helicon, Camden's Remaines and Freeman's epigram "To Master W: Shakespeare"), against sixteen for Jonson and fifteen for Chapman. The search missed tributes it should have found, among them Weever's "Honie-tong'd Shakespeare" (1599), Barnfield's "hony-flowing Vaine" (1605) and Webster's "M. Shake-speare" (1612). The same faults bear on every playwright, and the others' misses were not looked for, so what correcting them would do to the ranking is unknown; the registered result stands. Shakespeare was named as a writer in print in his lifetime, by strangers as well as friends; on this search, less often than most of his fellows.
+
+A registered follow-up (research/paper-trail-2), which could not change this rating, repeated the search with its faults corrected for every playwright and had the texts coded by an independent reader. Shakespeare rose to ninth of seventeen, named as a writer in eight texts, level with Lyly, just behind Munday, and behind Jonson, Chapman, Drayton, Daniel, Nashe and Greene; starting each playwright's count at his first printed work, he ranks seventh. He was neither alone in lacking a printed record as a writer nor ahead of most of his fellows, but in the middle of the field.
+
+=== Argument 8: Henslowe's diary, which records payments to dozens of playwrights, never names Shakespeare
+
+The account book of the theatre owner Philip Henslowe, covering 1592 to 1609, is the single most important record of the business of playwriting in the period. It records payments to some two dozen playwrights, including Ben Jonson, Thomas Dekker, Henry Chettle, Michael Drayton, Anthony Munday and John Webster. Shakespeare's name does not appear in it [foakes2002; price2001].
+
+== Refutation ==
+
+Henslowe's diary records the business of the companies Henslowe financed, chiefly the Lord Admiral's Men at the Rose. From 1594 Shakespeare was a sharer in, and the principal dramatist of, the rival Lord Chamberlain's Men, whose business papers have not survived. His absence from a competitor's accounts is to be expected [chambers1923, vol. 2; foakes2002].
+
+The diary does record performances of plays that may be his, including "harey the vj" in March 1592, which is plausibly the first part of _Henry VI_ [foakes2002; wells1987].
+
+=== Argument 9: No record explains how a glover's son acquired his learning during the "lost years" of 1585–1592
+
+After the baptism of his twins, Hamnet and Judith, at Stratford on 2 February 1585, Shakespeare disappears from the record until Robert Greene's attack on an "upstart Crow" in 1592 (#23). Twain argued that the biographers filled these years with conjecture. Anti-Stratfordians hold that no documented period exists in which he could have acquired the knowledge of law, languages, court manners and foreign places displayed in the plays [twain1909; greenwood1908].
+
+== Refutation ==
+
+The gap is not complete. In 1588 he is named with his parents in a suit in the Court of Queen's Bench, John Shakespeare v. John Lambert, over the Arden property of Asbies [schoenbaum1977]. Gaps of several years are normal in the documentary lives of commoners of the period, and comparable gaps exist for other dramatists.
+
+Early testimony also fills it in part. John Aubrey recorded, on the authority of the actor William Beeston, whose father had been a member of Shakespeare's company, that Shakespeare "had been in his younger yeares a Schoolmaster in the Countrey" [aubrey1898, vol. 2]. Scholars have also proposed service in a Lancashire Catholic household, identifying him with the "William Shakeshafte" named in the will of Alexander Hoghton (1581) [honigmann1985]. More fundamentally, the learning in the plays is the kind available from a grammar-school education and from wide reading (#12, #16), which needs no special period of study.
+
+=== Argument 10: Shakespeare's death in 1616 passed without public notice or published elegy
+
+William Shakespeare died at Stratford on 23 April 1616 and was buried in Holy Trinity Church. No elegy was published at his death, no notice survives in the letters of courtiers and news-writers, and he was not buried in Westminster Abbey. Francis Beaumont, who died the same spring, was buried in the Abbey. The first printed tributes appeared seven years later in the First Folio [price2001; sac2007].
+
+Anti-Stratfordians argue that the death of England's most celebrated writer could not have gone unremarked unless the man who died at Stratford was not known to be that writer.
+
+== Refutation ==
+
+Printed elegies on the death of a commoner playwright were not customary. Shakespeare had retired to Stratford, and his death occurred away from the London literary world [shapiro2010].
+
+Our own pre-registered count bears this out. We took every English writer named by Francis Meres in his "Comparative discourse of our English Poets" (1598) who died between 1586 and 1641, and searched the books of EEBO-TCP Phase I for a printed commemoration of each. Of the sixteen professional playwrights other than Shakespeare, five were commemorated in print within two years of their death: Tarlton, Greene, Drayton, Munday and Jonson. The other eleven were not, among them Kyd, Peele, Lyly, Daniel, Lodge and Dekker. Three more were commemorated within seven years: Marlowe in 1598, Nashe in 1607 and Chapman in 1640. Shakespeare, first commemorated in the First Folio, falls with them. Across all 47 writers, fewer than one in five had a printed commemoration within two years. Francis Beaumont had none within seven. The full method and every decision are given with the study.
+
+chart: elegies
+
+Silence at a playwright's death was therefore common, though not universal, and Shakespeare's case was not unusual for a playwright. The argument keeps some force because Shakespeare was more celebrated than most of the writers who went unmarked, and most of the best-known writers on the list, among them Sidney, Spenser, Greene, Jonson and Drayton, were commemorated within two years.
+
+Tributes did follow within a few years. William Basse's elegy, which survives in many manuscript copies and was written before 1623, invites Chaucer, Spenser and Beaumont to make room in Westminster Abbey for Shakespeare [chambers1930, vol. 2]. A funerary monument naming him as a writer was erected in Holy Trinity Church by 1623, when Leonard Digges refers to "thy Stratford Moniment" [folio1623] (#30).
+
+=== Argument 11: No one in Stratford, including his son-in-law, recorded him as a writer during his lifetime
+
+Twain argued that Shakespeare's neighbours in Stratford apparently never knew him as a poet. Thomas Greene, the Stratford town clerk, who lodged at New Place and referred to "my cousin Shakspeare", kept notes in 1614–15 that mention him only in connection with the proposed enclosure of common fields at Welcombe. Shakespeare's son-in-law, the physician John Hall, kept case notes (later published as _Select Observations on English Bodies_, 1657) that do not mention him, though they mention other patients and members of the family [twain1909; price2001].
+
+== Refutation ==
+
+Greene's notes are a working memorandum on the enclosure dispute and have no occasion to mention literature. Hall's casebook records cases he treated, and few, if any, of the cases in the surviving selection date from before 1617, the year after Shakespeare's death [schoenbaum1977].
+
+Stratford did record him as a writer once the occasion arose. The monument in Holy Trinity Church, in place by 1623, compares him to Virgil and refers to "all yt He hath writt" (#30). In the 1660s John Ward, vicar of Stratford, noted in his diary that Shakespeare "supplied ye stage with 2 plays every year" and that "Shakespeare, Drayton and Ben Jhonson had a merry meeting, and it seems drank too hard, for Shakespeare died of a feavour there contracted" [chambers1930, vol. 2].
+
+=== Argument 12: There is no record that Shakespeare attended any school or university
+
+No document records that William Shakespeare attended the grammar school at Stratford-upon-Avon or any other school, and he did not attend Oxford, Cambridge or the Inns of Court. Anti-Stratfordians contrast this with the erudition of the plays, which draw on Latin, French and Italian sources and use the vocabulary of law, medicine, music and the court, and argue that the author must have had a formal education that the Stratford man is not known to have received [twain1909; greenwood1908; sac2007].
+
+== Refutation ==
+
+The admission registers of the Stratford grammar school (the King's New School) for the period do not survive, so there is no list of pupils for any Stratford boy of Shakespeare's generation. As a Stratford boy he was entitled to free tuition there, since the master was paid by the borough, and his father was then one of the town's leading men [schoenbaum1977; honan1998].
+
+The curriculum of an Elizabethan grammar school was intensive and Latin-based. It included Lily's grammar, Terence, Plautus, Ovid, Virgil, Cicero, Seneca and the rhetorical manuals, and its traces in the plays have been documented in detail [baldwin1944]. Thomas Jenkins, master in the later 1570s, when Shakespeare would have been a pupil, was a former fellow of St John's College, Oxford [honan1998].
+
+Several leading dramatists of the period did not attend university either, among them Ben Jonson (Westminster School), Thomas Kyd (Merchant Taylors' School) and Thomas Dekker. Jonson became the most learned writer of the age [mccrea2005].
+
+=== Argument 13: Shakespeare's parents signed with marks and were presumably illiterate
+
+John Shakespeare, the poet's father, authenticated borough documents with a mark, sometimes drawn as a pair of glover's compasses, not a signature. Mary Arden, his mother, also signed with a mark. Anti-Stratfordians argue that a household in which neither parent could write is an implausible origin for the most literate writer in the language [twain1909; price2001].
+
+== Refutation ==
+
+Making a mark was not reliable evidence of illiteracy in the sixteenth century. Reading was taught before writing, and many people who could read never learned to write, while some who could write used a mark by habit or convention [cressy1980]. John Shakespeare held offices in Stratford that involved accounts and records, including chamberlain and bailiff, the town's chief officer [schoenbaum1977].
+
+In any case, the literacy of a writer's parents tells us little. Marlowe was the son of a Canterbury shoemaker, and Jonson the stepson of a bricklayer. The question is what education the son received (#12).
+
+=== Argument 14: Shakespeare's daughter Judith could not write her name
+
+Judith Shakespeare, the poet's younger daughter, made a mark when she witnessed a deed in 1611. Her sister Susanna Hall could sign her name, but anti-Stratfordians cite an anecdote by the physician James Cooke, in his preface to John Hall's _Select Observations_ (1657), as evidence that she could not recognise her late husband's handwriting. They argue that a great writer would have made sure his own children could read and write [price2001; sac2007].
+
+== Refutation ==
+
+Literacy among women in early modern England was low across all classes below the gentry. Cressy estimates that about ninety per cent of women could not sign their names in the early seventeenth century [cressy1980]. Judith's mark is typical of her time and place, not evidence about her father.
+
+Susanna could write her name, and her epitaph calls her "Witty above her sexe". Cooke's anecdote is not clearly a test of her literacy. He records that she showed him the manuscripts and was cautious in parting with them, and the story bears more than one reading [schoenbaum1977].
+
+=== Argument 15: Ben Jonson said Shakespeare had "small Latine, and lesse Greeke", yet the author was learned
+
+In his memorial poem in the First Folio, Ben Jonson wrote that Shakespeare had "small Latine, and lesse Greeke" [folio1623]. Anti-Stratfordians treat this as testimony from someone who knew the man that William Shakespeare lacked classical learning. They set it against the plays and poems, which draw on Ovid, Plautus, Seneca and Plutarch, sometimes in the original, and conclude that the man Jonson knew was not the author [greenwood1908; ogburn1984].
+
+== Refutation ==
+
+On the traditional reading ("although you had"), the line must be weighed against its author. Jonson was among the most learned classicists of his time, and "small Latin" by his standard could still be substantial. The sentence goes on to rank Shakespeare above the classical tragedians in spite of any such lack [folio1623].
+
+A minority of readers take the line not to be a statement of fact at all. In Jacobean English "though" could mean "even if", as in the King James Bible's "Though I speak with the tongues of men and of angels" (1 Corinthians 13:1, 1611), where Paul is not claiming that he does. The full sentence reads "though thou hadst small Latine, and lesse Greeke, / From thence to honour thee, I would not seeke / For names; but call forth thund'ring _Aeschilus_ ...", and the conditional "would" in the main clause suggests a hypothetical. On this reading Jonson says that even if Shakespeare had had little Latin and less Greek, Jonson would still rank him with the great classical dramatists. On this reading the line makes no claim about Shakespeare's learning either way. The reinterpretation goes back to C. M. Ingleby [ingleby1874]. Colin Burrow points out the ambiguity of Jonson's "though" [burrow2013, 2; bate2019, 12], and Tom Moran argues the hypothetical reading at length [moran2022].
+
+The plays' classical learning is consistent with a grammar-school education [baldwin1944]. Shakespeare used translations freely, such as North's Plutarch and Golding's Ovid, alongside Latin texts that grammar schools taught (#16) [bate1993]. On the traditional reading, Jonson's line is consistent with the picture of a grammar-school poet; on the hypothetical reading, it says nothing about his schooling either way.
+
+=== Argument 16: The author read Latin sources that had not been translated into English
+
+Several works depend on Latin texts for which no English translation was available when they were written. _The Comedy of Errors_, performed at Gray's Inn on 28 December 1594, is based on Plautus's _Menaechmi_, and borrows the doubled servants and the scene of a locked-out husband from his _Amphitruo_. The only English translation of _Menaechmi_, by "W. W.", was printed in 1595, and _Amphitruo_ was not translated at all. _The Rape of Lucrece_ (1594) follows Ovid's _Fasti_, which had not been translated. In _A Midsummer Night's Dream_ the fairy queen's name, Titania, is an epithet Ovid uses in the Latin _Metamorphoses_ but which Arthur Golding's English translation omits [bullough1957, vol. 1; bate1993].
+
+Anti-Stratfordians argue that this reading in Latin required a classical education beyond what the Stratford man is known to have had [greenwood1908; ogburn1984].
+
+== Refutation ==
+
+Plautus and Ovid were standard texts in the Elizabethan grammar school, and reading them in Latin is exactly what a grammar-school education trained a boy to do [baldwin1944]. The use of the Latin Ovid alongside Golding's translation is what one would expect of a writer with grammar-school Latin who preferred an English version when one was to hand [bate1993].
+
+Shakespeare's schooling is not documented (#12), and the argument's question is whether these particular works were schoolroom Latin. Plautus and Ovid as authors certainly were; for the works, the evidence is thinner, as the study below found.
+
+This register's own study (research/latin-sources) searched the books of 1570–1650 in EEBO-TCP Phase I for seven untranslated Latin works the works use, to see which were named as grammar-school reading. The books on schooling bear out the refutation for the authors: Ovid is everywhere in them, Juvenal is a "classicall Schoole Author" by 1612, though every mention of him as one is from 1612 or later, some thirty years after Shakespeare's schooling, and Ascham sets Plautus for the scholar, with care. For the works, they bear it out only in part. Ovid's _Metamorphoses_ and Juvenal's _Satires_ are named as school reading, by Kempe and Brinsley; the three plays of Plautus, the _Fasti_ and the _Amores_ are not named at all. Few schools printed their curricula, and those books that name works date from 1588 or later, so the silence shows little; but it leaves the refutation's answer resting on the authors rather than the works. One of the plays was not confined to Latin readers: _Jack Juggler_ (c. 1565), "a new enterlued for chyldren to playe", had put the servant of _Amphitruo_ who meets his own double on the English stage.
+
+=== Argument 17: The author used Italian sources that existed in no English translation
+
+The plot of _Othello_ is taken from a story in Giovanni Battista Giraldi Cinthio's _Gli Hecatommithi_ (1565), which was not translated into English until the eighteenth century. The bond plot of _The Merchant of Venice_ follows a tale in Ser Giovanni Fiorentino's _Il Pecorone_ (printed 1558), likewise untranslated. Oxfordians argue that the author must have read Italian fluently, as the widely travelled Earl of Oxford did, and that there is no evidence the Stratford man knew the language [ogburn1984; anderson2005].
+
+== Refutation ==
+
+Cinthio's collection was available in a French translation by Gabriel Chappuys (1584), and Shakespeare's French was good enough to write the French scenes of _Henry V_. Close verbal comparison suggests he used the Italian original in places as well [bullough1957, vol. 7].
+
+Reading knowledge of Italian was not confined to aristocrats who had travelled. Italian was fashionable in London, grammars and dialogue books were published there, and John Florio, author of the Italian–English manuals _First Fruits_ (1578) and _Second Fruits_ (1591) and later a dictionary, was tutor to the Earl of Southampton, Shakespeare's patron (#33) [mccrea2005]. A Latin-trained grammar-school boy would have found written Italian quite accessible.
+
+_Il Pecorone_ is the harder case. No English or French version of it is known, and while the bond story itself was told in English, in Anthony Munday's _Zelauto_ (1580) and in the ballad of Gernutus, the lady of Belmont and the episode of the ring are found only in Ser Giovanni [bullough1957, vol. 1]. Either the author read the tale in Italian or he knew a lost English version, such as the play "The Jew" that Stephen Gosson mentioned in 1579. This is why the argument keeps some force: the author probably read at least some Italian. It does not follow that he travelled or was a nobleman, for the reasons above.
+
+=== Argument 18: The plays display a trained lawyer's knowledge of English law
+
+The plays and poems use legal terms and concepts frequently and, it is argued, with technical precision. Examples include the conveyancing jargon of the gravedigger scene and Hamlet's meditation on the lawyer's skull ("his statutes, his recognizances, his fines, his double vouchers, his recoveries"), and the sustained legal conceits of the Sonnets (Sonnets 46, 87 and 134). Sir George Greenwood, a barrister, argued that such knowledge could only have been gained by professional training, which the Stratford man is not known to have had [greenwood1908; sac2007].
+
+== Refutation ==
+
+Lord Campbell, Lord Chief Justice, collected the legal passages in 1859, but he did not conclude that the author must have been a lawyer. He considered the theory that Shakespeare had been an attorney's clerk and allowed that his legal knowledge "may be accounted for otherwise" [campbell1859]. Later legal scholars have noted errors and theatrical liberties, such as the trial in _The Merchant of Venice_, which follows no English procedure [mccrea2005].
+
+Legal language was common in the drama of the period. Jonson, Middleton, Webster and others use it as freely, for an audience that included many members of the Inns of Court, and Elizabethans of all classes were highly litigious. The Shakespeare family was involved in many suits, including John Shakespeare's long dispute over the Arden property of Asbies, in which William was named in 1588 [schoenbaum1977; shapiro2010].
+
+Our own pre-registered count (research/legal-vocabulary) put this to a test. It took as its terms the 427 headwords of Rastell's _Exposition of certaine difficult and obscure words, and termes of the lawes_ (1595), the standard law glossary of the time, and counted them in 203 plays by 30 dramatists. Each term was weighted by how rare it was in other books of the period, so that terms of art counted for more than ordinary words like "charge" or "fine":
+
+chart: legal-vocabulary
+
+As a control, the study asked first whether the three dramatists known to have trained at the Inns of Court, Marston, Ford and May, use the terms more than the others. They do not, so the count could not show legal training in anyone. The reason is that most matches are ordinary words: only about a quarter of those sampled are used in their legal sense. For every Mistress Page fearing that the devil has Falstaff "in fee-simple, with fine and recouery", there are three like Don Pedro's "I said thou hadst a fine wit". Shakespeare's plays came 25th of the 30, but by the study's own registration a measure that fails its control shows nothing about anyone, so that place means nothing either way. A second pre-registered study (research/legal-uses) repaired that weakness. It kept the 346 rarer terms, read all 1,986 of their matches in the plays without knowing whose they were, and counted only the 1,184 used in a legal sense: Lear's "Edmund, I arrest thee on capitall treason", the Hamlet gravedigger's "crowners quest law", the Venetian law that leaves Shylock's goods "confiscate". This time the control passed, though only just: the Inns of Court median, 2.18 legal uses per 10,000 words, is above the other dramatists' 2.04, by a margin that random groups match more than a third of the time. So the control does not show that this measure detects legal training either.
+
+chart: legal-uses
+
+Shakespeare's median is 2.00, 18th of the 30, again below Jonson, Middleton and Webster, and close to the middle of the field. The count finds no evidence that his plays use the language of the law more often than his contemporaries' do, but since it cannot clearly tell the men trained in law from the rest, that is weak evidence. And frequency is the weaker form of the argument. Whether he used the law more correctly and technically, as Greenwood argued, a count cannot test, and this register has not tested it. The full methods and every decision are given with the studies.
+
+=== Argument 19: The Italian plays show first-hand knowledge of Italian places
+
+Richard Paul Roe spent many years identifying real locations behind settings in the ten plays set wholly or partly in Italy. He argues, for example, that the voyage by water from Verona to Milan in _The Two Gentlemen of Verona_ reflects the canals and rivers then navigable in northern Italy; that "Saint Gregory's well" outside Milan was a real place; that the sycamore grove "westward rooteth from this city side" in _Romeo and Juliet_ can be found outside Verona's walls; and that the topography of Padua and Venice in _The Taming of the Shrew_ and _The Merchant of Venice_ is exact. Oxfordians add that _The Winter's Tale_ calls Giulio Romano, known in England only as a painter, a sculptor, which he was also said to be in Mantua, and that the painting of Troy described at length in _The Rape of Lucrece_ resembles Giulio's frescoes of the Trojan war in the ducal palace at Mantua [anderson2005; nir2026]. Roe and Oxfordian writers conclude that the author had travelled in Italy, as Oxford did in 1575–76, and the Stratford man is not known to have done [roe2011; anderson2005].
+
+== Refutation ==
+
+The plays also contain Italian errors and vaguenesses that a traveller would hardly make. In the Folio text of _The Two Gentlemen of Verona_, Speed welcomes Launce "to Padua" in a scene set in Milan. Prospero is put to sea from Milan, and the Verona of the plays has no distinctive geography. Many of Roe's identifications depend on interpreting ambiguous phrases generously [mccrea2005; edmondson2013].
+
+Detailed information about Italian cities was available in England through printed books, such as William Thomas's _Historie of Italie_ (1549) and Lewis Lewkenor's translation of Contarini's _The Commonwealth and Government of Venice_ (1599), as well as through Italian residents and returned travellers in London. Ben Jonson's _Volpone_ is dense with Venetian detail, but Jonson never went to Italy [shapiro2010]. Giulio Romano's work as a sculptor was in print: Vasari's _Lives_ (1550, 1568) quotes his epitaph, which praises statues as well as paintings [vasari1568]. The Troy painting in _Lucrece_ is an ekphrasis in the tradition of Virgil's description of the Trojan murals at Carthage in _Aeneid_ 1, and its details come from Virgil and Ovid, not from Mantua.
+
+=== Argument 20: The author knew the manners and pastimes of the court and aristocracy from the inside
+
+J. Thomas Looney, who founded the Oxfordian theory, began by drawing up a profile of the author from the works. It described a man of aristocratic outlook with "feudal connections", a follower of sports including falconry, and someone familiar with court life. He then searched for a nobleman who matched it [looney1920]. The plays are full of the language of falconry (Petruchio's "My falcon now is sharp and passing empty"), of real tennis, of heraldry and of courtly protocol, and their sympathies lie with kings and nobles. Their commoners are mostly comic. Ogburn argues that only someone born to that world could have written it [ogburn1984].
+
+== Refutation ==
+
+Falconry and hunting vocabulary was widely used in Elizabethan writing and conversation and was spread by printed manuals such as George Turberville's _Booke of Faulconrie_ (1575). It occurs freely in the works of commoner writers [shapiro2010].
+
+Shakespeare's company performed at court regularly. From 1603, as the King's Men, its members were grooms of the chamber and received red cloth for James I's royal entry in 1604 [chambers1930, vol. 2]. The plays' picture of courts is that of the stage, not of a courtier. Shakespeare also renders the Eastcheap taverns, Mistress Quickly, carriers in an inn yard and a Warwickshire country justice in close detail, which on the same reasoning would require him to have been a commoner [mccrea2005].
+
+=== Argument 21: The size of the author's vocabulary implies an exceptional education
+
+It is frequently stated that Shakespeare's works use a vocabulary of some 17,000 to 29,000 different words, far more than any contemporary, and that he coined well over a thousand words recorded first in his works. In authorship debates these figures are sometimes taken to show a breadth of learning that a provincial grammar-school boy could not have acquired [craig2011]. We have not yet traced this inference to a particular anti-Stratfordian text, and so no proponent is cited.
+
+== Refutation ==
+
+Hugh Craig's statistical study shows that, when samples of equal size are compared, Shakespeare's rate of using new words is not exceptional among the dramatists of his time. The large total vocabulary reflects mainly the large size of the surviving canon [craig2011].
+
+The number of "first uses" is inflated because the _Oxford English Dictionary_ was compiled with a heavy bias towards reading Shakespeare, so that words in general use are often first recorded in his works. In any case, a large vocabulary is evidence of a fluent and wide-reading writer, which is not in dispute. It says nothing about which person that writer was.
+
+=== Argument 22: Hamlet shows knowledge of the Danish court that points to Oxford's circle
+
+_Hamlet_ shows familiarity with the Danish court at Elsinore (Helsingør, the castle of Kronborg). This includes the custom of firing cannon when the king drinks a health ("the King doth wake tonight and takes his rouse"), and the names Rosencrantz and Guildenstern, both of noble Danish families. Oxfordians point out that Peregrine Bertie, Lord Willoughby, Oxford's brother-in-law, led an embassy to Elsinore in 1582 and met members of both families. They argue that the author obtained this knowledge through Oxford's family connections [anderson2005; ogburn1984].
+
+== Refutation ==
+
+The knowledge was available much closer to Shakespeare. English players performed at the Danish court at Elsinore in the 1580s. Among them were William Kemp, at Helsingør in August and September 1586, and George Bryan and Thomas Pope, there from July to September 1586 before going on to Dresden. All three later became Shakespeare's fellow members of the Lord Chamberlain's Men [chambers1923, vol. 2].
+
+The Danish drinking custom was proverbial in England. Rosencrantz and Guildenstern were common names among Danish nobles and among Danish students at foreign universities, so any traveller to Denmark could have reported them.
+
+=== Argument 23: Greene's "upstart Crow" depicts a player who took credit for others' work
+
+_Greenes, Groats-worth of Witte_ (1592), published after Robert Greene's death, warns three fellow playwrights against the players:
+
+> there is an upstart Crow, beautified with our feathers, that with his Tygers hart wrapt in a Players hyde, supposes he is as well able to bombast out a blanke verse as the best of you: and beeing an absolute Johannes fac totum, is in his owne conceit the onely Shake-scene in a countrey.
+
+Anti-Stratfordians read "beautified with our feathers" as a charge that the actor Shakespeare passed off other men's writing as his own. On this reading he was a broker or front man, a "Johannes fac totum" (Jack-of-all-trades), not an author. The passage would then be the earliest contemporary hint that the name concealed someone else [greene1592; price2001; ogburn1984].
+
+== Refutation ==
+
+"Tygers hart wrapt in a Players hyde" parodies a line from _3 Henry VI_ (1.4.137), "O tiger's heart wrapped in a woman's hide!" The attack makes most sense if the target was known to have written that line, though a parody of a line an actor had spoken on stage is also possible. The complaint is that a mere player has presumed to write blank verse in competition with university-trained playwrights. The crow "beautified with our feathers" is an actor who speaks their lines and now writes his own, a familiar image from Horace and Aesop [schoenbaum1977; shapiro2010].
+
+Henry Chettle, who prepared the pamphlet for the press, apologised in _Kind-Harts Dreame_ (December 1592) to one of the writers who had taken offence. He praised that writer's civil demeanour and "his facetious grace in writting, that aprooves his Art". This is widely, though not universally, taken to refer to Shakespeare [chettle1592; chambers1930, vol. 2].
+
+=== Argument 24: Jonson's epigram "On Poet-Ape" mocks Shakespeare as a thief of other men's work
+
+Ben Jonson's _Epigrammes_, printed in his _Workes_ (1616), include "On Poet-Ape":
+
+> Poore Poet-Ape, that would be thought our chiefe, Whose workes are eene the fripperie of wit, From brocage is become so bold a thiefe, As we, the rob'd, leave rage, and pittie it. At first he made low shifts, would picke and gleane, Buy the reversion of old playes; now growne To'a little wealth, and credit in the scene, He takes up all, makes each mans wit his owne.
+
+Anti-Stratfordians identify Poet-Ape with Shakespeare, a wealthy man of the theatre "who would be thought our chief" among poets. They take the epigram as Jonson's private opinion that Shakespeare's reputation rested on other men's work, at odds with Jonson's public praise in the First Folio [jonson1616; price2001; ogburn1984].
+
+== Refutation ==
+
+The epigram names no one, and nothing in it points specifically to Shakespeare. Many actor-writers and play-brokers of the period acquired "a little wealth, and credit in the scene", and scholars have proposed several other targets. Identifying Poet-Ape with Shakespeare assumes the conclusion that it is offered to support [mccrea2005; shapiro2010].
+
+Jonson's opinions of Shakespeare are on record elsewhere and are not those of a man who thought him a fraud. In _Discoveries_ Jonson criticises him as a writer, wishing he had "blotted a thousand" lines, but says "I lov'd the man, and doe honour his memory (on this side Idolatry) as much as any" [jonson1641].
+
+=== Argument 25: No document before 1623 identifies the author with the man from Stratford
+
+During William Shakespeare's lifetime, the printed works and the literary allusions to them name the author "William Shakespeare" but never connect him with Stratford-upon-Avon. The Stratford records never describe their William Shakespeare as a writer. The first explicit links appear in the First Folio, seven years after his death, in Ben Jonson's "Sweet Swan of Avon!" and Leonard Digges's "thy Stratford Moniment" [folio1623].
+
+Anti-Stratfordians argue that the identification was made posthumously, possibly as part of a deliberate concealment. Some Oxfordians point out that the Earl of Oxford had himself owned property on the Avon, the manor of Bilton in Warwickshire [price2001; ogburn1984; sac2007].
+
+== Refutation ==
+
+The argument's literal claim is right: no document of the Stratford man's lifetime says, in so many words, that he wrote the works. The connection is made by a chain of documents, of which the Folio is the last link. The Stratford man's will leaves money for memorial rings to "my ffellowes John Hemynges Richard Burbage & Henry Cundell", actor-sharers of the King's Men [chambers1930, vol. 2]. The bequest is written between the lines, one of several additions made to the will before it was signed, as was the bequest of the second-best bed (#4). It identifies him as the London actor named in the royal patent of 1603 and the Folio's list of "Principall Actors". Heminge and Condell then published the Folio and declared in it that its author was their "Friend, & Fellow" [folio1623]. Since the eighteenth century some editors have thought that Jonson had a hand in the two epistles they signed [chambers1930, vol. 1]; if so, the declaration is still made in their names. So the actor is the man of Stratford, and the Folio makes the actor the author.
+
+That the actor was also the writer is said in his lifetime, though without naming Stratford. John Davies of Hereford's epigram of 1610 to "our English Terence, Mr. Will. Shake-speare" praises his "raigning Wit" and says he had "plaid some Kingly parts in sport" (#57) [davies1610]. In the second _Return from Parnassus_ (c. 1601), a Cambridge play, the actor Will Kemp says of university men who write plays, "Why heres our fellow _Shakespeare_ puts them all downe" [chambers1930, vol. 2].
+
+There is lifetime evidence too. In about 1602 Ralph Brooke, York Herald, objected to the arms granted to John Shakespeare of Stratford, and his complaint refers to them as the arms of "Shakespear ye Player" [schoenbaum1977]. _Venus and Adonis_ and _Lucrece_ were printed by Richard Field, a Stratford man of Shakespeare's generation (#32). Oxford sold Bilton in 1580, long before any of the works appeared [vch1951].
+
+=== Argument 26: Plays not by Shakespeare were published under his name, showing it was a byline anyone could use
+
+During Shakespeare's lifetime several plays now agreed not to be his were printed under his name or initials. _The London Prodigal_ (1605) was published "By William Shakespeare" and _A Yorkshire Tragedy_ (1608) as "Written by W. Shakspeare". _Locrine_ (1595), _Thomas Lord Cromwell_ (1602) and _The Puritan_ (1607) bore the initials "W. S." _The Passionate Pilgrim_ (1599), attributed to him on its title page, consists largely of poems by others. Anti-Stratfordians argue that the name functioned as a brand or pseudonym that printers felt free to attach to anything, not as the name of a real author who could object [ogburn1984; price2001].
+
+== Refutation ==
+
+Misattribution shows that the name sold books. Stationers exploited the reputation of a popular author, just as works were falsely attributed to other well-known writers. A brand is valuable precisely because it is associated with a real and recognised writer [shapiro2010].
+
+There is also direct evidence that the author objected. When the 1612 edition of _The Passionate Pilgrim_ added poems by Thomas Heywood under Shakespeare's name, Heywood complained in print that the author was "much offended with M. Jaggard (that altogether unknowne to him) presumed to make so bold with his name" [heywood1612]. The title page was then changed to remove Shakespeare's name. The compilers of the First Folio, his fellow actors, excluded all of these works [chambers1930, vol. 1], though they also left out _Pericles_ and _The Two Noble Kinsmen_, which most scholars take to be in part his (#40), so their omission alone does not show that a work was not his.
+
+=== Argument 27: The hyphenated form "Shake-speare" signals a pseudonym
+
+On many title pages and in commendatory verses the name is printed with a hyphen, "Shake-speare". Examples are the 1609 _Shake-speares Sonnets_ and quartos of _Richard II_ and _Hamlet_ ("By William Shake-speare") [shakespeare1609; chambers1930, vol. 1]. Anti-Stratfordians argue that hyphenation marked invented, descriptive names such as "Martin Mar-prelate" or "Tom Tell-troth". They add that "Shake-speare", the spear-shaker, evokes Pallas Athena, the patron of the arts who is depicted brandishing a spear, and was therefore a pen name [durninglawrence1910; ogburn1984].
+
+== Refutation ==
+
+Hyphenation is inconsistent across the editions. It is used on some title pages and not on others, sometimes for the same work. A hyphenated form also appears where it cannot be a meaningful pseudonym: the 1608 quarto of _King Lear_ reads "M. William Shak-speare", which removes the "spear-shaker" pun. A typographical explanation has also been proposed, that compositors hyphenated to avoid setting italic "k" against a following long "s". It has not been established, since not every hyphenated title page uses the italic forms that would collide [mccrea2005].
+
+Our own pre-registered count shows what is right in the argument, and where it fails. We searched English books of 1588–1640 in EEBO-TCP Phase I.
+
+- "Shakespeare" was printed with a hyphen in 29 of 165 occurrences, 18%.
+- Invented descriptive names such as "Mar-prelate" and "Tell-troth" were hyphenated in 59%.
+- Seven real surnames of two words (Whitgift, Littleton, Wingfield, Fairfax, Turnbull, Lovelace and Wagstaffe) were hyphenated in fewer than 2%. Hyphenating a surname was therefore not common, and "Shakespeare" was hyphenated unusually often.
+
+But the one real surname built like "Shakespeare", a verb followed by "spear", was hyphenated more often still. "Breakspeare", the family name of Nicholas Breakspear, Pope Adrian IV, and of others, was printed with a hyphen in 9 of 30 occurrences (30%). The method and every decision are given with the study.
+
+chart: hyphenation
+
+The hyphen may follow the shape of the name: a surname that reads as an action and a weapon may have invited it, whether the bearer was real or invented. That rests on Breakspeare alone, though, and the study was not designed to test it. Contemporaries classed the name the same way. In his chapter on surnames, William Camden lists "Breake-speare, Shake-Speare, Shotbolt, Wagstaffe" among English surnames taken from what men carried [camden1605, p. 111]. If the shape of the name explains the hyphen, an argument from the hyphen alone would also make Breakspeare a pseudonym; but one name is too little to show this, and two other names of the same shape in the study, Wagstaffe and Turnbull, were rarely hyphenated. But a hyphen alone cannot show that a name was invented.
+
+Contemporaries who played on the name treated it as belonging to a real man called Will. Thomas Heywood wrote "Mellifluous _Shake-speare_, whose inchanting Quill / Commanded Mirth or Passion, was but _Will_" [heywood1635]. The poet himself puns on "Will" in Sonnets 135 and 136 ("my name is Will") (#35).
+
+=== Argument 28: The Stratford man spelled his name "Shakspere", unlike the author "Shakespeare"
+
+The Stratford records most often spell the name in forms such as "Shakspere", "Shaxpere" or "Shackspeare", which suggest a short first vowel ("Shack-sper"). The printed works almost always use "Shakespeare". Some anti-Stratfordians, notably Ogburn, write "Shakspere" when referring to the man from Stratford and "Shakespeare" for the author, arguing that they were different persons, or that the author's name was a pseudonym that happened to resemble a real man's name [greenwood1908; ogburn1984].
+
+== Refutation ==
+
+Spelling of surnames, including in legal and parish documents, was unstable throughout the period. Dozens of variant spellings of Shakespeare's name are recorded, many of them by clerks in Stratford and London, and the same document may spell it more than one way [chambers1930, vol. 2; schoenbaum1991]. Other writers' names show similar variation, as with Marlowe, recorded as Marley, Marlin and Morley.
+
+Printed books tended towards a standard form, and the standard printed form was "Shakespeare". The London official records of the actor use a variety of forms as well. The Revels Accounts for 1604–05 call the playwright "Shaxberd", and the King's Men patent of 1603 reads "William Shakespeare" [chambers1930, vol. 2]. The spellings do not divide into two people.
+
+=== Argument 29: The Droeshout engraving is a mask, with a costume made of two left halves
+
+The engraved portrait by Martin Droeshout on the title page of the First Folio (1623) is one of only two images of Shakespeare with any claim to authenticity. Anti-Stratfordians note its oddities. A distinct line runs from the ear to the chin, as though the face were a mask. The head is too large for the body and looks detached from it. And the doublet appears, according to a professional tailor writing in 1911, to have two left fronts, so that the sitter's front is his back. Durning-Lawrence argued that the portrait was a deliberate signal that "Shakespeare" was a mask for another author [durninglawrence1910; ogburn1984].
+
+== Refutation ==
+
+Martin Droeshout was a young and inexperienced engraver. He was born in 1601 and was about twenty-two when the Folio appeared. He almost certainly never saw Shakespeare and must have worked from an earlier drawing or painting now lost. His surviving work is stiff and conventional, and the anomalies of the engraving are the sort expected of a beginner working from a model [schoenbaum1977].
+
+The portrait was endorsed by Ben Jonson, whose poem on the facing page says "This Figure, that thou here seest put, / It was for gentle _Shakespeare_ cut", and wishes only that the engraver could have drawn his wit as well as he had his face [folio1623]. The line along the jaw is consistent with ordinary shading. To call it a mask is an interpretation, not an observation.
+
+=== Argument 30: Dugdale's 1656 engraving shows the Stratford monument holding a sack of grain, not a pen
+
+The funerary monument to Shakespeare in Holy Trinity Church, Stratford, now shows the poet with pen and paper resting on a cushion. The earliest engraving of it, in Sir William Dugdale's _Antiquities of Warwickshire_ (1656), shows a gaunt figure with a drooping moustache, clasping a sack or bolster to his stomach, with no pen or paper [dugdale1656]. The monument was restored in 1749. Anti-Stratfordians argue that the original commemorated a dealer in grain and wool, and that it was later altered to represent a writer [greenwood1908; price2001].
+
+== Refutation ==
+
+Dugdale's engravings are unreliable as records of detail. His plates of other monuments in the same volume differ in comparable ways from monuments that survive unaltered, which shows that the engraver worked from rough sketches and supplied details freely [schoenbaum1977; mccrea2005]. Dugdale's own sketch of the monument, from which the engraving was made, survives in his family's library at Merevale Hall. It is dated to his visit of 1634 by some and to about 1649 by others, and like the engraving it shows no pen. That shows that the engraving follows Dugdale's note, not that the note was exact: a hasty drawing made on a visit is the kind of source from which his other plates went astray.
+
+The monument's inscription, which no one has shown to be later than the monument, identifies the man it commemorates as a writer. It compares him in Latin to Nestor in judgement, Socrates in genius and Virgil ("Maro") in art. The English verses say that his name honours the tomb more than its cost, "sieh all, yt He hath writt, / Leaves living art, but page, to serve his witt." Leonard Digges's reference in the First Folio to "thy Stratford Moniment" shows that by 1623 the monument was understood as a memorial to the poet [folio1623; chambers1930, vol. 2].
+
+=== Argument 31: The doggerel epitaph on the grave is unworthy of the poet
+
+The stone over Shakespeare's grave in the chancel of Holy Trinity Church bears no name, only the verse:
+
+> Good frend for Iesus sake forbeare, To digg the dvst encloased heare: Bleste be ye man yt spares thes stones, And cvrst be he yt moves my bones.
+
+Mark Twain and later doubters held these lines up as the only verse that can be connected to the Stratford man's own hand or wishes, and found them a doggerel unthinkable from the author of the plays [twain1909; ogburn1984].
+
+== Refutation ==
+
+Nothing shows that Shakespeare wrote the epitaph. The attribution is a local tradition first recorded in the 1690s. In 1693 a visitor named Dowdall reported that the clerk who showed him the church said Shakespeare had written it himself [chambers1930, vol. 2]. Even if he did, the verse is an inscription with a practical purpose, not a poem. Bones in the chancel were liable to be moved to the charnel house to make room for new burials. The plain curse is addressed to the sexton and the ordinary parishioner, and it seems to have worked: the grave has never been opened by excavation [schoenbaum1977]. A radar survey in 2016 found signs of a disturbance and repair at its head end, which its leader took to support an old story that the skull was stolen, but this has not been tested by opening the grave.
+
+=== Argument 32: Venus and Adonis, "the first heire of my invention", appeared fully formed with no apprentice work
+
+_Venus and Adonis_ (1593), the first work printed under the name William Shakespeare, is a polished, learned Ovidian poem of 1,194 lines. In its dedication to the Earl of Southampton the author calls it "the first heire of my invention" [shakespeare1593]. Anti-Stratfordians argue that the Stratford man, then twenty-nine, could not have produced so accomplished and courtly a work as his first effort, with no surviving juvenilia. Oxfordians read the phrase as meaning the first work published under a new pen name [ogburn1984; anderson2005].
+
+== Refutation ==
+
+By 1593 Shakespeare was already an established dramatist. Greene's attack of 1592 parodies a line of _3 Henry VI_, most probably as the work of the man attacked (#23), and Henslowe records "harey the vj", plausibly the first part of _Henry VI_, as a new play in March 1592 [greene1592; foakes2002]. The phrase "first heire of my invention" most naturally means his first non-dramatic work, the first he thought fit to dedicate to a noble patron. Plays were not then regarded as literature in the same sense [schoenbaum1977].
+
+Early work may survive. Sonnet 145 puns on "hate away" in its last couplet ("'I hate' from hate away she threw"), probably playing on the name of Anne Hathaway, and has been argued to be a youthful poem of the early 1580s, though its date cannot be proved [gurr1971]. The book was printed by Richard Field, a Stratford man three years Shakespeare's senior, whose father's goods John Shakespeare had helped to value in 1592. That is a natural route by which a Stratford poet could reach print [schoenbaum1977].
+
+=== Argument 33: The dedications to Southampton are too intimate for a commoner to have written
+
+_Venus and Adonis_ (1593) and _Lucrece_ (1594) are dedicated to Henry Wriothesley, third Earl of Southampton. The second dedication is unusually warm:
+
+> The love I dedicate to your Lordship is without end ... What I have done is yours, what I have to do is yours, being part in all I have, devoted yours.
+
+Oxfordians argue that no actor from Stratford could address a young earl with such familiarity. No record shows Southampton rewarding or even knowing the Stratford man, whereas Oxford was a peer and was at one time proposed as Southampton's father-in-law, through his daughter Elizabeth Vere [shakespeare1594; ogburn1984; anderson2005].
+
+== Refutation ==
+
+Dedications to noble patrons by commoner writers were normal, and their language was conventionally effusive. Thomas Nashe, the son of a clergyman, dedicated _The Unfortunate Traveller_ (1594) to the same earl. The warmth of the _Lucrece_ dedication compared with the first is just what one would expect if the first had been well received [schoenbaum1977].
+
+Our own pre-registered count bears this out. We drew, in a random order fixed in advance, dedications to peers in the books of 1585–1605 in EEBO-TCP Phase I, and read 150 by writers who were not peers. In 59 of them, two in five, the writer professes love or affection for the patron, or gives the patron himself and all he has or will write. Such professions came from poets, playwrights, musicians, clergy, soldiers and tradesmen:
+
+- Richard Barnfield, to the Earl of Derby (1595): "howsoeuer it is, yours it is; and I my selfe am yours".
+- John Farmer, a musician, to the Earl of Oxford (1591): "all that is in me is dedicated to your Lordships seruice".
+- Michael Drayton, to the Countess of Bedford (1596): "the least part of my loue ... I liue onely dedicated to your seruice".
+
+chart: dedications
+
+Many of these professions rest on a subscription such as "your Honours most affectionate" or "most humbly devoted". Counting only those that use the word love itself, or that give the writer's self or all his work in so many words, the share is still nearly one in five. Southampton received such dedications from other writers too. Florio's _Worlde of Wordes_ (1598) vows him "the yeeres I haue to liue", and Nashe pleads his "deuoted minde". The _Lucrece_ dedication is among the warmest, but it is not alone, and nothing in it required its author to be a peer. The full method and every coding decision are given with the study.
+
+Tradition records a reward. Nicholas Rowe, drawing on information passed down from Sir William Davenant, reported in 1709 that Southampton once gave Shakespeare £1,000 "to enable him to go through with a purchase which he heard he had a mind to" [rowe1709]. The sum is surely exaggerated, and the story was written down some ninety years later, but it shows that a tradition of the patronage survived.
+
+=== Argument 34: The Sonnets' dedication to "our ever-living poet" implies the author was dead in 1609
+
+The 1609 edition of the Sonnets was published by Thomas Thorpe with a dedication signed "T.T.":
+
+> TO. THE. ONLIE. BEGETTER. OF. THESE. INSVING. SONNETS. Mr. W. H. ALL. HAPPINESSE. AND. THAT. ETERNITIE. PROMISED. BY. OVR. EVER-LIVING. POET. WISHETH. THE. WELL-WISHING. ADVENTVRER. IN. SETTING. FORTH. T. T.
+
+Oxfordians argue that "ever-living" was used of the dead, who live on in fame or in heaven, and so the author was dead by 1609. The Earl of Oxford died in 1604, whereas the Stratford man lived until 1616. They add that the publication's apparent lack of authorial supervision fits an author who was already dead [shakespeare1609; looney1920; anderson2005].
+
+== Refutation ==
+
+The phrase can be read in more than one way. Donald Foster's study of the usage of "ever-living" in the period found that it most often referred to God. On his reading the "eternitie promised by our ever-living poet" is the eternity promised by the Creator, not the poet of the Sonnets [foster1987].
+
+Our own pre-registered count supports Foster. We sampled 400 adjectival uses of "ever-living", in any spelling, from English books of 1550–1650 in EEBO-TCP Phase I. Of these, 72% describe God, 24% describe a thing (fame, glory, memory, works, death or the soul), and 8 describe a person. Seven of the eight people were dead and one was living. Only one use in the sample calls a poet himself "ever-living": "the euer-liuing Homer" in 1620. The full method and every classification are given with the study.
+
+chart: ever-living
+
+The count therefore cuts both ways. The usage the Oxfordians describe was real: where the word does describe a person, that person is usually dead, and the study's own prediction to that effect held. Such uses are rare, about one in fifty, and most uses of the word are for God, so Foster's reading is a natural one. But the dedication's noun is "poet", and for words that name a person the sample points the other way. The study does not settle what "our ever-living poet" meant. Both readings are possible, and choosing between them needs evidence other than the word itself. On the other evidence, the author was alive after 1604 (#40). The sample does not support the further suggestion that "ever-living" was common praise for living writers. Where the Sonnets promise immortality through verse, they give it to the friend, not to the poet.
+
+Publishers often printed works without the author's involvement, so the dedication by the publisher is no evidence of death. The argument also depends on placing all the plays before 1604, which the evidence does not allow (#40).
+
+=== Argument 35: The poet of the Sonnets describes himself as old and lame, as Oxford was
+
+The speaker of the Sonnets presents himself as an older man. "That time of year thou mayst in me behold" (Sonnet 73), and "my days are past the best" (Sonnet 138). He also calls himself lame: "So I, made lame by Fortune's dearest spite" (Sonnet 37), and "Speak of my lameness, and I straight will halt" (Sonnet 89). Oxford, born in 1550, was fourteen years older than the Stratford man, and in his letters of the 1590s he refers to himself as lame. Looney and later Oxfordians argue that the Sonnets describe Oxford's own age and disability [looney1920; ogburn1984; nelson2003].
+
+== Refutation ==
+
+The lameness is figurative. In Sonnet 37 the speaker is "made lame by Fortune's dearest spite", a metaphor for misfortune, and in Sonnet 89 he offers to feign lameness if the friend should allege it ("Say that thou didst forsake me for some fault ... Speak of my lameness, and I straight will halt"). Self-description as old is a conventional pose of love poetry. Sonnet 138 is in any case about the lovers' mutual pretences [mccrea2005].
+
+The Sonnets name their author. Sonnets 135 and 136 pun repeatedly on "Will", and Sonnet 136 ends "And then thou lov'st me for my name is Will" [shakespeare1609]. Oxford's name was Edward.
+
+=== Argument 36: Sonnet 76 says "every word doth almost tell my name", hiding the name E. Vere
+
+Sonnet 76 asks:
+
+> Why write I still all one, ever the same, And keep invention in a noted weed, That every word doth almost tell my name, Showing their birth, and where they did proceed?
+
+Oxfordians read "ever the same" and "every word" as puns on "E. Ver", the name Edward de Vere, and connect "ever the same" with Oxford's motto _Vero nihil verius_ ("nothing truer than truth"). They take the sonnet as the author's confession that his true name is concealed in his words [ogburn1984; anderson2005].
+
+== Refutation ==
+
+"Ever" and "every" are among the commonest words in the language. They occur hundreds of times in the works of every writer of the period, so their presence in a poem proves nothing. The sonnet's subject is stylistic: the poet's verse is so recognisably his own, "ever the same", that each word almost announces its author. This makes sense for any poet [mccrea2005; shapiro2010].
+
+Where the Sonnets do pun on their author's name, the pun is explicit and repeated. It is "Will", in Sonnets 135, 136 and 143 [shakespeare1609] (#35).
+
+=== Argument 37: Polonius is a portrait of Lord Burghley, Oxford's guardian and father-in-law
+
+J. Thomas Looney's identification of Oxford began with _Hamlet_, which he read as autobiography. Oxford was a royal ward brought up in the household of William Cecil, Lord Burghley, the Queen's chief minister, whose daughter Anne he married. Polonius, the tedious and meddling chief counsellor, is in this reading a caricature of Burghley, and Ophelia stands for Anne Cecil. Polonius's precepts to Laertes ("Neither a borrower nor a lender be") parallel the precepts Burghley wrote for his son Robert, which were private to his household until long after _Hamlet_, so that Oxford, who grew up in it, was placed to know them. Polonius also sends Reynaldo to Paris to spy on Laertes, and Burghley arranged for reports on his elder son Thomas when he was in Paris in 1561. In the first quarto of _Hamlet_ (1603) Polonius is called Corambis, which Oxfordians connect with Burghley's motto _Cor unum, via una_ ("one heart, one way") [looney1920; ogburn1984; anderson2005].
+
+== Refutation ==
+
+Advice from a father to a departing son was a stock literary form, from Isocrates' _To Demonicus_ to the counsel of Eubulus in John Lyly's _Euphues_ (1578). Polonius's precepts resemble the commonplace tradition at least as much as Burghley's, which were not printed until the 1610s (the earliest surviving edition is of 1617) [shapiro2010]. Their privacy cuts both ways: it would make a close parallel striking, but the parallels are with the commonplaces, not with anything peculiar to Burghley. A father arranging to hear how his son behaved abroad was ordinary, and the Reynaldo scene is comedy of Polonius's roundabout methods.
+
+The name Corambis is at least as plausibly derived from the proverbial _crambe repetita_ ("cabbage served up again", meaning tedious repetition), which suits the character. Parallels between a play and a life can be found for any candidate, and resemblances of this kind cannot establish authorship. That is all the more so because Burghley's household and manner were matters of common gossip [mccrea2005; nelson2003].
+
+=== Argument 38: Hamlet's capture by pirates repeats an episode from Oxford's life
+
+In 1576, returning from his travels in Italy, the Earl of Oxford's ship was attacked by pirates in the English Channel. He was robbed and stripped and, by his own account, was lucky to escape with his life [nelson2003]. In _Hamlet_ (4.6) the prince, on his way to England, is captured by pirates, and he describes the encounter in a letter to Horatio. Hamlet writes to the King that he is "set naked on your kingdom" (4.7), and Oxford had been stripped by his pirates. Oxfordians present this as one of many episodes in which the plays reflect events of Oxford's life that the Stratford man could not have known [ogburn1984; anderson2005].
+
+== Refutation ==
+
+Capture by pirates was a familiar hazard of sea travel and a stock device of romance and drama. Plutarch's life of Julius Caesar, available in North's translation (1579), tells of Caesar's capture by pirates, and pirates are common in the Greek romances and in Sidney's _Arcadia_. The episode in _Hamlet_ is a plot device that returns the prince to Denmark. Its details do not resemble the attack on Oxford, in which Oxford was the victim of robbery and the pirates did not help him on his way [mccrea2005]. Hamlet's pirates treat him "like thieves of mercy", and "naked" in his letter means without followers or means, the usual sense of the word in such phrases; he is not said to have been stripped.
+
+Biographical parallels of this sort can be multiplied for any well-documented life, and they are not evidence of authorship unless they are both specific and otherwise unexplained.
+
+=== Argument 39: The verses marked in Oxford's Geneva Bible correspond to the biblical allusions in the plays
+
+The Folger Shakespeare Library owns a Geneva Bible bought for the Earl of Oxford in 1569–70 and bearing his heraldic devices. About a thousand passages in it are marked or annotated. In his doctoral dissertation Roger Stritmatter compared the marked verses with the biblical allusions identified in Shakespeare's works. He argued that the overlap is too great to be chance, and that the annotator of the Bible, whom he identifies as Oxford, was the author of the plays [stritmatter2001; anderson2005].
+
+== Refutation ==
+
+Stritmatter's case is statistical: among the verses Shakespeare alludes to most often, as catalogued by Shaheen, the share that is marked is far higher than among verses generally [stritmatter2001]. That most of the marked passages have no counterpart in the plays, as critics have said, does not answer it. Many of Shakespeare's most frequent biblical allusions, as catalogued by Naseeb Shaheen, are not marked. Many of the overlaps that do exist involve passages familiar to every churchgoer through the liturgy and the Book of Common Prayer, which any writer of the period might allude to [shaheen1999; shapiro2010]. The verses a writer cites most often are the best-known ones, and those are the ones any devout reader was most likely to mark. The comparison the argument needs is with other marked Bibles of the period, and it has not been made.
+
+Whether the marks are in Oxford's hand, or were made by a single reader, is disputed: Stritmatter cites palaeographic opinion that they are his [stritmatter2001], and it has not been generally accepted. Even if Oxford marked the Bible, owning and reading a Bible in common use is evidence only that he shared the religious culture of his time.
+
+=== Argument 40: The plays can all be dated before Oxford's death in 1604
+
+The Earl of Oxford died on 24 June 1604. Oxfordians argue that the conventional chronology, which places about a dozen plays after 1604, rests on assumptions and not on documents, since few plays can be dated precisely. On their view the plays usually dated later can be placed before 1604 [ogburn1984; anderson2005]. For example, _The Tempest_ is said to draw on earlier accounts of shipwreck and on Erasmus, not on reports of the wreck of the _Sea Venture_ in Bermuda in 1609. Roger Stritmatter and Lynne Kositsky argue that William Strachey's account of that wreck, the usual source, was not printed until 1625 and was revised after 1610, and that the play's parallels with it are as close or closer in Richard Eden's _Decades_ (1555) and other earlier travel writing [stritmatter2007]. They add that the apparent continuation of new work after 1604 was managed by others who revised and released plays Oxford had left behind.
+
+== Refutation ==
+
+Several plays depend on sources or events after 1604. _The Tempest_ echoes in detail William Strachey's account of the 1609 Bermuda wreck, written in 1610 and circulated in manuscript before its printing in 1625. Tom Reedy's reply to Stritmatter and Kositsky argues from the manuscript's sources and its transmission that Strachey's text was complete and had reached England by late 1610 [reedy2010]. The Porter's jokes on "equivocation" in _Macbeth_ allude to the trial of the Jesuit Henry Garnet for the Gunpowder Plot in 1606. _Henry VIII_ was a new play when the Globe burned down during its performance in 1613 [wells1987; shapiro2010].
+
+Several late plays are collaborations with younger dramatists: _Pericles_ with George Wilkins (about 1607), _Timon of Athens_ with Thomas Middleton (about 1605–06), and _Henry VIII_ and _The Two Noble Kinsmen_ with John Fletcher (1613–14). Wilkins and Fletcher began writing for the stage only after Oxford's death [vickers2002]. The Oxfordian answer, that these writers finished plays Oxford had left behind, does not fit how the work is shared. In _Henry VIII_ the two hands alternate scene by scene through the play, rather than one completing what the other began. In _The Two Noble Kinsmen_ Shakespeare is usually given the first act, most of the last, and a few scenes in the second and third, with Fletcher writing most of the middle: a frame, but one that Shakespeare began as well as ended. In both plays the scenes given to Shakespeare have the same late features of verse as the plays he wrote alone in those years [vickers2002; wells1987]. The development of the verse, including its rising proportion of feminine endings and run-on lines, continues steadily through this period [wells1987].
+
+A second pre-registered study (research/play-dates) asked whether the language of the plays could date them independently. A model was trained on 162 plays by 29 other dramatists, of known date, to estimate a play's year from its grammatical words, and was never shown a play by Shakespeare or a date given to one. Trained only on others, it puts Shakespeare's plays in roughly the conventional order, and gives the four late plays (_Coriolanus_, _The Winter's Tale_, _Cymbeline_ and _The Tempest_) an average date of 1608, close to the conventional 1609. But the test cannot decide the question. Dramatists' habits differ too much: tested on the other dramatists, each held out in turn, the model misdates their plays by a median of nine years, and the plays of one dramatist as a whole can read twenty years early or late. With that margin, its dates for the late plays do not rule out composition before 1604. The language of the plays neither confirms the Oxfordian dating nor refutes it.
+
+This register's own stylometric study (research/stylometry), registered before anything was counted, tested these plays in sections of about 5,000 words, and its results on them are weak. It found Fletcher's style in the last of the five sections of _Henry VIII_, though about half of the play is usually given to him, and in the second and third of the five sections of _The Two Noble Kinsmen_, whose last two sections came out nearest to Jonson and Daniel. It did not find Middleton in _Timon of Athens_. In _Pericles_ it placed the first section with Shakespeare and the other two with Heywood and Brome, the reverse of the usual division. Its prediction about the collaborations failed, and it concludes that in sections of this size the method often misses a collaborator. It neither supports nor weakens the dating of these plays.
+
+=== Argument 41: The plays express the philosophy of Francis Bacon and his circle
+
+Delia Bacon (no relation to Francis) argued in 1857 that the plays were the work of a group of philosophers and statesmen led by Francis Bacon and including Sir Walter Ralegh and Edmund Spenser. In her view they used the stage to teach a political philosophy, opposed to tyranny, that could not be published openly under Elizabeth and James. The philosophy of the plays, she argued, was that of Bacon's _Advancement of Learning_ and his other writings, and the plays' authorship had to be concealed for political safety [bacon1857]. Mark Twain, though he did not commit himself to Bacon, found the case for a learned author persuasive [twain1909].
+
+== Refutation ==
+
+Delia Bacon's book identifies no documentary evidence and rests on her reading of the plays' meaning. Similarities between the plays and Bacon's thought are of the kind that can be found between any two writers of one age who drew on the same classical and humanist commonplaces [shapiro2010; schoenbaum1991].
+
+The styles of the two writers are strikingly different, and Bacon's surviving verse, his metrical versions of certain psalms (1625), shows no gift for poetry. Bacon's career as lawyer, politician and philosopher is well documented and leaves no room in which the writing of nearly forty plays could be concealed. Stylometric comparisons have consistently distinguished Bacon's writing from Shakespeare's [mccrea2005].
+
+=== Argument 42: Donnelly's cipher in the First Folio reveals Bacon as the author
+
+Ignatius Donnelly, an American congressman, claimed in _The Great Cryptogram_ (1888) to have found a cipher in the text of the First Folio, especially the two parts of _Henry IV_. Counting words on particular pages and columns according to numbers derived from the page numbering, and combining them with various modifiers, he extracted a hidden narrative in which Bacon revealed his authorship of the plays [donnelly1888].
+
+== Refutation ==
+
+Donnelly's method had no fixed rules. The starting points, counting directions, and treatment of hyphenated and bracketed words were all varied freely to produce the desired words, and no one else could reproduce his results from his stated method. Soon after publication the Rev. J. Nicholson applied the same method to the same pages and extracted messages stating that Shakespeare wrote the plays, showing that the procedure could produce anything [friedman1957].
+
+William and Elizebeth Friedman, cryptanalysts who had worked for the United States government, examined Donnelly's and every other alleged Shakespearean cipher. They concluded that none met the basic requirement of a valid cipher, which is that its key, applied consistently, yields a single unambiguous message [friedman1957].
+
+=== Argument 43: "Honorificabilitudinitatibus" in Love's Labour's Lost is an anagram of a Latin claim of Bacon's authorship
+
+In _Love's Labour's Lost_ (5.1) the clown Costard uses the word "honorificabilitudinitatibus". Sir Edwin Durning-Lawrence argued that it is an anagram of _Hi ludi F. Baconis nati tuiti orbi_, "These plays, the offspring of F. Bacon, are preserved for the world". He held that it was placed in the play as Bacon's signature. The same word appears among the scribbles on the Northumberland Manuscript (#44), which also contains Bacon's name [durninglawrence1910].
+
+== Refutation ==
+
+The word is not Shakespeare's invention. It is a long-standing scholastic Latin curiosity, cited as an example of an extremely long word by Dante in _De vulgari eloquentia_ (II.vii) in the form _honorificabilitudinitate_, and it was used by other writers of the period. Its appearance in a comic scene about pedantry is a joke about learned language [friedman1957].
+
+Anagrams of so long a string are almost unlimited in number. Alternative "solutions" naming other authors, or saying something else entirely, are easily constructed. An anagram with so many possible solutions carries no information [friedman1957; shapiro2010].
+
+=== Argument 44: The Northumberland Manuscript links Bacon's papers with Shakespeare's plays
+
+The Northumberland Manuscript, found in 1867 at Northumberland House in London and now at Alnwick Castle, is a collection of copies of writings by Francis Bacon and others. Its outer cover sheet lists the contents, including Bacon's essays and speeches. Scribbled on it are the titles _Richard the second_ and _Richard the third_ (the plays are not in the surviving manuscript), the name "William Shakespeare" written several times, the word "honorificabilitudino", and the name "Mr. ffrauncis Bacon". Baconians argue that the sheet links Bacon's own manuscripts with Shakespeare's plays and suggests that the plays were among Bacon's papers [burgoyne1904; durninglawrence1910].
+
+== Refutation ==
+
+The cover sheet is a scrivener's wrapper, and its scribbles are pen trials by a copyist of the kind common on such sheets. The copyist wrote down names and phrases he had in mind, including the name of a popular author and the titles of two of his popular plays, which had been acted since the mid-1590s and were printed in 1597 [burgoyne1904; schoenbaum1991]. The sheet is usually dated about 1596–97, before the plays were printed with Shakespeare's name in 1598, so the scribe may have known them from the stage or from talk among playgoers.
+
+If anything the sheet is evidence that by the later 1590s the name "William Shakespeare" was associated with _Richard II_ and _Richard III_ by a London scribe working on unrelated papers. There is no evidence that the plays were ever copied into the manuscript, or that Bacon had anything to do with the scribbling.
+
+=== Argument 45: Phrases in Bacon's private notebook, the Promus, recur in the plays
+
+Bacon's private notebook of phrases, proverbs and formulas, the _Promus of Formularies and Elegancies_ (British Library, Harley MS 7017), was compiled in the 1590s. Constance Pott published it in 1883 with hundreds of parallels between its entries and passages in Shakespeare's plays. She argued that the playwright had access to Bacon's private jottings, and so was Bacon himself [pott1883].
+
+== Refutation ==
+
+Most of the _Promus_ entries are proverbs, Latin tags, Bible verses and formulas of speech. If they were in general circulation, their appearance in Shakespeare shows only that both writers drew on the common stock. Many of Pott's parallels are also loose, and similar lists could be made for other writers of the time [friedman1957; schoenbaum1991].
+
+We tested this with a pre-registered study. We took 80 entries that Pott illustrates from Shakespeare, drawn at random, and fixed search patterns for each before searching. We then searched the books of EEBO-TCP Phase I printed before 1595, before Bacon made his notes, leaving out Shakespeare and Bacon. Seventeen entries, 21% (95% CI 14–31%), were found in the same words in other writers. They include Bible verses, tags from Terence, Horace and Virgil, two of Erasmus's proverbs, "a cat may look on a king" in Heywood (1546), and "in my paternoster, but not in my creed" in Perkins (1593). This contradicts Pott's claims that none of the Bible texts or Erasmus's proverbs had been traced in other writers.
+
+chart: promus
+
+Her claim about the salutations fails outright. She held that "good morrow" and "good night" were unknown in England before Bacon's notes. They are used as greetings in 152 printed texts from Caxton (1473) on, including Chaucer, Malory, Hall's chronicle and Marlowe. Holinshed (1577) says that the Irish "vse also the contracted english phrase, god morrow".
+
+The study counts only exact wording, so 21% is a lower bound. An exploratory search, made after the result and not counted, found three of six unfound sayings before 1595 in slightly different words. One example is Heywood's "Seldom comth the better". Even so, the search could not show that most entries were in print before Bacon wrote them down. The argument therefore keeps a little force: some of the parallels Pott collected are not yet traced elsewhere. But a shared phrase is evidence of shared authorship only if it is distinctive and found nowhere else, and one in five of the entries sampled fails that test on the strictest count. The full method and every decision are given with the study.
+
+=== Argument 46: Contemporaries named Oxford as an excellent writer whose work was concealed
+
+Oxford was recognised in his lifetime as a poet and dramatist. _The Arte of English Poesie_ (1589) describes a "crew of Courtly makers" among the nobility "who have written excellently well as it would appeare if their doings could be found out and made publicke with the rest". It names first "that noble Gentleman Edward Earle of Oxford" [puttenham1589]. Francis Meres in 1598 placed "Edward Earle of Oxenforde" first in his list of "the best for Comedy amongst us" [meres1598]. Yet no play by Oxford survives under his own name. Oxfordians argue that the comedies Meres praised are those we know as Shakespeare's, published under a pseudonym because a nobleman could not be seen to write for the public stage [looney1920; ogburn1984; anderson2005].
+
+== Refutation ==
+
+Meres's list of the best for comedy names Oxford and Shakespeare separately, as two different writers. The same book names Shakespeare repeatedly and lists twelve of his plays [meres1598]. Oxfordians reply that Meres would list a pen name as a name, whether or not he knew whose it was. That is possible, but it makes Meres's list evidence of nothing either way, and nothing in his book suggests that he thought the two were one. Puttenham counts Oxford among the courtiers whose verse circulated in manuscript rather than in print, a normal practice among gentlemen. That shows that Oxford wrote, which is not in dispute, not that he wrote the plays [shapiro2010].
+
+Oxford's surviving poems, about sixteen attributed with reasonable confidence, have been edited [may1980]. They are competent courtly verse of the 1570s in an older style, and stylometric comparison finds them unlike Shakespeare's [elliott1996]. That comparison sets a young man's verse of the 1570s against work of the 1590s and after, so it mixes author with date, as the comparison of Marlowe and Shakespeare does (#53); Oxfordians reply that Oxford's style would have changed in twenty years. That Oxford wrote comedies, now lost, is consistent with the documents. That he wrote Shakespeare's is not required by them.
+
+=== Argument 47: Oxford's unexplained £1,000 annuity from the Crown paid for the writing of the history plays
+
+By a Privy Seal warrant of 26 June 1586, Elizabeth I granted Oxford an annuity of £1,000 a year, a very large sum. It was paid quarterly from the Exchequer, and the warrant expressly exempted him from accounting for how it was spent. James I continued it. B. M. Ward, followed by later Oxfordians, argued that the grant was a secret subsidy for Oxford's dramatic work, and in particular for the patriotic English history plays produced in the years of the Spanish war [ward1928; ogburn1984; anderson2005].
+
+== Refutation ==
+
+No document connects the annuity with plays or with any writing. The terms of the warrant are those of a grant to support a nobleman's estate, not of a payment for services. Oxford had by 1586 sold most of his inherited lands to meet his debts, and the Crown had a strong interest in preventing the ruin of the senior earl of the realm [nelson2003].
+
+James I's continuation of the grant after 1603 fits the same purpose. The history plays the argument depends on were the property of the Lord Chamberlain's Men and were performed for profit in the public playhouses, so they had no need of an Exchequer subsidy [shapiro2010].
+
+=== Argument 48: Oxford's close ties to the theatre made him the natural author of the plays
+
+Oxford was deeply involved in the theatre of the 1580s. He was patron of a company of adult players, Oxford's Men, and of a company of boy players. In 1583 he acquired the sublease of the Blackfriars playhouse and passed it to John Lyly, the leading court dramatist of the decade, who was his secretary. Anthony Munday, playwright and pamphleteer, described himself as Oxford's servant. Oxfordians argue that the author of the plays must have been a man of the theatre with exactly these connections, together with the learning and rank the plays seem to require [looney1920; anderson2005].
+
+== Refutation ==
+
+Many noblemen patronised acting companies, among them the Earls of Leicester, Pembroke, Sussex, Derby and Worcester and the Lord Admiral, without anyone supposing them the authors of their companies' plays. Oxford's patronage is documented, but it links him with Lyly, Munday and the players of the 1580s, not with Shakespeare's company. The Lord Chamberlain's Men, formed in 1594, had other patrons [chambers1923, vol. 2; nelson2003].
+
+The man documented as a sharer and actor of that company, named in its patents and remembered by its leading members in his will, is William Shakespeare (#25). On the argument's own terms he had closer ties to the plays' company than Oxford did.
+
+=== Argument 49: Jonson praised Bacon and Shakespeare in the same words, comparing each to "insolent Greece or haughty Rome"
+
+In his First Folio poem Ben Jonson sets Shakespeare against "all, that insolent _Greece_, or haughtie _Rome_ / sent forth, or since did from their ashes come" [folio1623]. In _Discoveries_ he praises Francis Bacon in almost the same words, as one who "hath fill'd up all numbers, and perform'd that in our tongue, which may be compar'd, or preferr'd, either to insolent Greece, or haughty Rome" [jonson1641]. Baconians argue that Jonson knowingly applied the same unique tribute to one man under two names, and that this was his way of signalling the truth to the discerning reader [durninglawrence1910].
+
+== Refutation ==
+
+_Discoveries_ is a commonplace book. Much of it adapts or translates passages from classical and modern authors, and this passage on Bacon echoes the elder Seneca's tribute to Cicero, whose eloquence was compared with that of "insolent Greece". Jonson reused a favourite phrase for the two men he most admired in prose and in poetry. That says something about Jonson's habits of composition but nothing about identity [friedman1957; shapiro2010].
+
+Nor was the tribute unique. We searched the books of EEBO-TCP Phase I printed in 1590–1650 for every passage that names Greece and Rome within twelve words of each other, and read all 418. Other writers used the same comparison to praise six modern writers: Sidney, Du Bartas and Ronsard (Dallington, 1604), Webster (1623), Milton (1645) and Thomas Stanley (1648). The closest is John Ford's commendatory poem in _The Duchess of Malfi_, printed in 1623, the year of the First Folio. It crowns Webster "a Poet, whom no Rome, nor Greece, Transcend". An admirer signing himself "Selvaggi" wrote of Milton: "Greece boasts Homer, Rome boasts Virgil; England boasts Milton, equal to both." The full method and every decision are given with the study.
+
+chart: greece-rome
+
+The comparison was not frequent, and three of the six writers come from a single sentence of Dallington's. But it was a form of praise that writers of the time gave to playwrights and poets they admired. Jonson's use of it for two men no more makes them one than Ford's makes Webster into Bacon. The adjective "insolent", Seneca's own, was not found in English print in EEBO-TCP Phase I before Jonson's Folio poem. So it may be Jonson's borrowing, used twice, as the commonplace-book account would lead us to expect.
+
+_Discoveries_ also contains a separate passage about Shakespeare, "De Shakespeare nostrat[i]". In it Jonson treats him as a different person, a fellow writer whom he "lov'd" and whose fault was that he "flowed with that facility, that sometime it was necessary he should be stop'd" [jonson1641]. Bacon's prose is the reverse of that description.
+
+=== Argument 50: Tobie Matthew wrote to Bacon of a "prodigious wit" who bore Bacon's name but was known by another
+
+Sir Tobie Matthew, Bacon's close friend and correspondent, ended a letter to him written abroad in the early 1620s with a postscript:
+
+> The most prodigious wit that ever I knew of my nation, and of this side of the sea, is of your Lordship's name, though he be known by another.
+
+Baconians read this as a coded acknowledgement that Bacon himself, "of your Lordship's name", was known to the world by another name, Shakespeare [matthew1660; donnelly1888; durninglawrence1910].
+
+== Refutation ==
+
+The postscript says the wit is someone Matthew "knew" abroad, "of this side of the sea", and who has Bacon's surname. It is not Bacon himself, whom Matthew would hardly describe to his face as a third person. The man has been identified as an English Jesuit on the Continent, Thomas Southwell, whose family name was Bacon. The _Dictionary of National Biography_ dates the letter after January 1621, makes this identification, and calls the Baconian reading a "tortured" one. Matthew, a Catholic convert living abroad, was in a position to know Southwell [dnb1898].
+
+Read in the plain sense, the postscript is a compliment to Bacon by way of a namesake. It does not mention plays, poems or Shakespeare.
+
+=== Argument 51: Bacon described himself as a "concealed poet"
+
+In March 1603, as James VI of Scotland travelled south to take the English throne, Bacon wrote to the poet John Davies, who was among those going to meet the new king, asking him to speak well of Bacon to James. He closed: "So desiring you to be good to concealed poets, I continue your very assured, Fr. Bacon" [spedding1861, vol. 3]. Baconians take this as Bacon's own admission that he was a poet who wrote under concealment [durninglawrence1910].
+
+== Refutation ==
+
+Bacon did write verse and entertainments that were not published under his name. They include devices and speeches for the Earl of Essex's entertainments at court in the 1590s and his contributions to the Gray's Inn revels, which were known to his friends. Writing to a poet, he playfully includes himself among the poets in a self-deprecating closing. The phrase cannot carry the weight of a secret authorship of thirty-six plays [spedding1861, vol. 3; shapiro2010].
+
+When Bacon's verse did appear under his name, in _The Translation of Certaine Psalmes into English Verse_ (1625), it showed none of the dramatic gift the argument requires (#41).
+
+=== Argument 52: Marlowe's death in 1593 was faked, and the name Shakespeare first appeared in print weeks later
+
+Christopher Marlowe was killed at Deptford on 30 May 1593, in a house where he had spent the day with Ingram Frizer, Nicholas Skeres and Robert Poley, all of whom had worked for Sir Francis Walsingham's intelligence network or for Walsingham's cousin Thomas, Marlowe's patron. Marlowe was then under investigation by the Privy Council on charges of atheism. Calvin Hoffman argued that the killing was staged so that Marlowe could escape prosecution and continue writing abroad under another name. He pointed out that the name "William Shakespeare" first appeared in print in _Venus and Adonis_, entered for publication on 18 April 1593 and on sale in London by 12 June 1593, within days of Marlowe's supposed death [hoffman1955].
+
+== Refutation ==
+
+The death was the subject of an inquest by the Queen's own coroner, William Danby, with sixteen jurors who viewed the body. The inquisition, discovered by Leslie Hotson in 1925, records the wound and the circumstances, and Frizer was pardoned on grounds of self-defence. Marlowe was buried at St Nicholas, Deptford, on 1 June 1593 [hotson1925; nicholl1992]. A faked death would have required the complicity of the coroner, the jury and the parish. Some modern Marlovians argue that complicity from the inquest itself: Deptford was within the verge, the area about the Queen's person, so the coroner of the royal household acted; the three witnesses were all men of the intelligence world; and Frizer was pardoned within a month. These features do make the witnesses' story open to doubt, and Charles Nicholl, who doubts it, concludes that Marlowe was killed for political reasons and the inquest told a convenient tale [nicholl1992]. A false account of a real killing explains them as well as a faked death does, and only the faked death needs sixteen jurors to have viewed a body that was not Marlowe's.
+
+_Venus and Adonis_ was entered for publication in April, while Marlowe was alive, so its timing proves nothing. Shakespeare was already a working dramatist by 1592 (#23, #32). Modern attribution studies treat the two as different writers who collaborated: the _New Oxford Shakespeare_ credits Marlowe as co-author of the _Henry VI_ plays, which presupposes two hands [taylor2016].
+
+This register's own stylometric study (research/stylometry; see #53) found that none of Shakespeare's 27 plays of single authorship is nearest in style to a play of Marlowe's, at any setting from 200 words up, though the method recognises Marlowe poorly. It placed _1_ and _3 Henry VI_ and the early printed versions of _2_ and _3 Henry VI_ nearest to Marlowe as wholes. But it placed _Arden of Faversham_ and _Locrine_ there too, every section of _The True Tragedy_ (the early _3 Henry VI_) nearest to Peele, and the Folio _2 Henry VI_ nearest to Shakespeare. The study's own rule is that it should not be cited on its own for plays of the early 1590s, so these results neither support nor weaken the view that Marlowe collaborated on the _Henry VI_ plays.
+
+=== Argument 53: Mendenhall's word-length measurements found Marlowe's style indistinguishable from Shakespeare's
+
+In 1901 the physicist T. C. Mendenhall published the results of counting the lengths of hundreds of thousands of words, with the help of assistants, to produce the characteristic curve of each author's word lengths. Shakespeare's curve differed clearly from Bacon's, but it matched Marlowe's almost exactly. Mendenhall observed that the agreement between Shakespeare and Marlowe was as close as that between different works by the same author [mendenhall1901]. Marlovians cite the study as objective evidence that Marlowe and Shakespeare were one writer [hoffman1955].
+
+== Refutation ==
+
+Word-length distribution is a crude measure, much influenced by genre and form. C. B. Williams showed in 1975 that the difference Mendenhall found between Shakespeare and Bacon arose because Mendenhall compared Shakespeare's verse with Bacon's prose. Verse and prose by the same writer differ in the same way. Marlowe and Shakespeare both wrote blank verse for the same stage in the same decade, so similar curves are to be expected [williams1975].
+
+Modern stylometric methods based on the frequencies of common function words and on other markers distinguish Marlowe's writing from Shakespeare's consistently [elliott1996; taylor2016].
+
+This register has run its own test (research/stylometry). It was registered before anything was counted, and its settings were fixed in advance. It took 203 plays thought to be of single authorship by 30 dramatists of 1580–1642 from EEBO-TCP, counted their 500 commonest words other than names, and asked which other play each play was nearest to. Five plays in six were nearest to a play by the same author, and no random shuffle of the authors' names, in 10,000, did as well. The chart gives each dramatist's share:
+
+chart: stylometry
+
+Twenty-six of Shakespeare's 27 plays were nearest to another of his. None was nearest to Marlowe, except _Henry V_ at the crudest setting tried, of 100 words. One of Marlowe's five plays, _The Jew of Malta_ in its edition of 1633, was nearest to Shakespeare's _The Taming of the Shrew_, so the study's prediction that no such pair would be found failed, by that one play, at 500 and at 1,000 words. That edition is a late text which Heywood may have revised. The method recognises Marlowe poorly: only three of his five plays were nearest to another of his. And Marlowe's plays all date from before 1593, while most of Shakespeare's are later, so the comparison mixes author with date. The Marlovian claim is that Marlowe went on writing after 1593, and a test of his early plays cannot settle that. The study gives no support to the claim that the two were one writer, and on its own it cannot show much about Marlowe either way. The stronger evidence is the record of Marlowe's death (#52).
+
+=== Argument 54: A 1599 report says the Earl of Derby was "busyed only in penning commodies for the common players"
+
+William Stanley, sixth Earl of Derby (1561–1642), had the initials W. S. Letters of 30 June 1599 from George Fenner (Chambers gives "Fanner") to two correspondents abroad, now among the State Papers, report that the Earl of Derby was then "busy penning comedies for the common players" [chambers1923, vol. 2]. This is a contemporary statement that a nobleman was writing comedies for the public stage at the height of Shakespeare's career. Abel Lefranc built on it and on Derby's travels in France, arguing that the court of Navarre depicted in _Love's Labour's Lost_ reflects Derby's experience. He concluded that Derby wrote the works of "William Shakespeare" [lefranc1918].
+
+== Refutation ==
+
+The Fenner letter shows the opposite of what the argument needs. When a nobleman wrote plays for the common players, an observer said so by name. Derby's own company, Derby's Men, played at court in the winters of 1599–1600 and 1600–01. Chambers draws the natural inference that "his own company were chosen as the exponents of his art". They were a different company from the Lord Chamberlain's Men, which performed Shakespeare's plays. None of Derby's comedies is known to survive [chambers1923, vol. 2; schoenbaum1991].
+
+Derby lived until 1642. If he were Shakespeare, the composition of new plays would have stopped about 1613 while the author lived for nearly thirty years more. Meanwhile the publication of the First Folio in 1623 would have been organised by the actors without any reference to him [schoenbaum1991].
+
+=== Argument 55: Sir Henry Neville's Tower notebook contains notes matching the coronation scene of Henry VIII
+
+Sir Henry Neville (c. 1562–1615) was a diplomat and ambassador to France, whom his proponents describe as distantly related to Shakespeare's mother. He was imprisoned in the Tower of London from 1601 to 1603 for his part in the Essex rebellion. Brenda James and William D. Rubinstein argue that he was the author. Their central exhibit is a manuscript notebook that they attribute to Neville during his imprisonment, containing detailed notes on the ceremonial of Anne Boleyn's coronation. They argue that these notes correspond to the elaborate stage directions for the coronation procession in _Henry VIII_ (4.1), written a decade later. They also argue that the darker tone of the plays after 1601 reflects Neville's imprisonment, and that his life and family connections fit the works throughout [james2005].
+
+== Refutation ==
+
+The coronation procession in _Henry VIII_ is taken closely from the account in Holinshed's _Chronicles_, the play's main source [bullough1957, vol. 4]. Any notes on the same ceremony drawn from chronicle or heraldic records would correspond to it, so the notebook, dated 1602, which James and Rubinstein attribute to Neville, shows at most that two writers used similar sources.
+
+The "darkening" of the plays is a critical interpretation, not a fact that requires a biographical cause. No contemporary connects Neville with poetry or plays, and there is no evidence that he had any link with the Lord Chamberlain's Men.
+
+=== Argument 56: Mary Sidney, Countess of Pembroke, was the "Sweet Swan of Avon"
+
+Mary Sidney Herbert, Countess of Pembroke (1561–1621), was the most important woman writer of her age and patron of a literary circle at Wilton House, near Salisbury and the Wiltshire Avon. She completed her brother Philip Sidney's verse translation of the Psalms and translated Robert Garnier's tragedy _Marc Antoine_ as _Antonius_ (1592), which anticipates _Antony and Cleopatra_. The First Folio is dedicated to her sons, William Herbert, Earl of Pembroke, and Philip Herbert, Earl of Montgomery. Robin Williams argues that Jonson's "Sweet Swan of Avon" refers to Mary Sidney at Wilton, and that she was the hidden author [williams2006].
+
+== Refutation ==
+
+The Folio's dedication to the Herbert brothers needs no secret explanation. William Herbert was Lord Chamberlain from 1615 to 1626, the officer of the court with authority over the King's Men. The dedication says the brothers had "prosequuted both them, and their Authour living, with so much favour", which describes patrons of the company [folio1623].
+
+In the same volume Leonard Digges ties the author to "thy Stratford Moniment", which most naturally places Jonson's Avon in Warwickshire, though Oxfordians read the Folio's "Avon" otherwise [folio1623] (#25). No contemporary associates Mary Sidney with the public stage, and her known dramatic work, _Antonius_, is a closet drama in the French Senecan manner, unlike the plays of the public theatre.
+
+=== Argument 57: John Davies called Shakespeare "our English Terence", and Terence was said to be a front for noblemen
+
+In _The Scourge of Folly_ (1610), John Davies of Hereford addressed an epigram "To our English Terence, Mr. Will. Shake-speare" [davies1610; chambers1930, vol. 2]. The Roman comic dramatist Terence was a freed slave from Africa, and in his own lifetime he was accused of passing off as his own plays written with the help of noble friends, Scipio and Laelius. His prologues answer the charge without denying it, and the story was told in Suetonius's life of Terence, which was printed with his plays in Renaissance editions. Oxfordians argue that Davies chose the comparison as a knowing hint: Shakespeare, like Terence, was the public face of a nobleman's plays [nir2023b; nir2023c; ogburn1984].
+
+== Refutation ==
+
+Terence was the model of comedy in every Elizabethan grammar school, read and acted by schoolboys, so "our English Terence" is a natural compliment to a writer of comedies (#12).
+
+The epigram itself is addressed to an actor. It begins "Some say (good Will) which I, in sport, do sing, / Had'st thou not plaid some Kingly parts in sport, / Thou hadst bin a companion for a King" [chambers1930, vol. 2]. Davies's "English Terence" is the player who acted kings on the stage, and he is praised for his "raigning Wit". If Davies meant that the player was only a front, the joke is concealed so well that it cannot be told from a straightforward tribute to a player who was also a writer, which is how the epigram has normally been read.
+
+This register's own study (research/terence) searched the books of 1570–1650 in EEBO-TCP Phase I for Terence. The story of Scipio and Laelius was well known: Ascham, Sidney, Montaigne, Davenant and others tell it, always to the credit of the nobles or of poetry. But in the four passages found that compare a modern writer with Terence, naming eleven writers in all, none recalls it. Meres sets English translators beside Terence for their translations; a commendatory poet of 1646 prefers his author to Terence. The nearest to the Oxfordian reading is Thomas Thorpe's dedication of 1610, which makes the Earl of Pembroke a Scipio and his translator "your poore Pacuuius, Terence, or Ennius, (or what you list, so he be yours)": a poet belonging to a patron, not a patron writing under a poet's name. Contemporary usage gives no support to the hidden meaning.
+
+=== Argument 58: Joseph Hall's "Labeo" was a poet who hid behind another's name
+
+Joseph Hall's verse satires, _Virgidemiarum_ (1597–98), repeatedly attack a poet called Labeo: "For shame write better Labeo, or write none, / Or better write, or Labeo write alone" [hall1598, 2.1]. In a later book Hall says that Labeo "is whip't, and laughs mee in the face", and asks: "Who list complaine of wronged faith or fame / When hee may shift it to anothers name?" [hall1598, 4.1]. John Marston, answering Hall in 1598, wrote "So Labeo did complaine his loue was stone, / Obdurate, flinty, so relentlesse none" [marston1598]. This echoes Venus's complaint to Adonis in _Venus and Adonis_: "Art thou obdurate, flintie, hard as steele?" Anti-Stratfordians, Baconian and Oxfordian, conclude that the author of _Venus and Adonis_ was known in 1597–98 as a poet who wrote under another man's name [nir2023b].
+
+== Refutation ==
+
+The line about shifting blame "to anothers name" is about Hall's own satire, not about a pseudonymous poet. Hall complains that because he "smite[s] and hide[s] the galled place", veiling his targets, those he attacks can laugh it off. Like the cuttle-fish hiding in its ink, a victim need not complain of slander when he can pretend that the satire is aimed at someone else [hall1598, 4.1].
+
+The name comes from Persius, whose Labeo is a bad translator of Homer, and Hall uses it for a type of bad poet. His fullest description of Labeo is of a writer of heroic verse who borrows whole pages from Petrarch, coins compound epithets in the manner of Sidney's _Arcadia_, invokes "the spirit of Astrophel" and began his career with pastoral [hall1598, 6.1]. That does not fit the author of _Venus and Adonis_, and critics have proposed several poets, among them Drayton and Marston himself. Marston's echo of _Venus and Adonis_ shows that he connected the name with that poem, in a quarrel in which both satirists used the name loosely, but it does not show that its author wrote under a false name.
+
+=== Argument 59: Jonson's Sogliardo mocks the Stratford man as a rustic who bought a coat of arms
+
+In 1596 the College of Arms granted a coat of arms to John Shakespeare, the Stratford man's father, with the motto _Non sanz droict_ ("not without right"). In Ben Jonson's _Every Man Out of His Humour_ (1599), Sogliardo, a rich and foolish rustic "so enamoured of the name of a gentleman", buys a coat of arms; when he blazons it, Puntarvolo suggests "Let the word bee, Not without mustard" [jonson1616]. Sogliardo's crest is "your Bore without a head Rampant" [jonson1616], and the boar was the crest of the de Veres, Earls of Oxford. Most scholars accept this as a joke at the Shakespeares' motto. Anti-Stratfordians argue that Jonson, who knew the playwright, mocked the Stratford man as a boor with money, not as a poet, and Phoebe Nir reads the play as satire on a financial arrangement between the Earl of Oxford and the Stratford man [nir2023c; ogburn1984; price2001].
+
+== Refutation ==
+
+Sogliardo is not a portrait of Shakespeare. He is the brother of the miser Sordido and a social climber from the country who wants to be thought a gentleman. The jibe at the motto is the only particular that connects him with the Shakespeares, and Jonson's satire borrowed such details from many people [schoenbaum1977].
+
+A joke about a family's newly bought gentility is no evidence about who wrote the plays. Elizabethan writers mocked one another for social pretension constantly, and Jonson, the stepson of a bricklayer, was mocked in turn. The same Jonson wrote, twenty-four years later, that Shakespeare was the "Sweet Swan of Avon" and the author of the Folio plays (#25). The headless boar is the one detail that could point to a nobleman, and the play explains it itself. Carlo Buffone glosses it at once: "A Swine without a head, without braine, wit, any thing indeed, ramping to gentilitie" [jonson1616]. The joke is on the upstart's want of brains, and boars were common charges in heraldry. Nothing in the play mentions a hidden author or payment for the use of a name; that reading is supplied by the theory.
+
+=== Argument 60: The books behind the plays were Oxford's books
+
+Several of Shakespeare's most important sources were close to the Earl of Oxford. Arthur Golding, who translated Ovid's _Metamorphoses_ (1565–67), the classical book Shakespeare used most, was Oxford's uncle, and he dedicated his translation of Justin (1564) to the fourteen-year-old earl, then a ward in Cecil's house. Oxford's tutor Laurence Nowell once owned the manuscript of _Beowulf_, which some Oxfordians hear in _Hamlet_. Above all, _Cardanus Comforte_, the English translation of Girolamo Cardano's _De Consolatione_, was "published by commaundement of the right honourable the Earle of Oxenford" in 1573, with a prefatory letter and poem by Oxford [cardanus1573]. Since Hardin Craig's study of 1934, scholars have called it "Hamlet's book", the book the prince carries when he enters to speak "To be or not to be" [craig1934]. Oxford's letter asks "VVhat doth auaile the Rose vnlesse an other toke pleasure in the smell?", which Oxfordians compare with Juliet's rose that "by any other name would smell as sweet". Oxfordians conclude that the author of the plays grew up among these books [nir2026; anderson2005; ogburn1984].
+
+== Refutation ==
+
+These books were printed, and they were best-sellers. Golding's Ovid went through at least seven editions by 1612 and was the standard English Ovid for every reader of poetry. _Cardanus Comforte_ was printed in 1573 and again in 1576, and anyone in London could buy it. That Oxford sponsored a book Shakespeare later used shows only that both read popular books. The _Beowulf_ manuscript was unknown to anyone in the period and was not printed until 1815; resemblances between it and _Hamlet_ are of the kind found between any two tales of revenge at a royal court.
+
+Craig's "Hamlet's book" is itself a conjecture: _Hamlet_ does not name the book [craig1934]. The thoughts it shares with Cardano, on death as a sleep and on the troubles of life, are commonplaces of consolation literature that go back to Seneca and Boethius. Oxford's rose makes a different point from Juliet's. His letter asks what avails the tree unless it yields fruit to another, and the rose unless another takes pleasure in its smell: a thing has value only when others enjoy it. Juliet says that a name makes no difference to what a thing is. The rose and its scent were among the most common figures of the period.
+
+=== Argument 61: The plays satirise the court of the 1570s and 1580s, when the Stratford man was a child
+
+Oxfordians read several plays as satires on court politics of the 1570s and early 1580s. Following Eva Turner Clark (1931), they see in _A Midsummer Night's Dream_ a mockery of Queen Elizabeth's courtship by the Duke of Alençon (1579–82): Titania, the fairy queen, dotes on Bottom with an ass's head, and Oberon's love-juice recalls the "love potions" Alençon's envoy Jean de Simier was accused of giving the Queen. Rima Greenhill argues that _Love's Labour's Lost_, with its masque of Muscovites and its talk of sables, reflects English negotiations with Ivan the Terrible, including his proposal in 1582–83 to marry Lady Mary Hastings, the Queen's kinswoman [greenhill2023; nir2025]. Such satire, the argument goes, could only have been written by a courtier who saw these events, at a time when the Stratford man was a boy in Warwickshire, and only a nobleman could have dared it [nir2026; ogburn1984; anderson2005].
+
+== Refutation ==
+
+Allegorical readings of this kind can be found in any play, and they are chosen after the fact. Nobody in the period is recorded as reading _A Midsummer Night's Dream_ as a satire on the Queen, and an author who showed Elizabeth besotted with an ass, if he were understood, would have been in trouble whatever his rank. The play is usually dated to 1595–96, and it was printed in 1600 with no sign of offence.
+
+The Russian matter was public knowledge in print. Sir Jerome Bowes's embassy of 1583 and the earlier Muscovy voyages were printed in Hakluyt's _Principal Navigations_, and Giles Fletcher published _Of the Russe Common Wealth_ in 1591 [hakluyt1598]. At the Gray's Inn Christmas revels of 1594–95, gentlemen of the inn disguised themselves as Russians in a masque, and editors of _Love's Labour's Lost_ have long connected the play's Muscovites with that entertainment [woudhuysen1998]. A London playwright of the 1590s had all he needed. The plays' dating is discussed further under #40.
+
+=== Argument 62: Shakespeare was never in trouble with the authorities, though other dramatists were jailed
+
+Elizabethan and Jacobean England punished writers who offended. Thomas Kyd was arrested and tortured in 1593, Ben Jonson was jailed for _The Isle of Dogs_ (1597) and again for _Eastward Ho_ (1605), and John Hayward was imprisoned for his history of Henry IV. Yet Shakespeare's plays depicted the deposition of a king, mocked courtiers and, in 1601, served the Earl of Essex's followers, who paid for a performance of _Richard II_ on the eve of their rising. Several of the conspirators were executed. The author was never questioned. Anti-Stratfordians argue that a commoner who wrote such plays would have been punished, and that the author must have been someone the authorities could not touch, or would not name [nir2026; nir2023b].
+
+== Refutation ==
+
+The authorities did act against the plays and the company, in the ways usual for the theatre. The deposition scene of _Richard II_ was left out of all three quartos printed in Elizabeth's lifetime (1597, 1598) and first printed in 1608. After the Essex rising it was the actor Augustine Phillips, a sharer in Shakespeare's company, who was examined about the performance, and he said that the players had been paid forty shillings above their usual fee to revive an old play [chambers1930, vol. 2]. The company was not punished, and it played at court a few days later. Sir John Oldcastle, the original name of Falstaff, was changed after protest from his descendants, the Lords Cobham, and the epilogue to _2 Henry IV_ disowns the identification. The manuscript of _Sir Thomas More_, to which Shakespeare contributed, carries the Master of the Revels' order to "leave out the insurrection wholly" [clare1990; dutton1991].
+
+Plays were licensed in advance by the Master of the Revels, and when a play gave offence it was the players and printers who were called in. The writers who were jailed were punished for personal satire on living people (Jonson's jokes about the Scots in _Eastward Ho_) or, in Kyd's case, for papers found in a search. Shakespeare's histories were orthodox Tudor history, taken from chronicles printed with official approval, and he wrote little personal satire; where offence was taken, as by the Lords Cobham at the name of Oldcastle, the name was changed. That he stayed out of prison is consistent with how the censorship worked.
+
+=== Argument 63: The works contain no Warwickshire dialect
+
+Stratfordian biographers have often said that Shakespeare's language preserves the dialect of his native Warwickshire. David Kathman lists such words as "ballow" (a cudgel), "batlet" (a washing-beetle) and "honey-stalks" (clover) [edmondson2013]. Anti-Stratfordians reply that the dialect is not there. Phoebe Nir quotes a scholar of 1900 who was surprised to find "not a single Warwickshire word among the 6,000" in _Venus and Adonis_ [nir2023a]. Rosalind Barber searched EEBO-TCP for the words claimed as Warwickshire dialect, and found that most were used in print by writers with no connection with Warwickshire, and that several were classed as Warwickshire dialect only because Shakespeare had used them. On this view, the plays show no sign of the author's supposed upbringing [barber2016].
+
+== Refutation ==
+
+Barber's study shows that the dialect claims were overstated, and that a handful of words cannot prove a Warwickshire upbringing. It does not show that the author was not from Warwickshire. A professional writer for the London stage and the London book trade wrote in the literary language of London, as did other provincial writers. Marlowe's plays do not read like Kent, and Michael Drayton, who was born in Warwickshire, wrote in the same literary English as his London contemporaries. The absence of dialect is what would be expected from any author.
+
+This register's own study (research/dialect) tested this with a list made without reference to the plays: the 1,022 words of G. F. Northall's _Warwickshire Word-Book_ (1896) that are rare in the other printed books of 1580–1642, leaving out every entry Northall illustrates from Shakespeare. Counted in 203 plays by 30 dramatists, the words did not separate the five dramatists born or brought up in and around Warwickshire (Marston, Davenant, Nabbes, Cartwright and Randolph) from the rest: an exact test gave p = 0.37. Only about a quarter of the matches were the dialect words at all; the rest were names, contractions and stage accents. So the presence or absence of such words cannot show where a dramatist grew up. Shakespeare's plays came 11th of the 30 on the same list, but since the list did not tell the Warwickshire men from the rest, that place shows nothing either way.
+
+The plays do contain local references that are hard to explain otherwise. In the Induction to _The Taming of the Shrew_, Christopher Sly is "old Sly's son of Burton-heath", and he owes money to "Marian Hacket, the fat ale-wife of Wincot". Barton-on-the-Heath, where Shakespeare's aunt and uncle Lambert lived, and Wincot are villages near Stratford, and Hackets are recorded in the area [edmondson2013]. Allusions like these, not dialect words, are the local trace in the works, and they point to Stratford.
+
+=== Argument 64: The First Folio was a project of Oxford's family
+
+The First Folio (1623) is dedicated to "the most noble and incomparable paire of brethren", William Herbert, Earl of Pembroke, and Philip Herbert, Earl of Montgomery [folio1623]. Montgomery was married in 1604 to Susan de Vere, the Earl of Oxford's daughter, and Pembroke had been proposed in 1597 as a husband for her sister Bridget. Oxfordians argue that the Folio was published by Oxford's family and their allies. They point out that 1623 was the year of the crisis over Prince Charles's proposed Spanish marriage, which these Protestant noblemen opposed, and that Oxford's son Henry, the eighteenth Earl, was then in the Tower for speaking against it. The publication of the plays, on this view, was a political act by the author's family, under a name that protected them [nir2023b; anderson2005].
+
+== Refutation ==
+
+The Herbert brothers were the natural dedicatees whoever the author was. Pembroke was Lord Chamberlain from 1615 to 1626, the court officer responsible for the King's Men, and Montgomery succeeded him. The dedication says they had "prosequuted both them, and their Authour living, with so much favour", which describes patrons of the company and its playwright, not his family (#56). The book was a commercial venture by the stationers William Jaggard, Edward Blount and their partners, and its preparation was under way by 1622.
+
+Oxford's family is nowhere mentioned in the Folio, and the volume is not anti-Spanish in any visible way. Oxford's son Henry was released at the end of 1623, after the Spanish match had collapsed. The Folio instead names Shakespeare as a fellow of the actors Heminges and Condell, who signed its prefaces, and on its most natural reading places its author at "Stratford" and the Avon (#25). A family publishing the works of its own head would have had every reason to say so once he was nineteen years dead.
+
+=== Argument 65: The Countess of Oxford's will kept up an allowance to her "dumb man"
+
+Elizabeth Trentham, Oxford's widow, made her will in November 1612 and died a few weeks later [tna1613]. Phoebe Nir says that the will orders the continued payment of an annual allowance to someone the Countess called her "dumb man", until his death. She suggests that this was the Stratford man, a front ("dumb" in the sense of silent) who was paid by Oxford's family, in theatre shares and in cash, for the danger of claiming politically sensitive writings as his own [nir2024b; nir2023b].
+
+== Refutation ==
+
+We have found no evidence for this bequest. Descriptions of the will list bequests to the Countess's son, relatives, friends and servants, to the poor of Hackney and Castle Hedingham, and to London prisons and hospitals, but none that we have seen mentions a "dumb man", and Nir does not cite the passage [tna1613]. If the words are found in the will, this argument will be revised.
+
+If the bequest exists, a "dumb man" in a will of 1612 is most naturally a mute servant or dependant, whom a charitable household might well support for life. Nothing would connect him with Stratford. The Stratford man was a prosperous householder there, with his own income from land, tithes and his share in the King's Men, and he was named in his own will in 1616.
+
+=== Argument 66: The Stratford man made no major purchase after Oxford died in 1604
+
+The Stratford man bought New Place, the second-largest house in Stratford, in 1597, and 107 acres of land in Old Stratford in 1602. Phoebe Nir says that he "never made another major purchase after Edward de Vere died in 1604, even though he lived for another 12 years". The implication is that his money came from Oxford, as payment for the use of his name, and stopped at Oxford's death [nir2024b].
+
+== Refutation ==
+
+The claim is false. On 24 July 1605, a year after Oxford's death, the Stratford man paid £440 for a half-interest in a lease of tithes in Old Stratford, Welcombe and Bishopton, which was the largest single purchase of his life. On 10 March 1613 he bought the gatehouse of the old Blackfriars priory in London for £140 [chambers1930, vol. 2; schoenbaum1977]. Both deeds survive, and his signature on the Blackfriars conveyance and mortgage is one of the six (#2).
+
+=== Argument 67: Jonathan Hope's linguistic evidence shows the author was a decade older than Marlowe
+
+English grammar was changing in the late sixteenth century. The use of the auxiliary "do" was becoming regulated, as in modern "did you go?" in place of "went you?", and some forms of the relative pronoun and of "thou" and "you" were shifting. Jonathan Hope measured these changes in the plays of Shakespeare and his contemporaries [hope1994]. Phoebe Nir says that Hope "developed a method to assess the birth years of various writers based on the changing usages of English", and that "to his surprise" the method found that Shakespeare's plays "seemed to have been written by a man about a decade older than Marlowe", although Marlowe and the Stratford man were born in the same year. A writer born about 1554 is close in age to Oxford, born in 1550 [nir2023a].
+
+== Refutation ==
+
+Nir does not cite a page, and we have not found in Hope's book any estimate of a writer's birth year. What Hope does find is that Shakespeare's use of auxiliary "do" is more old-fashioned than that of his younger collaborators. He explains it by Shakespeare's age, his upbringing in rural Warwickshire, his education and his class, as against Fletcher's, which would lead the younger man to use more of the incoming forms [hope1994]. That may be what Nir has in mind. Hope's study uses these variables to separate the shares of collaborators in plays written by more than one author, such as Shakespeare's with Fletcher and Middleton, and he accepts Shakespeare of Stratford as the author [hope1994]. His explanation of Shakespeare's older forms rests on the Stratford man's own birth and background.
+
+Variation of this kind depends on region, education, social class and genre as well as on age. Changes that began in London reached the provinces later, so a writer brought up in a Warwickshire market town would be expected to use older forms than a Londoner of the same age. Measures of this sort cannot fix a writer's birth within a decade.
+
+We tested this in a pre-registered study (research/birth-year). In 203 plays by 30 dramatists of 1580–1642, it counted the negatives formed with "do" ("I do not know") against the older form ("I know not"). The newer form does grow more common with later birth, but writers born in the same years differ widely: Dekker and Jonson, both born in 1572, use it in 12% and 29% of such negatives, Marston (born 1576) in 3% and Webster (born 1580) in 43%. Predicting each dramatist's birth year from the others, the measure is off by a median of twelve years, so this measure cannot date a writer within a decade. The study did not test Hope's fuller measure, which counts "do" in affirmatives and questions as well, and its failure does not show that no measure could. Shakespeare's plays use the newer form in 29% of their negatives, more than Jonson, Fletcher or Middleton and more than three times as often as Marlowe, but with errors this large their place on the line says nothing reliable about their author's age, older or younger. If Hope or another linguist is shown to have made the claim, this argument will be revised.
+
+=== Argument 68: Robert Greene and other Elizabethan writers were Oxford's pen names
+
+Robert Prechter argues in _Oxford's Voices_ that Oxford wrote a large body of Elizabethan literature under other men's names, which Prechter calls "allonyms" because they were borrowed from real people. Among them, he says, are Robert Greene and Thomas Lodge, and the authors of propaganda pamphlets of the Armada years [prechter2021; nir2024a]. Phoebe Nir describes the pamphlet war of 1592 between "Greene" and Gabriel Harvey as a quarrel between Oxford and Harvey. When Harvey threatened to expose the author behind Greene, she says, Oxford "killed off" the character with pamphlets supposedly written on Greene's deathbed. On this view _Greenes Groats-worth of Wit_, with its attack on the "upstart Crow", is Oxford's work too [nir2025a].
+
+== Refutation ==
+
+Robert Greene is one of the best-documented writers of the period. He took his BA at St John's College, Cambridge in 1580 and his MA at Clare in 1583, and he signed his title pages as Master of Arts of both universities [venn1922]. His death on 3 September 1592 was described in detail by his enemy Gabriel Harvey, who visited the shoemaker's house near Dowgate where Greene died in debt, spoke to his landlady, and printed Greene's note to his abandoned wife [harvey1592]. Harvey's pamphlet is an attack on a dead man, not on a living earl.
+
+Henry Chettle, who prepared _Groats-worth_ for the press, said that he had copied it out from Greene's papers, and apologised for the offence it gave to one of the playwrights it attacked [chettle1592] (#23). Prechter's attributions rest on parallels of phrase and theme across very different writers, the method that would also make the most popular authors of the 1580s into a single man. No document links Oxford with any of these names.
+
+=== Argument 69: Camden's history of Elizabeth's reign erases Oxford
+
+William Camden's _Annales_ of Elizabeth's reign was written with the help of Lord Burghley's papers, and Phoebe Nir calls it "a work of PR". Oxford, she says, is mentioned by name only once, apart from his attendance at great events, in a note on his father's death: "Edw. Earle of Oxford, who ouer-threw and wasted his Patrimony" [camden1625; nir2026]. Oxford knew Camden and had praised him. Nir argues that so curt a dismissal of the age's greatest writer, the Queen's favourite, is one of many signs that Oxford was deliberately erased from the historical record [nir2026].
+
+== Refutation ==
+
+The _Annales_ is a political history of the reign: its subjects are diplomacy, war, religion, Parliament, plots and the deaths of statesmen. Oxford held no office of state apart from his hereditary place as Lord Great Chamberlain, and Camden records him in that capacity: among the commissioners who tried Mary Queen of Scots in 1586, and among the noblemen who volunteered against the Armada in 1588 [camden1625]. His remark on Oxford's spending is accurate, since Oxford sold most of his inherited estates.
+
+Camden did name the age's writers when he wrote about them, and he named Shakespeare. His _Remaines_ (1605), published a year after Oxford's death, lists "Sir Philipp Sidney, Ed. Spencer, Samuel Daniel, Hugh Holland, Ben: Iohnson, Th. Campion, Mich. Drayton, George Chapman, Iohn Marston, William Shakespeare, & other most pregnant witts of these our times" [camden1605]. Oxford is not on the list. If Camden knew that his friend was Shakespeare, he concealed it by naming Shakespeare.
+
+=== Argument 70: Oxford and Queen Elizabeth had a secret son, the Earl of Southampton
+
+The "Prince Tudor" theory holds that Oxford and Queen Elizabeth were lovers in the early 1570s, and that their son was secretly raised as Henry Wriothesley, third Earl of Southampton, the dedicatee of _Venus and Adonis_ and _Lucrece_. Southampton is then the "fair youth" of the Sonnets, which on this reading are a coded record of a royal heir denied his throne. Hank Whittemore reads the central sonnets as a chronicle of Southampton's imprisonment after the Essex rising of 1601, and of his release on the accession of James I, bought by Oxford's agreement to bury his own identity as Shakespeare. The theory was developed by Percy Allen and B. M. Ward in the 1930s and by Dorothy and Charlton Ogburn [ogburn1952; whittemore2005]. It explains why so much effort would have been spent to hide the author's identity.
+
+== Refutation ==
+
+There is no evidence of a pregnancy. Elizabeth lived surrounded by courtiers and watched by foreign ambassadors who reported every rumour, and no one recorded that she was with child in 1573. Southampton's birth on 6 October 1573 at Cowdray was announced by his father, the second earl, in a letter to a neighbour the same month [akrigg1968]. The Sonnets do not name the youth, and their language of a "beauteous" and "tender heir" is the language of the conventional poems urging a young man to marry.
+
+Phoebe Nir, who once held the theory, has investigated its origins and concluded that its evidence "simply evaporated under scrutiny", and that it grew from weak inferences by its early proponents [nir2026a]. Most Oxfordians do not accept it.
+
+=== Argument 71: Jonson's "Starre of Poets" is the supernova of 1604, which marked Oxford's death
+
+Ben Jonson's poem in the First Folio ends: "But stay, I see thee in the Hemisphere / Aduanc'd, and made a Constellation there! / Shine forth, thou Starre of Poets" [folio1623]. Phoebe Nir argues that this refers to a real event, the supernova of 1604, which "exploded across the heavens in 1604 right after de Vere's death", as if "the heavens seemed to grieve his loss". It remains the last supernova in our galaxy seen with the naked eye [nir2023b; nir2026a].
+
+== Refutation ==
+
+The new star of 1604 was first seen in October 1604, more than three months after Oxford's death on 24 June, and it stayed visible to the naked eye until early 1606 [kepler1606]. Nothing connected it with Oxford at the time, and Jonson's poem says nothing of a new star. Its comparison of the dead poet with a constellation is the classical figure of stellification, as when Ovid's Julius Caesar is turned into a star at the end of the _Metamorphoses_, and it was common in elegies. Jonson used it for a writer he named, in a book that on its most natural reading places its author at Stratford (#25).
+
+=== Argument 72: Writing under pseudonyms was common, so "Shakespeare" could easily be a pen name
+
+Phoebe Nir argues that "pseudonyms have a proud tradition in the arts", from Homer to Mark Twain, Lewis Carroll and Lady Gaga, and that "even a cursory examination of Elizabethan England shows that this was a milieu in which anonymous writing abounded" [nir2023b; nir2023c]. Sidney wrote his sonnets as "Astrophil", Spenser published _The Shepheardes Calender_ (1579) as "Immerito", the Marprelate tracts appeared under the name "Martin Marprelate", and _The Arte of English Poesie_ (1589) speaks of noblemen who wrote well but whose work was not "made publicke" (#46). If concealing one's name was this ordinary, the argument goes, there is nothing strange in the greatest writer of the age writing as "William Shakespeare".
+
+== Refutation ==
+
+Anonymous publication was common, and several of Shakespeare's plays first appeared without his name: _Titus Andronicus_ (1594), _Richard II_, _Richard III_ and _Romeo and Juliet_ (1597), and _1 Henry IV_ (1598). But anonymity does not help the argument. From 1598 the plays, like the poems from 1593, bore a name, and that name belonged to a living man in the same theatre company that performed the plays. What the argument needs is not anonymity, nor an invented name such as "Martin Marprelate", but an allonym: the name of a real, living person, used with his consent as a cover for someone else's work over twenty years. The pseudonyms the argument cites are of the other kinds. "Astrophil" is a character in a poem, not a byline; "Immerito" and "Martin" are evidently invented. Immerito was soon known to be Spenser; who Martin was is still disputed, though John Penry and Job Throckmorton were suspected at the time.
+
+How common each practice was can be counted. A pre-registered study (research/pseudonyms) coded a random sample of 400 English books of 1580–1639 from EEBO-TCP, leaving out 33 official publications such as proclamations, by the name under which the writer appeared:
+
+chart: pseudonyms
+
+The premise is half right. Concealment was common: 31% of the 367 books give the writer only by initials or by no name at all, rising to nearly half in religious and political controversy. But only four books, 1.1% (95% interval 0.4% to 2.8%), appeared under an invented name, and each of these was a joke or a thin disguise: Harington's "Misacmos", Spenser's "Immerito", Mabbe's "Don Diego Puede-Ser" (a pun on his own name) and Bolton's "Philanactophil". Not one book appeared under the name of another real person. The practice the argument needs was not found at all.
+
+Nine books are signed with initials that were not the writer's own, most of them Catholic controversy such as Parsons's "N. D." These were coded as initials. Either way, the allonym count is zero. A successful allonym would leave no trace, so the study cannot prove that "Shakespeare" was not one. What it shows is that the book trade gave such a thing no ordinary precedent. Hiding a name was usual, but borrowing a living man's name was not.
+
+=== Argument 73: The gaps in the record are each explicable, but not all together
+
+Diana Price and the Shakespeare Authorship Coalition do not rest their case on any one gap in the record. They argue from the gaps together. For the Stratford man there survives no manuscript (#1), no letter (#5), no record of his schooling (#12), no payment for writing, no book or literary property in his will (#3), no notice at his death (#10), and no record in Stratford of his being a writer in his lifetime (#11). His parents and one daughter signed with marks (#13, #14). Price compared the records of two dozen writers of the period under ten heads, and found every other writer with at least one record of a literary kind made in his lifetime, and the Stratford man with none [price2001].
+
+Each gap, they allow, has an innocent explanation: manuscripts were lost, letters were not kept, school registers do not survive. But every explanation must hold at once, and for the most celebrated writer of the age. The improbability of the whole, they argue, is far greater than that of any part, and splitting the case into its parts, as refutations do, hides it [price2001; sac2007].
+
+== Refutation ==
+
+The gaps are not independent. They share a cause: Shakespeare was a commoner who wrote for the commercial stage, the kind of writer whose papers were least often kept. Plays belonged to the companies and were worn out or lost (#1). Commoners' letters survived only by accident (#5). Elegies for playwrights were rare (#10). A shared cause makes the gaps occur together, and the chance of the whole is not the product of the chances of the parts.
+
+Measured against the same kind of writer, the record is not empty. This register's own studies found that Shakespeare was named as a writer in printed books of his lifetime about as often as the middle of the professional playwrights of Meres's list, less often than Jonson, Chapman or Drayton and more often than Kyd, Peele or Marlowe (#7), and that most of those playwrights went without a printed elegy (#10). Records that link the actor with the writing survive from his lifetime (#25), and the Folio and the Stratford monument link the writer with Stratford (#25, #30).
+
+Price's chart counts as literary only what she calls personal evidence, and excludes the title pages and printed allusions that name Shakespeare as a writer, on the ground that a name in print could be a pen name. That makes the chart a test of whether the name was a pen name only if that is already assumed. The refutation of each part rests in large measure on the loss of documents, and on probability, not on positive evidence, and the argument has force against a documentary record thinner than one would wish; but the gaps are of the kind expected for a playwright of his class.
+
+=== Argument 74: Oxford was buried in Westminster Abbey, where Basse and Jonson place the poet
+
+Percival Golding, a cousin of the Earl of Oxford, wrote in a manuscript account of the Vere family, made between about 1609 and 1619, that Oxford was buried at Westminster. William Basse's elegy on Shakespeare, written before 1623, calls on Chaucer, Spenser and Beaumont to make room for him in Westminster Abbey, and Jonson's poem in the Folio answers that he is "a Moniment, without a tombe" [chambers1930, vol. 2; folio1623]. Alexander Waugh argues that these fit together: the author was buried in the Abbey without a marked tomb, and the poets of 1623 knew it. He argues further that the author lies in Poets' Corner, beneath the monument to Shakespeare erected there in 1740 [waugh2017].
+
+== Refutation ==
+
+Oxford died at King's Place, Hackney, on 24 June 1604, and the parish register of Hackney records his burial there in July [nelson2003]. His widow, in her will of 1612, asked to be buried in Hackney church as near as might be to her late husband. No record of the Abbey shows Oxford's burial or the moving of his body there. Golding's statement stands alone against these, and he may have been mistaken.
+
+Basse's elegy does not place Shakespeare in the Abbey; it asks that room be made for him there, which supposes that he was not there, and Jonson's reply is that he needs no tomb, since his book keeps him alive: "Thou art a Moniment, without a tombe, / And art aliue still, while thy Booke doth liue" [folio1623]. Digges in the same volume places his monument at Stratford (#25, #30). Nothing in the Abbey's records connects the 1740 monument with a grave.
+
+=== Argument 75: Jonson's "Sweet Swan of Avon" means Hampton Court, not Stratford
+
+In his poem in the First Folio, Ben Jonson calls the author "Sweet Swan of Avon". The phrase has been taken to mean the Avon at Stratford. Alexander Waugh argues that "Avon" was an ancient name for Hampton Court, the palace on the Thames where the King's Men played before Elizabeth and James, and cites John Leland and William Lambarde for the name. Jonson's swan is then the court poet of Hampton Court, which fits a courtier such as Oxford, not a man of Stratford [waugh2014].
+
+== Refutation ==
+
+Jonson's own lines distinguish the two rivers: "Sweet Swan of Auon! what a sight it were / To see thee in our waters yet appeare, / And make those flights vpon the bankes of Thames, / That so did take Eliza, and our Iames!" [folio1623]. The flights that took Elizabeth and James were made on the Thames, at court, and they are set against the swan's own river. On Waugh's reading the poem would say that the swan of the Thames palace should appear on the Thames.
+
+In the same volume Leonard Digges speaks of "thy Stratford Moniment" [folio1623], and Stratford stands on the Avon. Avon was one of the commonest river names in England, and an antiquarian's name for the site of a palace is a far less likely sense for a reader of 1623 than the river at the poet's birthplace and burial place.
+
+=== Argument 76: The 1609 epistle to Troilus and Cressida shows that the plays belonged to "grand possessors"
+
+The second issue of the quarto of _Troilus and Cressida_ (1609) carries an epistle headed "A neuer writer, to an euer reader". It says that the play was "neuer stal'd with the Stage, neuer clapper-clawd with the palmes of the vulger", and that the reader should "thanke fortune for the scape it hath made amongst you. Since by the grand possessors wills I beleeue you should haue prayd for them rather then beene prayd" [troilus1609]. Oxfordians read the "grand possessors" as noble owners of the author's papers, which would make no sense for a living actor-playwright, and connect the epistle's "euer" with the "euer-liuing" of the Sonnets' dedication in the same year (#34) and with the name of de Vere [ogburn1984; anderson2005].
+
+== Refutation ==
+
+The usual reading is that the possessors were the King's Men, who owned the play and did not want it printed, and that the publishers, Bonian and Walley, had obtained a copy without them. Their epistle boasts of the scoop, and "grand" is a sneer at the company's self-importance, in the manner of booksellers' prefaces. The claim that the play was never staged is a selling point, and it contradicts the first issue's title page, which says that it was "acted by the Kings Maiesties seruants at the Globe" [troilus1609; chambers1930, vol. 1].
+
+Plays were the property of the companies, not of their authors (#1), so the owner of the manuscript would not be the author even if the author were living. "Euer" is a common word, and the play on "neuer" and "euer" is the publisher's joke on the novelty of the play. Nothing in the epistle names or describes a nobleman.
+
+=== Argument 77: The plays were being written in the 1580s, too early for the Stratford man
+
+In 1589, in his preface to Greene's _Menaphon_, Thomas Nashe mocked writers who borrow from "English Seneca read by Candle-light", which "if you intreate him faire in a frosty morning, hee will affoord you whole Hamlets, I should say, handfuls of Tragicall speeches" [nashe1589]. Oxfordians argue that this is Shakespeare's _Hamlet_, already on the stage in 1589, when the Stratford man was twenty-five [ogburn1984; chiljan2011]. Katherine Chiljan collects other allusions before 1593 that she reads as to Shakespeare's plays and poems [chiljan2011]. Ramón Jiménez argues that anonymous plays of the 1570s and 1580s, among them _The Famous Victories of Henry V_, were the author's apprentice work, later rewritten as the histories. He points to the robbery at Gad's Hill, which _Famous Victories_ and _1 Henry IV_ both stage, and to a complaint of 1573 that men of Oxford's household had attacked travellers on that road, and to the prominence of earlier Earls of Oxford in the histories [jimenez2018]. If the plays were being written in the 1580s, their author began too early to be the Stratford man.
+
+== Refutation ==
+
+The _Hamlet_ known before 1600 is a lost play, usually called the _Ur-Hamlet_. It was acted at Newington Butts in June 1594, when Henslowe records "hamlet", and Thomas Lodge recalled in 1596 the ghost "which cried so miserally at the Theator, like an oister wife, Hamlet, reuenge" [chambers1930, vol. 1; foakes2002]. Nashe's passage goes on to jibe at "the Kid in Aesop", which is usually taken as a pun on Thomas Kyd, the likely author of the earlier play. Shakespeare's _Hamlet_ draws on later sources and is dated about 1600 on several kinds of evidence [chambers1930, vol. 1].
+
+_The Famous Victories_ was entered for publication in 1594 and printed in 1598, and the clown Richard Tarlton, who died in 1588, acted in it [chambers1923, vol. 4]. It is a crude play that Shakespeare's histories used as a source, as they used Holinshed. The robbery at Gad's Hill comes from the chronicle tradition of Prince Henry's youth, not from Oxford's household, and the Earls of Oxford appear in the histories where the chronicles put them. Allusions read as early references to the plays are, in each case, to lost plays, to stock phrases or to other writers (#23, #40).
+
