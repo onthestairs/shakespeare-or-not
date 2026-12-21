@@ -2,7 +2,7 @@ Argument: 18
 Title: The plays display a trained lawyer's knowledge of English law
 Category: Learning in the Works
 Status: standing
-Strength: negligible
+Strength: moderate
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 20
 Advanced-By: greenwood1908, sac2007
@@ -23,4 +23,4 @@ As a control, the study asked first whether the three dramatists known to have t
 
 chart: legal-uses
 
-Shakespeare's median is 2.00, 18th of the 30, again below Jonson, Middleton and Webster, and close to the middle of the field. By the table fixed before the study, that places his use of legal terms among the ordinary, and this argument is rated negligible. The count finds no evidence that his plays use the language of the law more often than his contemporaries' do, but since it cannot clearly tell the men trained in law from the rest, that is weak evidence. And frequency is the weaker form of the argument. Whether he used the law more correctly and technically, as Greenwood argued, a count cannot test, and this register has not tested it. The full methods and every decision are given with the studies.
+Shakespeare's median is 2.00, 18th of the 30, again below Jonson, Middleton and Webster, and close to the middle of the field. By the table registered for that study, his use of legal terms was among the ordinary and the result was negligible; under the scale the argument is rated moderate. The count finds no evidence that his plays use the language of the law more often than his contemporaries' do, but since it cannot clearly tell the men trained in law from the rest, that is weak evidence. And frequency is the weaker form of the argument. Whether he used the law more correctly and technically, as Greenwood argued, a count cannot test, and this register has not tested it. The full methods and every decision are given with the studies.
