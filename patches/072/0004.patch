@@ -1,0 +1,25 @@
+Folio-Patch: 1
+Argument: 72
+Sequence: 4
+Date: 2026-12-21T10:57:25Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was negligible, by the rating audit (research/rating-audit)
+Result: sha256:7ea3e16115f78be059b63d3d2c5e6960fefb14a1ff54d37056dc2ada2718713c
+
+--- a/arguments/072.txt
++++ b/arguments/072.txt
+@@ -2,7 +2,7 @@
+ Title: Writing under pseudonyms was common, so "Shakespeare" could easily be a pen name
+ Category: The Name
+ Status: standing
+-Strength: negligible
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 26, 27, 46, 51, 58, 68
+ Advanced-By: nir2023b, nir2023c
+@@ -19,4 +19,4 @@
+ 
+ The premise is half right. Concealment was common: 31% of the 367 books give the writer only by initials or by no name at all, rising to nearly half in religious and political controversy. But only four books, 1.1% (95% interval 0.4% to 2.8%), appeared under an invented name, and each of these was a joke or a thin disguise: Harington's "Misacmos", Spenser's "Immerito", Mabbe's "Don Diego Puede-Ser" (a pun on his own name) and Bolton's "Philanactophil". Not one book appeared under the name of another real person. The practice the argument needs was not found at all.
+ 
+-The rating rests partly on a judgment made during the coding. Nine books are signed with initials that were not the writer's own, most of them Catholic controversy such as Parsons's "N. D." These were coded as initials. Counted as invented names instead, they would raise the share to 3.5%, and under the study's registered table this argument would be weak rather than negligible. Either way, the allonym count is zero. A successful allonym would leave no trace, so the study cannot prove that "Shakespeare" was not one. What it shows is that the book trade gave such a thing no ordinary precedent. Hiding a name was usual, but borrowing a living man's name was not.
++The study's registered result rests partly on a judgment made during the coding. Nine books are signed with initials that were not the writer's own, most of them Catholic controversy such as Parsons's "N. D." These were coded as initials. Counted as invented names instead, they would raise the share to 3.5%, and the result by the study's table would have been weak rather than negligible. By the table registered for that study, the result was negligible; under the scale the argument is rated weak. Either way, the allonym count is zero. A successful allonym would leave no trace, so the study cannot prove that "Shakespeare" was not one. What it shows is that the book trade gave such a thing no ordinary precedent. Hiding a name was usual, but borrowing a living man's name was not.
