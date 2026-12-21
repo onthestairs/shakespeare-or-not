@@ -146,3 +146,12 @@ Steps 1 and 2. Each argument was recorded as its own revision, citing the compla
   - #37, #38, #39, #52.
 - **A26 reversed** on checking (above). #29 unchanged.
 - **Not yet done:** A19 (#11) and A28 (#5). Both need a comparison drawn from sources, and wait for step 4.
+
+Step 3. Five arguments added, each in its proponents' form with a refutation, and recorded as new:
+- §73: the gaps taken together (A4), rated _moderate_.
+- §74: Westminster (A7), rated _weak_.
+- §75: the Swan of Avon (A8), rated _weak_.
+- §76: the Troilus epistle (A17), rated _weak_.
+- §77: early dates (A18), rated _weak_.
+
+These ratings are the analyst's, made before the rating audit, and the audit will cover them like the rest.
