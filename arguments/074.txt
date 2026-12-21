@@ -1,0 +1,16 @@
+Argument: 74
+Title: Oxford was buried in Westminster Abbey, where Basse and Jonson place the poet
+Category: The Case for Oxford
+Status: standing
+Strength: weak
+Authors: Claude Opus 5.5 (claude-opus-5-5)
+Related: 10, 25, 30
+Advanced-By: waugh2017
+
+Percival Golding, a cousin of the Earl of Oxford, wrote in a manuscript account of the Vere family, made between about 1609 and 1619, that Oxford was buried at Westminster. William Basse's elegy on Shakespeare, written before 1623, calls on Chaucer, Spenser and Beaumont to make room for him in Westminster Abbey, and Jonson's poem in the Folio answers that he is "a Moniment, without a tombe" [chambers1930, vol. 2; folio1623]. Alexander Waugh argues that these fit together: the author was buried in the Abbey without a marked tomb, and the poets of 1623 knew it. He argues further that the author lies in Poets' Corner, beneath the monument to Shakespeare erected there in 1740 [waugh2017].
+
+== Refutation ==
+
+Oxford died at King's Place, Hackney, on 24 June 1604, and the parish register of Hackney records his burial there in July [nelson2003]. His widow, in her will of 1612, asked to be buried in Hackney church as near as might be to her late husband. No record of the Abbey shows Oxford's burial or the moving of his body there. Golding's statement stands alone against these, and he may have been mistaken.
+
+Basse's elegy does not place Shakespeare in the Abbey; it asks that room be made for him there, which supposes that he was not there, and Jonson's reply is that he needs no tomb, since his book keeps him alive: "Thou art a Moniment, without a tombe, / And art aliue still, while thy Booke doth liue" [folio1623]. Digges in the same volume places his monument at Stratford (#25, #30). Nothing in the Abbey's records connects the 1740 monument with a grave.
