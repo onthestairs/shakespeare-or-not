@@ -2,7 +2,7 @@ Argument: 33
 Title: The dedications to Southampton are too intimate for a commoner to have written
 Category: The Poems and Sonnets
 Status: standing
-Strength: negligible
+Strength: weak
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 20, 32
 Advanced-By: ogburn1984, anderson2005
@@ -25,6 +25,6 @@ Our own pre-registered count bears this out. We drew, in a random order fixed in
 
 chart: dedications
 
-Many of these professions rest on a subscription such as "your Honours most affectionate" or "most humbly devoted". Counting only those that use the word love itself, or that give the writer's self or all his work in so many words, the share is still nearly one in five. That stricter count was not the one registered, and under the study's table it would have left this argument at _weak_, not _negligible_. The rating rests on the registered rule, which counts subscriptions such as "most affectionate" and "devoted". Southampton received such dedications from other writers too. Florio's _Worlde of Wordes_ (1598) vows him "the yeeres I haue to liue", and Nashe pleads his "deuoted minde". The _Lucrece_ dedication is among the warmest, but it is not alone, and nothing in it required its author to be a peer. The full method and every coding decision are given with the study.
+Many of these professions rest on a subscription such as "your Honours most affectionate" or "most humbly devoted". Counting only those that use the word love itself, or that give the writer's self or all his work in so many words, the share is still nearly one in five. By the table registered for that study, the result was negligible, and on that stricter count, which was not the one registered, it would have been weak; under the scale the argument is rated weak. The registered result rests on the study's rule, which counts subscriptions such as "most affectionate" and "devoted". Southampton received such dedications from other writers too. Florio's _Worlde of Wordes_ (1598) vows him "the yeeres I haue to liue", and Nashe pleads his "deuoted minde". The _Lucrece_ dedication is among the warmest, but it is not alone, and nothing in it required its author to be a peer. The full method and every coding decision are given with the study.
 
 Tradition records a reward. Nicholas Rowe, drawing on information passed down from Sir William Davenant, reported in 1709 that Southampton once gave Shakespeare £1,000 "to enable him to go through with a purchase which he heard he had a mind to" [rowe1709]. The sum is surely exaggerated, and the story was written down some ninety years later, but it shows that a tradition of the patronage survived.
