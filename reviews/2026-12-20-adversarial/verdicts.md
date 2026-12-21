@@ -101,7 +101,7 @@ Expected effect: #18, #33, #49, #57 and #72 probably go back to _weak_, and seve
 | A23 partisan sources | **Partly** | Fair where McCrea, Shapiro or Nelson is the *only* support for a specific factual claim. Citing them for the orthodox position is fine. Fix the specific cases. |
 | A24 framing | **Partly** | Change the front.txt wording to "mainstream scholarship and this register's own studies". Add a "Reply" paragraph only where a published counter-reply exists. That costs little and is fair. |
 | A25 #19 Italy | **Partly** | Give Roe's answers on Milan and engage with the named identifications. The Vasari point (that it needs Italian) is fair. |
-| A26 Droeshout | **Accept** | Mary Edmond and Schlueter argued for the elder (K). Rest the refutation on the points that don't depend on which Droeshout it was. |
+| A26 Droeshout | **Reject** (revised on checking) | Mary Edmond argued for the elder Droeshout, but Schlueter's archival evidence (Shakespeare Survey 60, 2007) found the elder in London when the portrait's engraver was in Madrid, and supports the younger. The critic had Schlueter backwards. #29 stands. |
 | A27 Dugdale sketch | **Accept** | The 1634 sketch survives (K). Say what it shows, and source the dating of the inscription. |
 | A28 #5 comparators | **Accept** | Use the same set of writers as Price, or as paper-trail. |
 | A29 #13 vs #14 | **Accept** | The ratings are inconsistent with each other; the audit settles it. |
@@ -132,3 +132,17 @@ None of the 65 complaints is rejected outright. The parts I reject:
 3. **New arguments**: A4, A7, A8, A17 and A18, numbered 73 onwards.
 4. **The registered rating audit**, as described in the structural section.
 5. **Registered replications**, each with an independent blind coder: dedications, greece-rome, terence and pseudonyms (S5), then ever-living (S2) and legal accuracy (S11).
+
+## Done, 2026-12-20/21
+
+Steps 1 and 2. Each argument was recorded as its own revision, citing the complaint.
+
+- **Text fixes without outside facts:** #15, #16, #18, #26, #27, #32, #46, #53, #56, #62, #63, #64, #67, #71.
+- **Fixes checked against a source first:**
+  - #59: the headless boar, from Jonson's _Workes_ (1616) in the corpus.
+  - #25: the interlineation in the will.
+  - #1 and #2: the surviving author-written playbooks; Greg 1931 and Werstine 2013 added to sources.txt.
+  - #30: Dugdale's sketch, whose date is disputed (1634 or about 1649).
+  - #37, #38, #39, #52.
+- **A26 reversed** on checking (above). #29 unchanged.
+- **Not yet done:** A19 (#11) and A28 (#5). Both need a comparison drawn from sources, and wait for step 4.
