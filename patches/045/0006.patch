@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 45
+Sequence: 6
+Date: 2026-12-21T10:56:51Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:c0bdd17bc51d3d4a79d8e2eb67056d605530aaf014c541c7a63fb6c23a6c3a1d
+
+--- a/arguments/045.txt
++++ b/arguments/045.txt
+@@ -2,7 +2,7 @@
+ Title: Phrases in Bacon's private notebook, the Promus, recur in the plays
+ Category: The Case for Bacon
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 41
+ Advanced-By: pott1883

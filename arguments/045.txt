@@ -2,7 +2,7 @@ Argument: 45
 Title: Phrases in Bacon's private notebook, the Promus, recur in the plays
 Category: The Case for Bacon
 Status: standing
-Strength: weak
+Strength: moderate
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Related: 41
 Advanced-By: pott1883
