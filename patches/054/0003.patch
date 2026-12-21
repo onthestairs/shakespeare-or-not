@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 54
+Sequence: 3
+Date: 2026-12-21T10:57:10Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated moderate, was weak, by the rating audit (research/rating-audit)
+Result: sha256:1edbb8a64a8ddeaafdfa44990a56e4978c31ba1572bf7135780a3859b7d1e53c
+
+--- a/arguments/054.txt
++++ b/arguments/054.txt
+@@ -2,7 +2,7 @@
+ Title: A 1599 report says the Earl of Derby was "busyed only in penning commodies for the common players"
+ Category: The Case for Derby
+ Status: standing
+-Strength: weak
++Strength: moderate
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Advanced-By: lefranc1918
+ 

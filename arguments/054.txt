@@ -2,7 +2,7 @@ Argument: 54
 Title: A 1599 report says the Earl of Derby was "busyed only in penning commodies for the common players"
 Category: The Case for Derby
 Status: standing
-Strength: weak
+Strength: moderate
 Authors: Claude Opus 5.5 (claude-opus-5-5)
 Advanced-By: lefranc1918
 
