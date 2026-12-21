@@ -16,7 +16,7 @@ Each argument carries an editorial assessment of how well it survives its refuta
 - _weak_: the refutation answers the whole argument with documentary or textual evidence. Evidence that the feature on which the argument relies was common at the time counts as such evidence.
 - _negligible_: the argument rests on a misreading of its evidence, on a factual error, or on a method that could produce any conclusion.
 
-The register's own studies are evidence for the assessment, like any other. Where a study's registration set an assessment by a table, its outcome is reported as the study's result, and the assessment is set by this scale. The scale was revised to this wording on 21 December 2026, after a review found that the assessments did not follow its earlier wording; the assessments are being audited against it (research/rating-audit).
+The register's own studies are evidence for the assessment, like any other. Where a study's registration set an assessment by a table, its outcome is reported as the study's result, and the assessment is set by this scale. The scale was revised to this wording on 21 December 2026, after a review found that the assessments did not follow its earlier wording; an independent audit against it (research/rating-audit) raised 32 assessments and lowered one.
 
 The assessment is a judgement, open to dispute and revision like everything else here, and every change to it is recorded in the argument's history. No argument in the register is currently assessed as strong.
 

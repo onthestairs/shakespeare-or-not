@@ -1,7 +1,8 @@
 Study: rating-audit
 Title: Are the register's ratings what its own scale says they should be?
-Status: registered
+Status: reported
 Registered: 2026-12-21
+Reported: 2026-12-21
 Arguments: 1-77
 Analyst: Claude Opus 5.5 (claude-opus-5-5)
 
@@ -74,6 +75,58 @@ Steps, each committed before the next:
 6. The report.
 7. The revisions of the arguments, one by one.
 
+== Result ==
+
+R1 and R2 rated all 77 arguments, from sheets with 6 rating sentences removed (removed.tsv). Their ratings are in r1.tsv and r2.tsv, as written, with a clause of the scale and a reason for each; the adopted ratings are in ratings.tsv, and results/summary.txt gives the measures.
+
+The raters agreed on 71 of the 77 arguments (92.2%; weighted kappa 0.87), and where they differed it was by one step. Neither rated any argument _strong_. #39, Stritmatter's Geneva Bible, was the nearest for both; both rated it _moderate_.
+
+| | negligible | weak | moderate | strong |
+|---|---|---|---|---|
+| Current | 30 | 42 | 5 | 0 |
+| R1 | 11 | 50 | 16 | 0 |
+| R2 | 13 | 48 | 16 | 0 |
+| Adopted | 10 | 50 | 17 | 0 |
+
+Against the current ratings, 32 adopted ratings rise, 44 stay and 1 falls. Had the lower of the two ratings been adopted where they differed, 28 would rise, 46 stay and 3 fall, so the registered rule moved four arguments: #21 and #53 to _weak_ rather than _negligible_, and #24 and #54 to _moderate_ rather than _weak_.
+
+Of the 18 arguments whose ratings the review criticised, 12 rise and 6 stay. The six are #1, #5, #8, #11, which stay at _weak_ where the critics had argued for _moderate_, #14, which stays at _weak_ as they asked, and #67, which stays at _negligible_.
+
+The rises are of two kinds:
+- 19 arguments rise from _negligible_ to _weak_: #4, #13, #21, #23, #28, #29, #30, #31, #33, #35, #38, #40, #49, #52, #53, #56, #57, #69 and #72. Their refutations answer them with evidence; neither rater found a misreading or an empty method.
+- 13 rise to _moderate_: #18 from _negligible_, and #9, #12, #16, #19, #24, #27, #34, #37, #39, #45, #46 and #54 from _weak_. In nearly every case the raters judged that the refutation answers only part of the argument or rests on probability.
+
+The one fall is #7, Price's paper trail, from _moderate_ to _weak_. Both raters held that the lifetime records the refutation cites (Meres, the Revels Accounts, Heywood and Buc's note), with the paper-trail studies' finding that Shakespeare stood in the middle of the field, answer the claim that he was alone in leaving no record as a writer. Price excludes such records on principle, as #73 says, and the raters did not take that as an answer.
+
+By category, the rises are spread across the register: all three arguments on portraits and monuments rise, all three on the name, both on Marlowe, and the single arguments for Derby and Mary Sidney. The fewest rise among the arguments for Oxford (5 of 19) and Bacon (2 of 8), many of which stay _negligible_.
+
+== Interpretation ==
+
+The critics were right. Under the scale as published, and with the clarifications made before this study, the register's ratings were too low: nearly a third of the arguments were rated lower than two independent readers rated them, and only one higher. The lean was not confined to the arguments the critics named. The adoption rule, which favours the arguments, accounts for 4 of the 32 rises; the other 28 rose on both raters' ratings.
+
+The largest single cause was _negligible_. The register used it for arguments it had answered well, often by a study showing that the feature relied on was common. The scale reserves it for arguments that rest on a misreading, an error of fact or a method that proves anything, and the raters left only 10 arguments there: the ciphers and anagrams of the Baconian case, Prince Tudor, the supernova, the "dumb man" and the purchase dates among them.
+
+The audit does not make any argument strong, and it does not show that the refutations are wrong. A _moderate_ rating says that the refutation leaves part of the argument answered only by probability or not at all. Seventeen arguments are now in that class, and they are where further work would count.
+
+== Departures and decisions after registration ==
+
+- _Whole words._ The registration listed words that mark a rating sentence. The first run of blind.janet matched them inside other words, so that "commemorated" and "celebrated" matched "rated" and "praised" matched "raised", and removed 20 sentences. The script was changed to match whole words. That run removed 5.
+- _The definition over the list._ The registration defines the sentences to remove as those that state, propose or discuss the rating, and lists words to find them. Three sentences departed from the list:
+  - The sentence of #70 that states the Prince Tudor theory ("their son was secretly raised as Henry Wriothesley") contains "raised" but does not discuss the rating, and was kept.
+  - Two sentences beginning "The rating rests", in #33 and #72, discuss the rating without a listed word, and were removed.
+  - A clause of #7, "which could not change this rating", does not state the rating, and its sentence reports a study's result; it was kept.
+  
+  These decisions were made after the first runs of the script and before any rating, and are written into blind.janet.
+- _Order of commits._ summarise.janet was written while the raters were at work, and committed with the summary, after their ratings.
+
+== Data ==
+
+ratings.tsv gives, for each argument, its category, the current rating, R1, R2 and the adopted rating.
+
 == Files ==
 
-- STUDY.txt: this registration.
+- STUDY.txt: this registration, and the report.
+- blind.janet: makes sheets.txt, the raters' sheets, and removed.tsv, the sentences removed.
+- instructions.txt: the instructions given to the raters.
+- r1.tsv, r2.tsv: the raters' ratings, as written.
+- summarise.janet: adopts a rating for each argument and computes the measures; writes ratings.tsv and results/summary.txt.
