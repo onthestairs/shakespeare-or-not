@@ -1,0 +1,79 @@
+Study: rating-audit
+Title: Are the register's ratings what its own scale says they should be?
+Status: registered
+Registered: 2026-12-21
+Arguments: 1-77
+Analyst: Claude Opus 5.5 (claude-opus-5-5)
+
+This study was proposed by the adversarial review of 2026-12-20 (reviews/2026-12-20-adversarial), whose critics found, independently of each other, that the ratings in the register do not follow the scale published in front.txt. The analyst wrote every argument, refutation and rating being audited, and has read the critics' complaints and accepted most of them (verdicts.md). The analyst therefore expects some ratings to move, most of them upwards, and cannot rate the arguments blind. For that reason the analyst does not rate anything in this study. Ratings are made by independent raters, from texts with the current ratings removed, and are adopted by a rule fixed here. The question, method and adoption rule below will not be changed. Anything decided after the ratings are seen will be reported as such, in the Result section.
+
+== Question ==
+
+For each of the 77 arguments, what rating does the register's scale give, when applied by readers who do not know the current rating? And how often, and in which direction, does that differ from the current rating?
+
+== The scale ==
+
+Before any rating is made, the scale in front.txt is revised to the wording below, and committed with this registration. The revision makes three changes:
+- it says what a refutation that meets only part of an argument earns;
+- it says that evidence that a feature was common counts as documentary or textual evidence, which the critics showed the study tables treated as a misreading;
+- it says that a study's registered outcome is evidence for the rating, not the rating itself.
+
+- _strong_: the refutation leaves a substantial difficulty unanswered.
+- _moderate_: the refutation answers the argument only by appeal to probability or to the loss of documents, not by positive evidence; or its documentary or textual evidence answers only part of the argument.
+- _weak_: the refutation answers the whole argument with documentary or textual evidence. Evidence that the feature on which the argument relies was common at the time counts as such evidence.
+- _negligible_: the argument rests on a misreading of its evidence, on a factual error, or on a method that could produce any conclusion.
+
+The register's own studies are evidence for the rating, like any other. Where a study's registration set a rating by a table, its outcome is reported as the study's result, and the rating is set by the scale.
+
+== Method ==
+
+Texts. For each argument, a sheet is made with its title, its text and its refutation, including any paragraphs that report this register's studies. The following are removed:
+- the header fields other than the number and title, including Strength;
+- every sentence that states, proposes or discusses the argument's rating or a study's effect on it. These are sentences containing "rated", "strength", "lowered", "raised", "stays", "the table", or one of the four scale words in italics or after "would be" or "is set at".
+
+A script (blind.janet) makes the sheets. It lists every removed sentence in removed.tsv, which is published, so that a reader can check that nothing other than rating statements was removed. Nothing else in the texts is changed. The analyst may not revise any argument between this registration and the adoption of the ratings.
+
+Raters. Each argument is rated by two raters working independently:
+- R1, a fresh agent of Claude Opus 5.5, the same model as the analyst;
+- R2, a fresh agent of Claude Fable 5.1, a different model.
+
+Each receives the same instructions, published as instructions.txt. They give the scale above and no other information about the register, its history, its critics or this study's expectations. The instructions ask the rater:
+- to rate each argument on the scale;
+- to name the clause of the scale that decides it;
+- to judge whether the evidence the refutation cites answers the argument as stated, and not to take the refutation's own conclusions on trust;
+- to give a sentence of reasons.
+
+Neither rater may read anything but the sheets.
+
+Adoption. Where R1 and R2 agree, their rating is adopted. Where they differ, the higher of the two ratings is adopted: the one less favourable to the refutation, and so to the register's view. This rule leans towards the arguments on purpose. It was chosen by the register's owner, on the critics' proposal, over the alternative of a third rater and the median, because the ratings being audited were all set by an analyst with a known lean the other way. The current rating takes no part in the rule. The analyst does not change any adopted rating.
+
+Measures:
+- For each argument: the current rating, R1, R2 and the adopted rating.
+- Agreement of R1 with R2, as percent agreement and as weighted kappa (linear weights, on the scale as ordered from negligible to strong).
+- The number of arguments whose rating rises, stays and falls, by category of argument; and, so that the effect of the adoption rule can be seen, the same counts had the lower of R1 and R2 been adopted instead.
+- For the arguments whose ratings the review's complaints criticised (A1, A2, A3, A5, A11, A14, A29, S2, S3, S6, S9, S11, S12, S17, S18), the same counts separately.
+
+Reporting rule. Every adopted rating is applied, whatever its direction. Each argument whose rating changes is revised, and recorded as its own revision, citing this study. Each such revision:
+- replaces the Strength header;
+- rewrites any sentence that states the old rating as a study's registered outcome, in the form "By the table registered for that study, the result was X; under the scale the argument is rated Y";
+- changes nothing else.
+
+The result is reported in full in this file, together with front.txt's sentence on how many arguments are strong.
+
+Limitations.
+- The raters are language models, two of them from the same family as the analyst. The audit measures whether the scale, as worded, gives the ratings the register has, not whether scholars would agree with the scale.
+- The refutations were written by the analyst, and a rater judges them as written. If a refutation overstates its evidence, a rater may be persuaded by it. The instructions ask raters to guard against this, but cannot ensure it.
+- Removing rating sentences may remove some context. removed.tsv allows this to be checked.
+
+Steps, each committed before the next:
+1. This registration, with the revised scale in front.txt.
+2. blind.janet, the sheets and removed.tsv.
+3. instructions.txt.
+4. R1's and R2's ratings.
+5. The summary.
+6. The report.
+7. The revisions of the arguments, one by one.
+
+== Files ==
+
+- STUDY.txt: this registration.

@@ -12,9 +12,11 @@ The arguments are grouped by subject and numbered. A number, once given, is perm
 Each argument carries an editorial assessment of how well it survives its refutation, on a four-point scale:
 
 - _strong_: the refutation leaves a substantial difficulty unanswered.
-- _moderate_: the refutation answers the argument, but only by appeal to probability or to the loss of documents, not by positive evidence.
-- _weak_: the refutation answers the argument with documentary or textual evidence.
-- _negligible_: the argument rests on a misreading of its evidence, or on a method that could produce any conclusion.
+- _moderate_: the refutation answers the argument only by appeal to probability or to the loss of documents, not by positive evidence; or its documentary or textual evidence answers only part of the argument.
+- _weak_: the refutation answers the whole argument with documentary or textual evidence. Evidence that the feature on which the argument relies was common at the time counts as such evidence.
+- _negligible_: the argument rests on a misreading of its evidence, on a factual error, or on a method that could produce any conclusion.
+
+The register's own studies are evidence for the assessment, like any other. Where a study's registration set an assessment by a table, its outcome is reported as the study's result, and the assessment is set by this scale. The scale was revised to this wording on 21 December 2026, after a review found that the assessments did not follow its earlier wording; the assessments are being audited against it (research/rating-audit).
 
 The assessment is a judgement, open to dispute and revision like everything else here, and every change to it is recorded in the argument's history. No argument in the register is currently assessed as strong.
 
