@@ -1,0 +1,16 @@
+Folio-Patch: 1
+Argument: 2
+Sequence: 4
+Date: 2026-12-21T00:01:30Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: note that the signatures and Hand D cannot support each other (review 2026-12-20, A9)
+Result: sha256:8f583692c05b8dc2847fe3a9fea5135d7b28505bc5a1cb3e9ec3b68e28357504
+
+--- a/arguments/002.txt
++++ b/arguments/002.txt
+@@ -15,4 +15,4 @@
+ 
+ Abbreviation was normal practice on legal instruments, and the deed and mortgage each provide only a narrow strip of parchment (the seal tag) for the signature. Spelling of personal names was not fixed in the period. Contemporaries such as Christopher Marlowe and Walter Ralegh are recorded under several spellings, and Ralegh signed his own name in more than one form [schoenbaum1977; mccrea2005].
+ 
+-The three signatures on the will were written about four weeks before Shakespeare's death, apparently during illness, and are the shakiest; they are poor evidence of his normal hand. Palaeographers who compared the signatures with the Hand D pages of _Sir Thomas More_ found distinctive letter forms in common [pollard1923]. The quality of a person's signature is in any case no measure of literary ability.
++The three signatures on the will were written about four weeks before Shakespeare's death, apparently during illness, and are the shakiest; they are poor evidence of his normal hand. Palaeographers who compared the signatures with the Hand D pages of _Sir Thomas More_ found distinctive letter forms in common [pollard1923]. Since that comparison was one of the grounds for giving Hand D to Shakespeare (#1), the two cannot be used to support each other; the attribution rests also on spelling and style. The quality of a person's signature is in any case no measure of literary ability.
