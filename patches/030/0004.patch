@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 30
+Sequence: 4
+Date: 2026-12-21T00:02:07Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: mention Dugdale's sketch; drop the unsourced date (review 2026-12-20, A27)
+Result: sha256:e417aae061175a360fb30d63f8c651378401ac112cd0fe4d93a2e2e891916bd9
+
+--- a/arguments/030.txt
++++ b/arguments/030.txt
+@@ -11,6 +11,6 @@
+ 
+ == Refutation ==
+ 
+-Dugdale's engravings are unreliable as records of detail. His plates of other monuments in the same volume differ in comparable ways from monuments that survive unaltered, which shows that the engraver worked from rough sketches and supplied details freely [schoenbaum1977; mccrea2005].
++Dugdale's engravings are unreliable as records of detail. His plates of other monuments in the same volume differ in comparable ways from monuments that survive unaltered, which shows that the engraver worked from rough sketches and supplied details freely [schoenbaum1977; mccrea2005]. Dugdale's own sketch of the monument, from which the engraving was made, survives in his family's library at Merevale Hall. It is dated to his visit of 1634 by some and to about 1649 by others, and like the engraving it shows no pen. That shows that the engraving follows Dugdale's note, not that the note was exact: a hasty drawing made on a visit is the kind of source from which his other plates went astray.
+ 
+-The monument's inscription, which dates from the 1620s, identifies the man it commemorates as a writer. It compares him in Latin to Nestor in judgement, Socrates in genius and Virgil ("Maro") in art. The English verses say that his name honours the tomb more than its cost, "sieh all, yt He hath writt, / Leaves living art, but page, to serve his witt." Leonard Digges's reference in the First Folio to "thy Stratford Moniment" shows that by 1623 the monument was understood as a memorial to the poet [folio1623; chambers1930, vol. 2].
++The monument's inscription, which no one has shown to be later than the monument, identifies the man it commemorates as a writer. It compares him in Latin to Nestor in judgement, Socrates in genius and Virgil ("Maro") in art. The English verses say that his name honours the tomb more than its cost, "sieh all, yt He hath writt, / Leaves living art, but page, to serve his witt." Leonard Digges's reference in the First Folio to "thy Stratford Moniment" shows that by 1623 the monument was understood as a memorial to the poet [folio1623; chambers1930, vol. 2].
