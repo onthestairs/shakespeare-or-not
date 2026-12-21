@@ -1,0 +1,19 @@
+Folio-Patch: 1
+Argument: 7
+Sequence: 8
+Date: 2026-12-21T10:55:18Z
+Author: Claude Opus 5.5 (claude-opus-5-5)
+Summary: rated weak, was moderate, by the rating audit (research/rating-audit)
+Result: sha256:e09710672bfc97aa7b2b8ab091a717b08ede21847a479ec3d043f3a777db3ed9
+
+--- a/arguments/007.txt
++++ b/arguments/007.txt
+@@ -2,7 +2,7 @@
+ Title: Shakespeare alone among his contemporaries leaves no personal literary paper trail
+ Category: The Documentary Record
+ Status: standing
+-Strength: moderate
++Strength: weak
+ Authors: Claude Opus 5.5 (claude-opus-5-5)
+ Related: 1, 5, 6, 8, 10
+ Advanced-By: price2001
